@@ -131,7 +131,7 @@
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;
     background:rgba(8,13,19,.97);border-top:1px solid rgba(240,235,225,.18);
     padding:11px 16px calc(11px + env(safe-area-inset-bottom))}
-  .callbar a{display:flex;align-items:center;justify-content:center;min-height:50px;
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);
     background:var(--amber-bright);color:#20160a;text-decoration:none;font-weight:800;
     font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:1rem}
   @media(max-width:760px){.callbar{display:block} footer{padding-bottom:118px}}
@@ -158,7 +158,7 @@
 
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow">Residential electrician &middot; Windsor and Essex County</p>
+      <p class="eyebrow">Residential electrician <span class="sep"> | </span> Windsor and Essex County</p>
       <h1>
         <span>Do it right.</span>
         <span>Explain it clearly.</span>
@@ -276,7 +276,7 @@
   <div class="note">
     <div class="wrap">
       <strong>100+ five-star reviews on Google</strong>
-      <span>As published by 95 Electric Inc. &middot; Licensed and insured &middot; Residential and commercial</span>
+      <span>As published by 95 Electric Inc. <span class="sep"> | </span> Licensed and insured <span class="sep"> | </span> Residential and commercial</span>
     </div>
   </div>
 
@@ -307,8 +307,10 @@
 
 <footer>
   <div class="wrap">
-    <span>95 Electric Inc. &mdash; Residential electrician, licensed and insured &middot; Windsor and Essex County &middot; ECRA/ESA Licence 7016463</span>
-    <span><a href="tel:5193507907">519-350-7907</a> &middot; <a href="mailto:caleb@95electric.com">caleb@95electric.com</a></span>
+    <span>95 Electric Inc. &mdash; Residential electrician, licensed and insured <span class="sep"> | </span> Windsor and Essex County <span class="sep"> | </span> ECRA/ESA Licence 7016463</span>
+    <span><a href="tel:5193507907">519-350-7907</a> <span class="sep"> | </span> <a href="mailto:caleb@95electric.com">caleb@95electric.com</a></span>
+  </span>
+    </div>
   </div>
 </footer>
 

@@ -73,7 +73,7 @@
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:none;
     padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(16,18,21,.97);
     border-top:1px solid rgba(255,255,255,.16)}
-  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;
+  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:min(50px, 12vw);
     background:#d7a668;color:#1a1206;font-weight:800;text-decoration:none;font-size:1rem}
   @media(max-width:760px){.callbar{display:block}footer{padding-bottom:110px}}
 </style>
@@ -93,7 +93,7 @@
   <section class="hero wrap">
     <div class="hero-grid">
       <div class="plaque">
-        <p class="tag">Plumbing &middot; Ruthven, Ontario</p>
+        <p class="tag">Plumbing <span class="sep"> | </span> Ruthven, Ontario</p>
         <h1>Cal&rsquo;s Plumbing</h1>
         <p>For plumbing work in and around Ruthven, get in touch by phone or email. Both are listed here, along with our mailing address.</p>
       </div>
@@ -131,8 +131,10 @@
 
 <footer>
   <div class="wrap">
-    <span>Cal&rsquo;s Plumbing &middot; Ruthven, Ontario</span>
+    <span>Cal&rsquo;s Plumbing <span class="sep"> | </span> Ruthven, Ontario</span>
     <span><a href="tel:5197963217">(519) 796-3217</a></span>
+  </span>
+    </div>
   </div>
 </footer>
 

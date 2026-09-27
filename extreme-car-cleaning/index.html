@@ -118,7 +118,7 @@
 
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;
     padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(36,8,15,.97)}
-  .callbar a{display:flex;align-items:center;justify-content:center;min-height:50px;background:#f4e9db;
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);background:#f4e9db;
     color:#330c16;font-weight:800;text-decoration:none;font-size:.95rem}
   @media(max-width:760px){.callbar{display:block}}
 </style>
@@ -238,6 +238,8 @@
   <div class="wrap">
     <span>Extreme Car Cleaning · Tecumseh, Ontario</span>
     <span><a href="tel:5199655990">(519) 965-5990</a></span>
+  </span>
+    </div>
   </div>
 </footer>
 

@@ -155,7 +155,7 @@
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;
     padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(5,8,16,.97);
     border-top:1px solid var(--line)}
-  .callbar a{display:flex;align-items:center;justify-content:center;min-height:50px;background:#e8eef5;
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);background:#e8eef5;
     color:#08101c;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;text-decoration:none}
   @media(max-width:760px){.callbar{display:block}}
 </style>
@@ -353,6 +353,8 @@
   <div class="wrap">
     <span>Excelsior Auto Detailing — ceramic coating, PPF, window tint &amp; detailing · Windsor, Ontario</span>
     <span><a href="tel:5198908366" style="color:#cfdbe8;text-decoration:none">(519) 890-8366</a></span>
+  </span>
+    </div>
   </div>
 </footer>
 

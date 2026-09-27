@@ -56,7 +56,7 @@
   .hero h1 span.y{color:var(--signal)}
   .hero p.lead{color:#cfd3d8;font-size:1.05rem;max-width:46ch}
   .hero-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 24px;
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);padding:14px 24px;
     font-weight:800;font-size:.94rem;text-decoration:none;letter-spacing:.02em}
   .btn.y{background:var(--signal);color:#151004}
   .btn.o{border:2px solid rgba(255,255,255,.34);color:var(--white)}
@@ -122,7 +122,7 @@
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;
     background:rgba(10,12,14,.97);border-top:1px solid var(--line);
     padding:11px 16px calc(11px + env(safe-area-inset-bottom))}
-  .callbar a{display:flex;align-items:center;justify-content:center;min-height:50px;background:var(--signal);
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);background:var(--signal);
     color:#151004;font-weight:800;text-decoration:none;font-size:1rem}
   @media(max-width:760px){.callbar{display:block} footer{padding-bottom:118px}}
 </style>
@@ -154,7 +154,7 @@
   <section class="hero">
     <div class="wrap hero-in">
       <div>
-        <p class="eyebrow">Servicing Windsor / Essex &middot; Residential &middot; Commercial &middot; Industrial</p>
+        <p class="eyebrow">Servicing Windsor / Essex <span class="sep"> | </span> Residential <span class="sep"> | </span> Commercial <span class="sep"> | </span> Industrial</p>
         <h1>
           <span>Over 20 years</span>
           <span class="y">of experience.</span>
@@ -175,7 +175,7 @@
           <dt>Location</dt>
           <dd>Windsor, Ontario, Canada</dd>
           <dt>Work</dt>
-          <dd>Residential &middot; Commercial &middot; Industrial</dd>
+          <dd>Residential <span class="sep"> | </span> Commercial <span class="sep"> | </span> Industrial</dd>
         </dl>
       </aside>
     </div>
@@ -241,7 +241,7 @@
   <div class="cert">
     <div class="cert-in wrap">
       <b>ESA / ECRA #7014742</b>
-      <span>Fully licensed and insured electrical contractor &middot; Windsor, Ontario, Canada</span>
+      <span>Fully licensed and insured electrical contractor <span class="sep"> | </span> Windsor, Ontario, Canada</span>
     </div>
   </div>
 
@@ -267,8 +267,10 @@
 
 <footer>
   <div class="wrap">
-    <span>Bell Electric &mdash; Electrical contractor &middot; Residential, commercial, industrial &middot; Windsor, Ontario, Canada &middot; ESA/ECRA #7014742</span>
-    <span><a href="tel:5197960701">519-796-0701</a> &middot; <a href="mailto:bellelectric.ltd21@gmail.com">bellelectric.ltd21@gmail.com</a></span>
+    <span>Bell Electric &mdash; Electrical contractor <span class="sep"> | </span> Residential, commercial, industrial <span class="sep"> | </span> Windsor, Ontario, Canada <span class="sep"> | </span> ESA/ECRA #7014742</span>
+    <span><a href="tel:5197960701">519-796-0701</a> <span class="sep"> | </span> <a href="mailto:bellelectric.ltd21@gmail.com">bellelectric.ltd21@gmail.com</a></span>
+  </span>
+    </div>
   </div>
 </footer>
 

@@ -144,7 +144,7 @@
 
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;
     padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(13,18,48,.97)}
-  .callbar a{display:flex;align-items:center;justify-content:center;min-height:50px;background:#fff;
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);background:#fff;
     color:var(--ink);font-weight:800;text-decoration:none;font-size:.95rem}
   @media(max-width:760px){.callbar{display:block}}
 </style>
@@ -337,6 +337,8 @@
       <p><a href="tel:5198197713">519-819-7713</a></p>
       <p><a href="mailto:info@detailingwindsor.com">info@detailingwindsor.com</a></p>
       <p>13165 Tecumseh Road East, Unit K, Windsor, Ontario</p>
+    </div>
+  </span>
     </div>
   </div>
 </footer>

@@ -16,7 +16,7 @@
     font:16px/1.68 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
     -webkit-font-smoothing:antialiased}
   h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.14;margin:0 0 .5em;letter-spacing:-.005em}
-  h1{font-size:clamp(2rem,5.4vw,3.5rem);font-weight:400}
+  h1{font-size:clamp(1.6rem,5.4vw,3rem)@media(max-width:420px){font-size:clamp(1.4rem,5vw,2.6rem)};font-weight:400}
   h2{font-size:clamp(1.45rem,3.3vw,2.15rem);font-weight:400}
   h3{font-size:1.15rem;font-weight:700;font-family:inherit;letter-spacing:0}
   p{margin:0 0 1em}
@@ -50,13 +50,13 @@
   .hero-in{position:relative;display:grid;grid-template-columns:1.55fr .95fr;align-items:stretch;
     max-width:var(--wrap);margin:0 auto;padding:0 22px}
   @media(max-width:920px){.hero-in{grid-template-columns:1fr;padding-bottom:6px}}
-  .hero-copy{padding:74px 46px 74px 0}
+  .hero-copy{padding:clamp(24px,6vw,54px) clamp(16px,4vw,24px) clamp(24px,6vw,54px) 0}
   @media(max-width:920px){.hero-copy{padding:54px 0 30px}}
   .hero h1{color:#fff;max-width:20ch}
   .hero .kicker{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--copper-2);margin-bottom:18px}
   .hero p.lede{font-size:1.06rem;color:#cbd6dd;max-width:50ch}
   .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);padding:0 26px;
     font-weight:700;text-decoration:none;letter-spacing:.02em;border:1px solid transparent}
   .btn-solid{background:var(--copper);color:#fff}
   .btn-line{border-color:rgba(255,255,255,.4);color:#fff}
@@ -139,7 +139,7 @@
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:none;
     padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(7,17,26,.97);
     border-top:1px solid rgba(255,255,255,.16)}
-  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;
+  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:min(50px, 12vw);
     background:var(--copper);color:#fff;font-weight:800;text-decoration:none;font-size:1rem}
   @media(max-width:760px){.callbar{display:block}footer{padding-bottom:110px}}
 </style>
@@ -152,7 +152,7 @@
   <div class="bar-in">
     <span>Drain &amp; sewer cleaning</span>
     <span>Phone support 24/7</span>
-    <span class="sp">Windsor, Ontario &middot; <a href="tel:5192586943">519-258-6943</a></span>
+    <span class="sp">Windsor, Ontario <span class="sep"> | </span> <a href="tel:5192586943">519-258-6943</a></span>
   </div>
 </div>
 
@@ -189,7 +189,7 @@
           <span>Second line</span>
           <strong>519-980-3826</strong>
         </a>
-        <p>Fast emergency service &middot; 1032 Bruce Ave, Windsor, Ontario, N9A 4X9</p>
+        <p>Fast emergency service <span class="sep"> | </span> 1032 Bruce Ave, Windsor, Ontario, N9A 4X9</p>
       </aside>
     </div>
   </section>
@@ -302,8 +302,11 @@
 
 <footer>
   <div class="wrap">
-    <span>All Star Electric Eel Drainage &amp; Plumbing &middot; Windsor, Ontario</span>
+    <div class="footer-contacts">
+      <span>All Star Electric Eel Drainage &amp; Plumbing <span class="sep"> | </span> Windsor, Ontario</span>
     <span><a href="tel:5192586943">519-258-6943</a> &nbsp;/&nbsp; <a href="tel:5199803826">519-980-3826</a></span>
+  </span>
+    </div>
   </div>
 </footer>
 

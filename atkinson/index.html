@@ -50,7 +50,7 @@
   .hero h1{max-width:24ch;margin:0 auto .45em}
   .hero p{max-width:66ch;margin:0 auto 1em;color:#3d3a30;font-size:1.04rem}
   .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);padding:0 28px;
     text-decoration:none;font-weight:700;letter-spacing:.02em;border-radius:2px}
   .btn-a{background:var(--forest);color:#fff}
   .btn-b{border:1px solid var(--forest);color:var(--forest)}
@@ -107,7 +107,7 @@
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:none;
     padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(20,53,42,.97);
     border-top:1px solid rgba(255,255,255,.16)}
-  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;
+  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:min(50px, 12vw);
     background:var(--brass-2);color:#20180a;font-weight:800;text-decoration:none;font-size:1rem;border-radius:2px}
   @media(max-width:760px){.callbar{display:block}footer{padding-bottom:110px}}
 </style>
@@ -118,7 +118,7 @@
 
 <header class="masthead">
   <div class="mast-in">
-    <a class="mast-name" href="#top"><b>Atkinson Plumbing</b><span>Amherstburg &middot; Windsor-Essex County</span></a>
+    <a class="mast-name" href="#top"><b>Atkinson Plumbing</b><span>Amherstburg <span class="sep"> | </span> Windsor-Essex County</span></a>
     <nav class="centred" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#work">Our Work</a>
@@ -239,8 +239,10 @@
 
 <footer>
   <div class="wrap">
-    <span>Atkinson Plumbing &middot; 5448 Concession Road 5 North, Amherstburg, ON, N9V 2Y9</span>
+    <span>Atkinson Plumbing <span class="sep"> | </span> 5448 Concession Road 5 North, Amherstburg, ON, N9V 2Y9</span>
     <span><a href="tel:5197363293">(519) 736-3293</a></span>
+  </span>
+    </div>
   </div>
 </footer>
 

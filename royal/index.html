@@ -67,7 +67,7 @@
     font-weight:800;margin:22px 0 0}
   .hero p.lede{max-width:62ch;margin:18px auto 0;font-size:1.06rem}
   .btnrow{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);
     padding:0 30px;font-weight:700;text-decoration:none;letter-spacing:.06em;
     text-transform:uppercase;font-size:.82rem;border:1px solid var(--gold)}
   .btn-fill{background:var(--gold);color:#0a0b0d}
@@ -186,7 +186,7 @@
   <section class="hero">
     <div class="wrap center">
       <div class="crest" aria-hidden="true"></div>
-      <p class="est">Est. 1998 &middot; Serving all of Ontario</p>
+      <p class="est">Est. 1998 <span class="sep"> | </span> Serving all of Ontario</p>
       <h1>Cleaning done with <em>Royal Precision</em></h1>
       <p class="lede">Ontario&rsquo;s premier commercial and industrial cleaning partner. Serving Windsor, London, Sarnia, Toronto and all of Ontario. Owner-operated, locally rooted, uncompromising in every detail.</p>
       <div class="btnrow">
@@ -341,7 +341,7 @@
 
   <footer>
     <div class="wrap">
-      <span>RCS Royal Cleaning Systems &middot; Serving all of Ontario</span>
+      <span>RCS Royal Cleaning Systems <span class="sep"> | </span> Serving all of Ontario</span>
       <span><a href="tel:5199823940">519.982.3940</a></span>
     </div>
   </footer>

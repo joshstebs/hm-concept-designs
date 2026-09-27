@@ -57,7 +57,7 @@
   .hero h1 em{font-style:normal;color:var(--indigo)}
   .hero .lede{font-size:1.07rem;max-width:54ch}
   .btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);padding:0 26px;
     border-radius:4px;text-decoration:none;font-weight:750;border:1px solid var(--indigo)}
   .btn-fill{background:var(--indigo);color:#fff}
   .btn-line{color:var(--indigo)}
@@ -182,7 +182,7 @@
 <div class="strip">
   <div class="strip-in">
     <a class="name" href="#top"><i aria-hidden="true"></i>Town Cleaning</a>
-    <span class="hours">Mon &ndash; Sat &middot; 09:00 AM &ndash; 08:00 PM</span>
+    <span class="hours">Mon &ndash; Sat <span class="sep"> | </span> 09:00 AM &ndash; 08:00 PM</span>
     <nav>
       <a href="#services">Services</a>
       <a href="#process">How we work</a>
@@ -468,7 +468,7 @@
           <li><a href="tel:2266223857">226-622-3857</a></li>
           <li><a href="mailto:admin@towncleaning.ca">admin@towncleaning.ca</a></li>
           <li>Offices: Listowel, Windsor, Chatham and Woodstock</li>
-          <li><a href="#services">Services</a> &middot; <a href="#faq">FAQs</a> &middot; <a href="#areas">Areas</a></li>
+          <li><a href="#services">Services</a> <span class="sep"> | </span> <a href="#faq">FAQs</a> <span class="sep"> | </span> <a href="#areas">Areas</a></li>
         </ul>
       </div>
       <div class="legal">

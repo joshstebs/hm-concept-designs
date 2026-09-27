@@ -141,7 +141,7 @@
   /* mobile call bar */
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;padding:11px 14px calc(11px + env(safe-area-inset-bottom));
     background:rgba(8,8,10,.97);border-top:1px solid rgba(217,164,76,.34)}
-  .callbar a{display:flex;align-items:center;justify-content:center;min-height:50px;background:var(--gold);
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:min(50px, 12vw);background:var(--gold);
     color:#16120a;font-weight:800;text-decoration:none;letter-spacing:.05em;text-transform:uppercase;font-size:.86rem}
   @media(max-width:760px){.callbar{display:block}}
 </style>
@@ -290,6 +290,8 @@
   <div class="wrap">
     <span>Cardude Detailing — interior &amp; exterior car detailing · Windsor, Ontario</span>
     <span><a href="tel:2269611796">+1 (226) 961-1796</a></span>
+  </span>
+    </div>
   </div>
 </footer>
 
