@@ -1,454 +1,456 @@
 {
- "all-star-electric-eel": {
-  "source": "https://www.allstarplumbinganddrainage.ca/",
-  "title": "All Star Electric Eel Drainage & Plumbing",
-  "tel_links": [
-   "tel:5192586943",
-   "tel:5199803826"
-  ],
-  "phones": [
-   "519-258-6943",
-   "519-980-3826"
-  ],
-  "chars": 2189
- },
- "atkinson": {
-  "source": "https://www.hotplumbing.com/",
-  "title": "Atkinson Plumbing",
-  "tel_links": [
-   "tel:(519) 736-3293"
-  ],
-  "phones": [
-   "(519) 736-3293"
-  ],
-  "chars": 2448
- },
- "cals": {
-  "source": "https://calsplumbing.ca/",
-  "title": "Cal's Plumbing",
-  "tel_links": [],
-  "phones": [
-   "(519) 796-3217"
-  ],
-  "chars": 155
- },
- "farr-better": {
-  "source": "https://farrbetterplumbing.ca/",
-  "title": "Plumbing Service in Windsor and Essex County - Farr Better Plumbing",
-  "tel_links": [
-   "tel:226-759-1809"
-  ],
-  "phones": [
-   "226-759-1809"
-  ],
-  "chars": 3333
- },
- "hp": {
-  "source": "https://www.hpplumbingltd.ca/",
-  "title": "Home | HP Plumbing | Leamington, ON",
-  "tel_links": [
-   "tel:(519) 564-7356"
-  ],
-  "phones": [
-   "(519) 564-7356"
-  ],
-  "chars": 11247
- },
- "melvilles": {
-  "source": "https://melvillesplumbing.ca/",
-  "title": "Melville's Plumbing | Trusted Plumbing Services in Windsor, Ontario",
-  "tel_links": [],
-  "phones": [],
-  "chars": 0
- },
- "northstar": {
-  "source": "https://northstarplumbing.ca/",
-  "title": "Windsor Plumbing Company - Northstar Plumbing",
-  "tel_links": [
-   "tel:",
-   "tel:(519)944-5555",
-   "tel:5199445555"
-  ],
-  "phones": [
-   "(519) 944-5555"
-  ],
-  "chars": 5360
- },
- "plumb-doc": {
-  "source": "https://plumbdoc.ca/",
-  "title": "Plumb Doc Inc",
-  "tel_links": [
-   "tel:(519) 996-4381",
-   "tel:5199964381"
-  ],
-  "phones": [
-   "(519) 996-4381",
-   "519-996-4381"
-  ],
-  "chars": 2048
- },
- "plumbing-now": {
-  "source": "https://www.plumbingnow.com/",
-  "title": "Emergency Plumbing in Windsor and Essex County | Home | Plumbing Now",
-  "tel_links": [
-   "tel:519-972-9876"
-  ],
-  "phones": [
-   "519-972-9876",
-   "519.972.9876"
-  ],
-  "chars": 2113
- },
- "r-gendreau": {
-  "source": "http://gendreauplumbing.com/contact.html",
-  "title": "R. Gendreau Plumbing - Windsor, Ontario | Plumbing Services | Bathroom Remodeling | Kitchen Remodeling | Fauce",
-  "tel_links": [],
-  "phones": [
-   "(519) 979-8068"
-  ],
-  "chars": 1526
- },
- "your-plumber": {
-  "source": "https://your-plumber.com/",
-  "title": "Plumber Windsor & Leamington | 24/7 Emergency & Renovations",
-  "tel_links": [
-   "tel:519-326-5225",
-   "tel:519-973-4545"
-  ],
-  "phones": [
-   "519 326 5225",
-   "519 973 4545"
-  ],
-  "chars": 2405
- },
- "busy-z": {
-  "source": "https://www.busyzcleaning.ca/",
-  "title": "Professional Cleaning Solutions in Windsor, ON",
-  "tel_links": [
-   "tel:226-626-2261"
-  ],
-  "phones": [
-   "(226) 626-2261"
-  ],
-  "chars": 2285
- },
- "newclean-janitorial": {
-  "source": "http://newclean.ca/",
-  "title": "Home - Windsor - Essex Premier Janitorial Services",
-  "tel_links": [],
-  "phones": [
-   "519-818-9718"
-  ],
-  "chars": 1842
- },
- "ontario-steam-carpet-duct": {
-  "source": "http://ontariosteam.ca/index.html",
-  "title": "Windsor Duct & Carpet Cleaning - Ontario Steam Carpet & Duct Cleaning",
-  "tel_links": [
-   "Tel:(519) 250-4456",
-   "tel:(519) 250-4456"
-  ],
-  "phones": [
-   "(519) 250-4456"
-  ],
-  "chars": 2359
- },
- "personal-choice-janitorial": {
-  "source": "https://www.personalchoicejanitorial.ca/",
-  "title": "Personal Choice Janitorial Services | Commercial Cleaning Windsor | Home",
-  "tel_links": [
-   "tel:519-979-0705"
-  ],
-  "phones": [
-   "519-979-0705"
-  ],
-  "chars": 1863
- },
- "ryco": {
-  "source": "https://rycosolutions.ca/",
-  "title": "#1 Local Window and Gutter Cleaning Experts | RYCO Solutions",
-  "tel_links": [
-   "tel:%20519%20-%20209%20-%203528",
-   "tel:519-209-3528"
-  ],
-  "phones": [],
-  "chars": 6476
- },
- "surya": {
-  "source": "https://suryacleaning.com/",
-  "title": "Surya Cleaning",
-  "tel_links": [
-   "tel:+15197917325"
-  ],
-  "phones": [
-   "(519) 791-7325"
-  ],
-  "chars": 6692
- },
- "town-cleaning": {
-  "source": "https://towncleaning.ca/",
-  "title": "Town Cleaning | Janitorial cleaning service in Ontario",
-  "tel_links": [
-   "tel:226-622-3857",
-   "tel:2266223857"
-  ],
-  "phones": [
-   "226-622-3857"
-  ],
-  "chars": 7507
- },
- "95-electric": {
-  "source": "http://www.95electric.com/",
-  "title": "95 Electric Inc. | Residential Electrician in Windsor and Essex County",
-  "tel_links": [
-   "tel:+15193507907"
-  ],
-  "phones": [
-   "519-350-7907"
-  ],
-  "chars": 5770
- },
- "jjs": {
-  "source": "https://www.jjselectricalservice.ca/",
-  "title": "JJS Electrical Service",
-  "tel_links": [],
-  "phones": [
-   "519-791-0573"
-  ],
-  "chars": 510
- },
- "mcb": {
-  "source": "https://www.mcbelectrical.ca/",
-  "title": "Electrical Contractors in Windsor, ON | MCB Electric",
-  "tel_links": [
-   "tel:(519) 962-5855"
-  ],
-  "phones": [
-   "(519) 962-5855"
-  ],
-  "chars": 6240
- },
- "rigid": {
-  "source": "https://www.rigidelectrical.ca/",
-  "title": "Home | Rigid Electric",
-  "tel_links": [],
-  "phones": [
-   "226-787-0039"
-  ],
-  "chars": 2991
- },
- "vaid-mechanical-electrical": {
-  "source": "https://vaidelectrical.ca/",
-  "title": "Vaid Mechanical & Electrical | Licensed Electricians in Windsor Essex",
-  "tel_links": [
-   "tel:5193006219"
-  ],
-  "phones": [
-   "519-300-6219"
-  ],
-  "chars": 9505
- },
- "langemann": {
-  "source": "https://langemannhvac.com/",
-  "title": "Heating Contractor Windsor-Essex | 24/7 Emergency Service",
-  "tel_links": [
-   "tel:%201(519)%20903-6038",
-   "tel:12269185781"
-  ],
-  "phones": [
-   "(226) 918-5781",
-   "(519) 903-6038"
-  ],
-  "chars": 9436
- },
- "pro-star": {
-  "source": "https://prostarhvacwindsor.ca/",
-  "title": "Pro Star HVAC",
-  "tel_links": [
-   "tel:519-981-8280"
-  ],
-  "phones": [
-   "519-981-8280"
-  ],
-  "chars": 12531
- },
- "temperate-control": {
-  "source": "https://www.temperaturecontrolsolutions.ca/",
-  "title": "Temperature Control Solutions | Commercial HVAC & Refrigeration Toronto & GTA",
-  "tel_links": [
-   "tel:4169977355",
-   "tel:6473517355"
-  ],
-  "phones": [],
-  "chars": 6326
- },
- "weir-bros": {
-  "source": "https://www.weirbros.ca/",
-  "title": "Residential, Commercial HVAC Contractor in Windsor, ON",
-  "tel_links": [
-   "tel:(519) 969-1144"
-  ],
-  "phones": [
-   "(519) 969-1144"
-  ],
-  "chars": 2913
- },
- "cardude": {
-  "source": "https://cardudedetailing.com/",
-  "title": "cardudedetailing.com \u2013 \u201cProfessional Car Detailing Services in Ontario, Canada.\u201d",
-  "tel_links": [
-   "tel:+12269611796"
-  ],
-  "phones": [
-   "(226) 961-1796"
-  ],
-  "chars": 5665
- },
- "convenient-perfection": {
-  "source": "https://convenientperfection.ca/",
-  "title": "Convenient Perfection | Auto Repair & Detailing Windsor ON",
-  "tel_links": [
-   "tel:+15199199964"
-  ],
-  "phones": [
-   "519-919-9964"
-  ],
-  "chars": 6444
- },
- "excelsior": {
-  "source": "https://www.excelsiordetailing.ca/",
-  "title": "Car Detailing & Ceramic Coating in Windsor, ON",
-  "tel_links": [
-   "tel:(519) 890-8366"
-  ],
-  "phones": [
-   "(519) 890-8366"
-  ],
-  "chars": 8323
- },
- "als": {
-  "source": "https://alsautorepair.ca/services",
-  "title": "Al's Auto Repair",
-  "tel_links": [],
-  "phones": [],
-  "chars": 1589
- },
- "finish-line": {
-  "source": "https://www.finishlineautoservice.ca/",
-  "title": "Finish Line Auto Service Windsor - car repair",
-  "tel_links": [
-   "tel:5192540002"
-  ],
-  "phones": [
-   "(519) 254-0002",
-   "519-254-0002"
-  ],
-  "chars": 1981
- },
- "oakway": {
-  "source": "https://oakwayauto.com/",
-  "title": "Oakway Automotive - 40 years of Excellence and Quality",
-  "tel_links": [],
-  "phones": [],
-  "chars": 989
- },
- "dhc-mechanical": {
-  "source": "https://dhcmechanical.com/",
-  "title": "Plumbing, Heating & AC Services in Leamington ON | DH&C Mechanical",
-  "tel_links": [
-   "tel:519-326-6054"
-  ],
-  "phones": [
-   "(519) 326-6054"
-  ],
-  "chars": 1459
- },
- "pro-trades": {
-  "source": "https://protrades.ca/",
-  "title": "Pro Trades: HVAC, Plumber, Electrical Contractor - Windsor, Tecumseh, LaSalle, Lakeshore | Pro Trades Mechanic",
-  "tel_links": [
-   "tel:(519) 945-8800"
-  ],
-  "phones": [
-   "(519) 945-8800",
-   "519-945-8800"
-  ],
-  "chars": 5044
- },
- "windsor-emergency": {
-  "source": "http://www.windsoremergencyplumbing.com/",
-  "title": "Windsor Emergency Plumbing-Windsor Plumber, Plumbing Contractors",
-  "tel_links": [],
-  "phones": [
-   "(519) 259-2262",
-   "(519) 977-4952",
-   "519-259-2262"
-  ],
-  "chars": 2525
- },
- "mister-hq": {
-  "source": "https://www.misterhqgroup.ca/",
-  "title": "Mister HQ",
-  "tel_links": [],
-  "phones": [
-   "(519) 962-6437"
-  ],
-  "chars": 1416
- },
- "titans-tidy": {
-  "source": "https://www.titanstidycleaners.org/",
-  "title": "Residential & Commercial Cleaning in Windsor",
-  "tel_links": [
-   "tel:+1 905 781 8935",
-   "tel:+1 905-781-8935"
-  ],
-  "phones": [],
-  "chars": 1895
- },
- "bell": {
-  "source": "http://www.bellelectric.ca/about-us",
-  "title": "About Us \u2013 Bell Electric",
-  "tel_links": [
-   "tel:5197960701"
-  ],
-  "phones": [
-   "519-796-0701",
-   "519.796.0701"
-  ],
-  "chars": 1230
- },
- "fresh-air-exchange": {
-  "source": "https://www.freshairexchange.com/",
-  "title": "Windsor Residential Duct Cleaning - Fresh Air Exchange",
-  "tel_links": [
-   "tel:+15199446803"
-  ],
-  "phones": [
-   "519-944-6803"
-  ],
-  "chars": 4246
- },
- "piskeys-mobile": {
-  "source": "https://www.detailingwindsor.ca/",
-  "title": "Auto Detailing, Ceramic Coating, PPF & Paint Protection in Windsor | Piskeys Mobile Auto Detailing",
-  "tel_links": [
-   "tel:1-519-819-7713",
-   "tel:519-819-7713"
-  ],
-  "phones": [
-   "519-819-7713"
-  ],
-  "chars": 7304
- },
- "royal": {
-  "source": "https://rcssystems.ca/",
-  "title": "Royal Cleaning Systems | Windsor & Essex County",
-  "tel_links": [
-   "tel:5199823940"
-  ],
-  "phones": [
-   "519.982.3940"
-  ],
-  "chars": 4355
- }
+  "all-star-electric-eel": {
+    "source": "https://www.allstarplumbinganddrainage.ca/",
+    "title": "All Star Electric Eel Drainage & Plumbing",
+    "tel_links": [
+      "tel:5192586943",
+      "tel:5199803826"
+    ],
+    "phones": [
+      "519-258-6943",
+      "519-980-3826"
+    ],
+    "chars": 2189
+  },
+  "atkinson": {
+    "source": "https://www.hotplumbing.com/",
+    "title": "Atkinson Plumbing",
+    "tel_links": [
+      "tel:(519) 736-3293"
+    ],
+    "phones": [
+      "(519) 736-3293"
+    ],
+    "chars": 2448
+  },
+  "cals": {
+    "source": "https://calsplumbing.ca/",
+    "title": "Cal's Plumbing",
+    "tel_links": [],
+    "phones": [
+      "(519) 796-3217"
+    ],
+    "chars": 155
+  },
+  "farr-better": {
+    "source": "https://farrbetterplumbing.ca/",
+    "title": "Plumbing Service in Windsor and Essex County - Farr Better Plumbing",
+    "tel_links": [
+      "tel:226-759-1809"
+    ],
+    "phones": [
+      "226-759-1809"
+    ],
+    "chars": 3333
+  },
+  "hp": {
+    "source": "https://www.hpplumbingltd.ca/",
+    "title": "Home | HP Plumbing | Leamington, ON",
+    "tel_links": [
+      "tel:(519) 564-7356"
+    ],
+    "phones": [
+      "(519) 564-7356"
+    ],
+    "chars": 11247
+  },
+  "melvilles": {
+    "source": "https://melvillesplumbing.ca/",
+    "title": "Melville's Plumbing | Trusted Plumbing Services in Windsor, Ontario",
+    "tel_links": [],
+    "phones": [],
+    "chars": 0
+  },
+  "northstar": {
+    "source": "https://northstarplumbing.ca/",
+    "title": "Windsor Plumbing Company - Northstar Plumbing",
+    "tel_links": [
+      "tel:",
+      "tel:(519)944-5555",
+      "tel:5199445555"
+    ],
+    "phones": [
+      "(519) 944-5555"
+    ],
+    "chars": 5360
+  },
+  "plumb-doc": {
+    "source": "https://plumbdoc.ca/",
+    "title": "Plumb Doc Inc",
+    "tel_links": [
+      "tel:(519) 996-4381",
+      "tel:5199964381"
+    ],
+    "phones": [
+      "(519) 996-4381",
+      "519-996-4381"
+    ],
+    "chars": 2048
+  },
+  "plumbing-now": {
+    "source": "https://www.plumbingnow.com/",
+    "title": "Emergency Plumbing in Windsor and Essex County | Home | Plumbing Now",
+    "tel_links": [
+      "tel:519-972-9876"
+    ],
+    "phones": [
+      "519-972-9876",
+      "519.972.9876"
+    ],
+    "chars": 2113
+  },
+  "r-gendreau": {
+    "source": "http://gendreauplumbing.com/contact.html",
+    "title": "R. Gendreau Plumbing - Windsor, Ontario | Plumbing Services | Bathroom Remodeling | Kitchen Remodeling | Fauce",
+    "tel_links": [],
+    "phones": [
+      "(519) 979-8068"
+    ],
+    "chars": 1526
+  },
+  "your-plumber": {
+    "source": "https://your-plumber.com/",
+    "title": "Plumber Windsor & Leamington | 24/7 Emergency & Renovations",
+    "tel_links": [
+      "tel:519-326-5225",
+      "tel:519-973-4545"
+    ],
+    "phones": [
+      "519 326 5225",
+      "519 973 4545"
+    ],
+    "chars": 2405
+  },
+  "busy-z": {
+    "source": "https://www.busyzcleaning.ca/",
+    "title": "Professional Cleaning Solutions in Windsor, ON",
+    "tel_links": [
+      "tel:226-626-2261"
+    ],
+    "phones": [
+      "(226) 626-2261"
+    ],
+    "chars": 2285
+  },
+  "newclean-janitorial": {
+    "source": "http://newclean.ca/",
+    "title": "Home - Windsor - Essex Premier Janitorial Services",
+    "tel_links": [],
+    "phones": [
+      "519-818-9718"
+    ],
+    "chars": 1842
+  },
+  "ontario-steam-carpet-duct": {
+    "source": "http://ontariosteam.ca/index.html",
+    "title": "Windsor Duct & Carpet Cleaning - Ontario Steam Carpet & Duct Cleaning",
+    "tel_links": [
+      "Tel:(519) 250-4456",
+      "tel:(519) 250-4456"
+    ],
+    "phones": [
+      "(519) 250-4456"
+    ],
+    "chars": 2359
+  },
+  "personal-choice-janitorial": {
+    "source": "https://www.personalchoicejanitorial.ca/",
+    "title": "Personal Choice Janitorial Services | Commercial Cleaning Windsor | Home",
+    "tel_links": [
+      "tel:519-979-0705"
+    ],
+    "phones": [
+      "519-979-0705"
+    ],
+    "chars": 1863
+  },
+  "ryco": {
+    "source": "https://rycosolutions.ca/",
+    "title": "#1 Local Window and Gutter Cleaning Experts | RYCO Solutions",
+    "tel_links": [
+      "tel:%20519%20-%20209%20-%203528",
+      "tel:519-209-3528"
+    ],
+    "phones": [],
+    "chars": 6476
+  },
+  "surya": {
+    "source": "https://suryacleaning.com/",
+    "title": "Surya Cleaning",
+    "tel_links": [
+      "tel:+15197917325"
+    ],
+    "phones": [
+      "(519) 791-7325"
+    ],
+    "chars": 6692
+  },
+  "town-cleaning": {
+    "source": "https://towncleaning.ca/",
+    "title": "Town Cleaning | Janitorial cleaning service in Ontario",
+    "tel_links": [
+      "tel:226-622-3857",
+      "tel:2266223857"
+    ],
+    "phones": [
+      "226-622-3857"
+    ],
+    "chars": 7507
+  },
+  "95-electric": {
+    "source": "http://www.95electric.com/",
+    "title": "95 Electric Inc. | Residential Electrician in Windsor and Essex County",
+    "tel_links": [
+      "tel:+15193507907"
+    ],
+    "phones": [
+      "519-350-7907"
+    ],
+    "chars": 5770
+  },
+  "jjs": {
+    "source": "https://www.jjselectricalservice.ca/",
+    "title": "JJS Electrical Service",
+    "tel_links": [],
+    "phones": [
+      "519-791-0573"
+    ],
+    "chars": 510
+  },
+  "mcb": {
+    "source": "https://www.mcbelectrical.ca/",
+    "title": "Electrical Contractors in Windsor, ON | MCB Electric",
+    "tel_links": [
+      "tel:(519) 962-5855"
+    ],
+    "phones": [
+      "(519) 962-5855"
+    ],
+    "chars": 6240
+  },
+  "rigid": {
+    "source": "https://www.rigidelectrical.ca/",
+    "title": "Home | Rigid Electric",
+    "tel_links": [],
+    "phones": [
+      "226-787-0039"
+    ],
+    "chars": 2991
+  },
+  "vaid-mechanical-electrical": {
+    "source": "https://vaidelectrical.ca/",
+    "title": "Vaid Mechanical & Electrical | Licensed Electricians in Windsor Essex",
+    "tel_links": [
+      "tel:5193006219"
+    ],
+    "phones": [
+      "519-300-6219"
+    ],
+    "chars": 9505
+  },
+  "langemann": {
+    "source": "https://langemannhvac.com/",
+    "title": "Heating Contractor Windsor-Essex | 24/7 Emergency Service",
+    "tel_links": [
+      "tel:%201(519)%20903-6038",
+      "tel:12269185781"
+    ],
+    "phones": [
+      "(226) 918-5781",
+      "(519) 903-6038"
+    ],
+    "chars": 9436
+  },
+  "pro-star": {
+    "source": "https://prostarhvacwindsor.ca/",
+    "title": "Pro Star HVAC",
+    "tel_links": [
+      "tel:519-981-8280"
+    ],
+    "phones": [
+      "519-981-8280"
+    ],
+    "chars": 12531
+  },
+  "temperate-control": {
+    "source": "https://www.temperaturecontrolsolutions.ca/",
+    "title": "Temperature Control Solutions | Commercial HVAC & Refrigeration Toronto & GTA",
+    "tel_links": [
+      "tel:4169977355",
+      "tel:6473517355"
+    ],
+    "phones": [],
+    "chars": 6326,
+    "identity_status": "needs_review",
+    "review_reason": "Source title names Temperature Control Solutions in Toronto/GTA; target is a Windsor/Essex prospect named Temperate Control. Do not build or send until matched to the business's own site."
+  },
+  "weir-bros": {
+    "source": "https://www.weirbros.ca/",
+    "title": "Residential, Commercial HVAC Contractor in Windsor, ON",
+    "tel_links": [
+      "tel:(519) 969-1144"
+    ],
+    "phones": [
+      "(519) 969-1144"
+    ],
+    "chars": 2913
+  },
+  "cardude": {
+    "source": "https://cardudedetailing.com/",
+    "title": "cardudedetailing.com – “Professional Car Detailing Services in Ontario, Canada.”",
+    "tel_links": [
+      "tel:+12269611796"
+    ],
+    "phones": [
+      "(226) 961-1796"
+    ],
+    "chars": 5665
+  },
+  "convenient-perfection": {
+    "source": "https://convenientperfection.ca/",
+    "title": "Convenient Perfection | Auto Repair & Detailing Windsor ON",
+    "tel_links": [
+      "tel:+15199199964"
+    ],
+    "phones": [
+      "519-919-9964"
+    ],
+    "chars": 6444
+  },
+  "excelsior": {
+    "source": "https://www.excelsiordetailing.ca/",
+    "title": "Car Detailing & Ceramic Coating in Windsor, ON",
+    "tel_links": [
+      "tel:(519) 890-8366"
+    ],
+    "phones": [
+      "(519) 890-8366"
+    ],
+    "chars": 8323
+  },
+  "als": {
+    "source": "https://alsautorepair.ca/services",
+    "title": "Al's Auto Repair",
+    "tel_links": [],
+    "phones": [],
+    "chars": 1589
+  },
+  "finish-line": {
+    "source": "https://www.finishlineautoservice.ca/",
+    "title": "Finish Line Auto Service Windsor - car repair",
+    "tel_links": [
+      "tel:5192540002"
+    ],
+    "phones": [
+      "(519) 254-0002",
+      "519-254-0002"
+    ],
+    "chars": 1981
+  },
+  "oakway": {
+    "source": "https://oakwayauto.com/",
+    "title": "Oakway Automotive - 40 years of Excellence and Quality",
+    "tel_links": [],
+    "phones": [],
+    "chars": 989
+  },
+  "dhc-mechanical": {
+    "source": "https://dhcmechanical.com/",
+    "title": "Plumbing, Heating & AC Services in Leamington ON | DH&C Mechanical",
+    "tel_links": [
+      "tel:519-326-6054"
+    ],
+    "phones": [
+      "(519) 326-6054"
+    ],
+    "chars": 1459
+  },
+  "pro-trades": {
+    "source": "https://protrades.ca/",
+    "title": "Pro Trades: HVAC, Plumber, Electrical Contractor - Windsor, Tecumseh, LaSalle, Lakeshore | Pro Trades Mechanic",
+    "tel_links": [
+      "tel:(519) 945-8800"
+    ],
+    "phones": [
+      "(519) 945-8800",
+      "519-945-8800"
+    ],
+    "chars": 5044
+  },
+  "windsor-emergency": {
+    "source": "http://www.windsoremergencyplumbing.com/",
+    "title": "Windsor Emergency Plumbing-Windsor Plumber, Plumbing Contractors",
+    "tel_links": [],
+    "phones": [
+      "(519) 259-2262",
+      "(519) 977-4952",
+      "519-259-2262"
+    ],
+    "chars": 2525
+  },
+  "mister-hq": {
+    "source": "https://www.misterhqgroup.ca/",
+    "title": "Mister HQ",
+    "tel_links": [],
+    "phones": [
+      "(519) 962-6437"
+    ],
+    "chars": 1416
+  },
+  "titans-tidy": {
+    "source": "https://www.titanstidycleaners.org/",
+    "title": "Residential & Commercial Cleaning in Windsor",
+    "tel_links": [
+      "tel:+1 905 781 8935",
+      "tel:+1 905-781-8935"
+    ],
+    "phones": [],
+    "chars": 1895
+  },
+  "bell": {
+    "source": "http://www.bellelectric.ca/about-us",
+    "title": "About Us – Bell Electric",
+    "tel_links": [
+      "tel:5197960701"
+    ],
+    "phones": [
+      "519-796-0701",
+      "519.796.0701"
+    ],
+    "chars": 1230
+  },
+  "fresh-air-exchange": {
+    "source": "https://www.freshairexchange.com/",
+    "title": "Windsor Residential Duct Cleaning - Fresh Air Exchange",
+    "tel_links": [
+      "tel:+15199446803"
+    ],
+    "phones": [
+      "519-944-6803"
+    ],
+    "chars": 4246
+  },
+  "piskeys-mobile": {
+    "source": "https://www.detailingwindsor.ca/",
+    "title": "Auto Detailing, Ceramic Coating, PPF & Paint Protection in Windsor | Piskeys Mobile Auto Detailing",
+    "tel_links": [
+      "tel:1-519-819-7713",
+      "tel:519-819-7713"
+    ],
+    "phones": [
+      "519-819-7713"
+    ],
+    "chars": 7304
+  },
+  "royal": {
+    "source": "https://rcssystems.ca/",
+    "title": "Royal Cleaning Systems | Windsor & Essex County",
+    "tel_links": [
+      "tel:5199823940"
+    ],
+    "phones": [
+      "519.982.3940"
+    ],
+    "chars": 4355
+  }
 }
