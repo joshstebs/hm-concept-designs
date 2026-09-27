@@ -5,7 +5,8 @@
 **Why it exists:** the owner reviewed award-level sites and wants our concepts to match their
 visual appeal, motion, and interactivity — adapted to small local businesses.
 **Source teardowns (Sept 27, 2026):** Audemars Piguet, ClickUp, NCOA, Lovable's 2026 trends
-article, IMPACT's 14 award-winning sites. Full notes in `teardowns/`.
+article, IMPACT's 14 award-winning sites, OXMAN, Ollivere, Chartogne-Taillet, Firewatch,
+Bruno Simon, Superlist, Marcel, and r/web_design's most-loved thread. Full notes in `teardowns/`.
 
 **Golden rule:** every concept page must feel *designed*, not templated. Fewer elements,
 each doing one job. One strong photo beats a slider. Motion must be purposeful —
@@ -144,7 +145,46 @@ Apply P6 scroll-reveal throughout, P8 em-dash links in body sections.
 - Lorem ipsum or invented claims — every fact traces to the business's own site.
 - Motion without a pause control; parallax that fights scrolling; hover-only content.
 
+## 6. Signature interactive mechanics (from the interactive teardowns)
+
+Each concept page should carry ONE signature interaction from this menu — the one that
+best fits the business. Full notes in `teardowns/oxman-interactive.md`,
+`teardowns/ollivere.md`, `teardowns/chartogne-taillet-firewatch.md`,
+`teardowns/bruno-simon.md`, `teardowns/superlist-marcel.md`.
+
+**Cinematic scroll:** scroll-scrubbed outline-to-fill headline (OXMAN) · timed full-bleed
+photo crossfade hero (OXMAN) · scroll-pinned before/after reveal (OXMAN — the single most
+persuasive pattern for transformation trades) · multi-layer parallax hero, 4–6 layers
+(Firewatch — ~30 lines of JS) · foreground "curtain wipe" section transition (Firewatch) ·
+scroll-driven mascot that destroys the pain point (Ollivere — one Lottie, no WebGL) ·
+scroll-scrubbed background color journey, problem → solution (Ollivere) · horizontal
+"service train" convoy driven by vertical scroll (Ollivere) · scroll-driven illustrated
+territory map of the service area (Chartogne-Taillet — the single biggest steal) ·
+scroll-velocity canvas particles, sawdust/leaves/sparks (Chartogne-Taillet).
+
+**Playful interaction (Bruno Simon — steal the patterns, not the engine):**
+proximity-reveal project hotspots on an illustrated service map · fast-travel map modal
+("Explore our work") · achievement-style lead-gen loop ("tour all 6 services to unlock a
+free inspection," localStorage + confetti) · cinematic GSAP section transitions ·
+playful micro-details (magnetic CTA cursor, elastic buttons, reactive tab title).
+
+**Conversion polish (Superlist, Marcel):** hero-level instant action widget — mini quote
+form in the hero (service + ZIP + date) · transparent tabbed service menu with prices ·
+named review cards + trust badge wall · always-visible "Open now" status + click-to-call
+bar (JS Date logic + tel:) · cursor-aware CTA glow (~15 lines JS).
+
+**Art direction systems:** heritage "engraved" system — paper grain, engraved serif,
+cadastral-map motifs (Chartogne-Taillet) · hollow-outline mega typography (OXMAN) ·
+hand-drawn doodle icon system via Figma → Lottie (Ollivere).
+
+**Community warnings (r/web_design thread):** if it's "better on desktop," it's not a good
+website — touch and reduced-motion states are acceptance criteria. Commit fully to one
+visual direction (minimal OR maximal), never a timid middle. Treat community enthusiasm
+as inspiration, not usability proof — validate speed, clarity, and the booking path on a
+real phone.
+
 ---
 
-*Playbook v1 — synthesized 2026-09-27 from five live-site teardowns in `teardowns/`.*
-*Update it when new patterns prove out; keep the anti-patterns list current.*
+*Playbook v2 — updated 2026-09-27 with interactive teardowns (OXMAN, Ollivere,
+Chartogne-Taillet, Firewatch, Bruno Simon, Superlist, Marcel, Reddit most-loved).
+Update it when new patterns prove out; keep the anti-patterns list current.*
