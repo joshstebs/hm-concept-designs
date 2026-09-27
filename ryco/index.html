@@ -30,7 +30,7 @@
   .concept b{color:#fff}
   /* nav */
   header.nav{background:rgba(247,249,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
-    position:sticky;top:33px;z-index:50}
+    position:relative;z-index:50}
   .nav-in{display:flex;align-items:center;gap:26px;padding:14px 22px;max-width:var(--wrap);margin:0 auto}
   .brand{font-weight:800;letter-spacing:.02em;font-size:1.12rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
   .brand span.mark{width:11px;height:11px;border-radius:3px;background:var(--accent);display:inline-block;transform:rotate(45deg)}
@@ -123,6 +123,9 @@
   .panel ol li{margin-bottom:10px}
   footer{background:#08161b;color:#93aab0;font-size:.86rem;padding:30px 0 96px}
   footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+  .hm-offer{background:#e2efe9;color:#102d2b;padding:54px 0}
+  .hm-offer h2{max-width:24ch}
+  .hm-offer p:last-child{max-width:55ch;font-size:1.08rem}
   /* sticky mobile call */
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
     padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(8,22,27,.96);
@@ -143,7 +146,7 @@
     <nav class="nav-links">
       <a href="#services">Services</a>
       <a href="#areas">Service Area</a>
-      <a href="#process">How It Works</a>
+      
       <a href="#faq">FAQ</a>
       <a class="nav-cta" href="tel:5192093528">519-209-3528</a>
     </nav>
@@ -156,7 +159,7 @@
       <div>
         <p class="eyebrow">Windsor-Essex exterior cleaning specialists</p>
         <h1>Cleaner windows, clear gutters, brighter property.</h1>
-        <p class="lede">RYCO Solutions handles window washing, eavestrough cleaning and pressure washing for homes and businesses across Windsor-Essex — using advanced techniques and eco-friendly products.</p>
+        <p class="lede">RYCO Solutions handles window washing, eavestrough cleaning and pressure washing for homes and businesses across Windsor-Essex .</p>
         <div class="btnrow">
           <a class="btn btn-primary" href="tel:5192093528">Call 519-209-3528</a>
           <a class="btn btn-ghost" href="#services">See our services</a>
@@ -170,7 +173,7 @@
       <aside class="card-quote">
         <div class="big">220<span style="font-size:1.2rem">°F</span></div>
         <h3 style="color:#fff;margin-top:8px">Hot water pressure washing</h3>
-        <p>Our pressure washing uses a powerful 220&nbsp;°F hot water solution to lift dirt and stains from driveways, concrete and stone, restoring the surface underneath.</p>
+        <p>RYCO describes its pressure washing as using a 220&nbsp;°F hot water solution to remove dirt and stains from exterior surfaces.</p>
       </aside>
     </div>
   </section>
@@ -180,7 +183,7 @@
       <div><b>3</b><small>Core services</small></div>
       <div><b>24/7</b><small>Availability</small></div>
       <div><b>24h</b><small>Quote turnaround</small></div>
-      <div><b>8+</b><small>Communities served</small></div>
+      <div><b>Local</b><small>Windsor-Essex service</small></div>
     </div>
   </div>
 
@@ -192,10 +195,9 @@
       <article>
         <div class="num">SERVICE 01</div>
         <h3>Window Cleaning</h3>
-        <p>Crystal clear, spotless glass inside and out, with screens and runners detailed as part of the job.</p>
+        <p>Window cleaning for residential and commercial properties.</p>
         <ul>
-          <li>Interior and exterior glass</li>
-          <li>Screens and runners</li>
+          <li>Residential and commercial</li>
           <li>Eco-friendly products</li>
         </ul>
       </article>
@@ -212,11 +214,11 @@
       <article>
         <div class="num">SERVICE 03</div>
         <h3>Pressure Washing</h3>
-        <p>Hot water washing that restores driveways, concrete, stone and siding without aggressive chemicals.</p>
+        <p>Hot water pressure washing to remove dirt and stains from exterior surfaces.</p>
         <ul>
           <li>220&nbsp;°F hot water solution</li>
-          <li>Surface-appropriate pressure</li>
-          <li>Stains, algae and grime</li>
+          <li>Dirt and stain removal</li>
+          <li>Exterior surfaces</li>
         </ul>
       </article>
     </div>
@@ -231,25 +233,6 @@
         <li>Windsor</li><li>LaSalle</li><li>Amherstburg</li><li>Kingsville</li>
         <li>Leamington</li><li>Tecumseh</li><li>Tilbury</li><li>Chatham-Kent</li>
       </ul>
-    </div>
-  </section>
-
-  <section id="process" class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2>From first call to finished job</h2>
-    <div class="steps">
-      <article>
-        <h3>Get a quote</h3>
-        <p>Call or send your details. You receive a service quote within 24 hours.</p>
-      </article>
-      <article>
-        <h3>Book your date</h3>
-        <p>Pick a time that works. You do not need to be home as long as we can reach the areas being cleaned.</p>
-      </article>
-      <article>
-        <h3>Job completed</h3>
-        <p>The work is done to a standard we stand behind, and the site is left tidy.</p>
-      </article>
     </div>
   </section>
 
@@ -317,6 +300,14 @@
           <li>Book the date and we take care of the rest.</li>
         </ol>
       </div>
+    </div>
+  </section>
+
+  <section class="hm-offer" aria-label="Harbour and Main concept offer">
+    <div class="wrap">
+      <p class="eyebrow">A note from Harbour &amp; Main</p>
+      <h2>Like what you see?</h2>
+      <p>Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p>
     </div>
   </section>
 </main>
