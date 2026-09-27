@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">Dental Care | Your Trusted Family Dentist</title>
+  <meta name="description" content="Quality dental care in a comfortable, welcoming environment.">
+  <link rel="stylesheet" href="../brand/tokens.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--color-text);
+      line-height: 1.6;
+      background: var(--color-background);
+    }
+
+    .header {
+      background: white;
+      border-bottom: 1px solid var(--color-border);
+      padding: var(--space-4) 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 var(--space-4);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+    }
+
+    .business-name {
+      font-size: var(--text-xl);
+      font-weight: 700;
+      color: var(--hm-navy);
+    }
+
+    .call-btn {
+      background: var(--hm-teal);
+      color: white;
+      padding: var(--space-3) var(--space-5);
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      font-weight: 700;
+      transition: all var(--transition-base);
+    }
+
+    .call-btn:hover {
+      background: #238578;
+    }
+
+    .hero {
+      background: var(--hm-cream);
+      padding: var(--space-16) var(--space-4);
+    }
+
+    .hero-container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: var(--text-5xl);
+      font-weight: 700;
+      color: var(--hm-navy);
+      line-height: 1.2;
+      margin-bottom: var(--space-4);
+    }
+
+    .hero .tagline {
+      font-size: var(--text-xl);
+      color: var(--color-text-light);
+      margin-bottom: var(--space-8);
+    }
+
+    .hero-cta {
+      display: inline-block;
+      background: var(--hm-teal);
+      color: white;
+      padding: var(--space-4) var(--space-8);
+      border-radius: var(--radius-lg);
+      font-size: var(--text-lg);
+      font-weight: 700;
+      text-decoration: none;
+      transition: all var(--transition-base);
+    }
+
+    .hero-cta:hover {
+      background: #238578;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .services {
+      padding: var(--space-12) var(--space-4);
+      max-width: var(--container-max);
+      margin: 0 auto;
+    }
+
+    .services h2 {
+      font-size: var(--text-4xl);
+      font-weight: 700;
+      color: var(--hm-navy);
+      text-align: center;
+      margin-bottom: var(--space-8);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-6);
+    }
+
+    .service-card {
+      padding: var(--space-6);
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      transition: all var(--transition-base);
+    }
+
+    .service-card:hover {
+      border-color: var(--hm-teal);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-card h3 {
+      font-size: var(--text-xl);
+      color: var(--hm-navy);
+      margin-bottom: var(--space-3);
+    }
+
+    .service-card p {
+      color: var(--color-text-light);
+    }
+
+    .why-choose {
+      background: var(--hm-navy);
+      color: white;
+      padding: var(--space-12) var(--space-4);
+    }
+
+    .why-choose-container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+    }
+
+    .why-choose h2 {
+      font-size: var(--text-4xl);
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: var(--space-8);
+    }
+
+    .why-choose-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: var(--space-6);
+    }
+
+    .why-item {
+      text-align: center;
+      padding: var(--space-6);
+    }
+
+    .why-icon {
+      font-size: var(--text-4xl);
+      margin-bottom: var(--space-3);
+      color: var(--hm-teal);
+    }
+
+    .why-item h3 {
+      font-size: var(--text-xl);
+      margin-bottom: var(--space-3);
+    }
+
+    .why-item p {
+      opacity: 0.9;
+    }
+
+    .hours {
+      padding: var(--space-12) var(--space-4);
+      background: var(--hm-cream);
+    }
+
+    .hours-container {
+      max-width: var(--container-narrow);
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hours h2 {
+      font-size: var(--text-3xl);
+      color: var(--hm-navy);
+      font-weight: 700;
+      margin-bottom: var(--space-6);
+    }
+
+    .hours-list {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: var(--space-6);
+      list-style: none;
+      font-size: var(--text-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hours-list li {
+      padding: var(--space-3) 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .hours-list li:last-child {
+      border-bottom: none;
+    }
+
+    .reviews {
+      padding: var(--space-12) var(--space-4);
+    }
+
+    .reviews-container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+    }
+
+    .reviews h2 {
+      font-size: var(--text-4xl);
+      font-weight: 700;
+      color: var(--hm-navy);
+      text-align: center;
+      margin-bottom: var(--space-3);
+    }
+
+    .reviews-disclaimer {
+      text-align: center;
+      color: var(--color-text-light);
+      font-size: var(--text-sm);
+      margin-bottom: var(--space-8);
+      font-style: italic;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--space-6);
+    }
+
+    .review-card {
+      background: var(--hm-cream);
+      padding: var(--space-6);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-stars {
+      color: var(--hm-teal);
+      font-size: var(--text-lg);
+      margin-bottom: var(--space-3);
+    }
+
+    .review-text {
+      color: var(--color-text);
+      margin-bottom: var(--space-4);
+      line-height: 1.7;
+    }
+
+    .review-author {
+      color: var(--color-text-light);
+      font-size: var(--text-sm);
+    }
+
+    .contact {
+      padding: var(--space-12) var(--space-4);
+      background: var(--hm-teal);
+      color: white;
+    }
+
+    .contact-container {
+      max-width: var(--container-narrow);
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: var(--text-4xl);
+      font-weight: 700;
+      margin-bottom: var(--space-6);
+    }
+
+    .contact-phone {
+      font-size: var(--text-3xl);
+      font-weight: 700;
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin-bottom: var(--space-4);
+    }
+
+    .contact-phone:hover {
+      color: var(--hm-cream);
+    }
+
+    .contact-address {
+      font-size: var(--text-lg);
+      opacity: 0.95;
+      margin-bottom: var(--space-8);
+    }
+
+    .contact-form {
+      background: rgba(255, 255, 255, 0.95);
+      padding: var(--space-8);
+      border-radius: var(--radius-lg);
+    }
+
+    .contact-form h3 {
+      font-size: var(--text-2xl);
+      color: var(--hm-navy);
+      margin-bottom: var(--space-5);
+    }
+
+    .form-group {
+      margin-bottom: var(--space-4);
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: var(--space-2);
+      color: var(--hm-navy);
+      text-align: left;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: var(--space-3);
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-md);
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+    }
+
+    .form-group textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-submit {
+      background: var(--hm-navy);
+      color: white;
+      padding: var(--space-4) var(--space-8);
+      border: none;
+      border-radius: var(--radius-md);
+      font-size: var(--text-lg);
+      font-weight: 700;
+      cursor: pointer;
+      width: 100%;
+      transition: all var(--transition-base);
+    }
+
+    .form-submit:hover {
+      background: var(--color-hover);
+      transform: translateY(-2px);
+    }
+
+    .footer {
+      background: var(--hm-navy);
+      color: white;
+      padding: var(--space-8) var(--space-4);
+      text-align: center;
+    }
+
+    .footer p {
+      opacity: 0.8;
+      margin-bottom: var(--space-2);
+    }
+
+    .footer a {
+      color: var(--hm-cream);
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--hm-teal);
+      padding: var(--space-4);
+      box-shadow: var(--shadow-xl);
+      z-index: 99;
+    }
+
+    .mobile-cta a {
+      display: block;
+      text-align: center;
+      color: white;
+      font-weight: 700;
+      font-size: var(--text-lg);
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .mobile-cta {
+        display: block;
+      }
+
+      .hero h1 {
+        font-size: var(--text-3xl);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-container">
+      <div class="business-name" id="header-name">Your Dental Practice</div>
+      <a href="tel:555-123-4567" class="call-btn" id="header-phone">Call (555) 123-4567</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-container">
+      <h1>Quality Dental Care in <span id="hero-city">Your City</span></h1>
+      <p class="tagline">Compassionate care for your whole family</p>
+      <a href="tel:555-123-4567" class="hero-cta" id="hero-cta">Book Appointment</a>
+    </div>
+  </section>
+
+  <section class="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>General Dentistry</h3>
+        <p>Cleanings, exams, and preventive care to keep your smile healthy.</p>
+      </div>
+      <div class="service-card">
+        <h3>Cosmetic Dentistry</h3>
+        <p>Whitening, veneers, and smile makeovers to boost your confidence.</p>
+      </div>
+      <div class="service-card">
+        <h3>Restorative Care</h3>
+        <p>Fillings, crowns, bridges, and implants to restore function and beauty.</p>
+      </div>
+      <div class="service-card">
+        <h3>Emergency Care</h3>
+        <p>Same-day appointments for dental emergencies and urgent needs.</p>
+      </div>
+      <div class="service-card">
+        <h3>Pediatric Dentistry</h3>
+        <p>Gentle, fun dental care designed for children of all ages.</p>
+      </div>
+      <div class="service-card">
+        <h3>Orthodontics</h3>
+        <p>Braces and aligners to straighten teeth and improve your bite.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-choose">
+    <div class="why-choose-container">
+      <h2>Why Choose Us</h2>
+      <div class="why-choose-grid">
+        <div class="why-item">
+          <div class="why-icon">😊</div>
+          <h3>Comfortable Care</h3>
+          <p>We take time to ensure you're relaxed and comfortable during every visit.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">👨‍👩‍👧‍👦</div>
+          <h3>Family Friendly</h3>
+          <p>From kids to seniors, we provide quality care for the whole family.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🏆</div>
+          <h3>Experienced Team</h3>
+          <p>Our skilled professionals stay current with the latest techniques.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">💳</div>
+          <h3>Insurance Accepted</h3>
+          <p>We work with most insurance plans and offer flexible payment options.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hours">
+    <div class="hours-container">
+      <h2>Office Hours</h2>
+      <ul class="hours-list">
+        <li>Monday – Thursday: 8:00 AM – 5:00 PM</li>
+        <li>Friday: 8:00 AM – 3:00 PM</li>
+        <li>Saturday: By Appointment</li>
+        <li>Sunday: Closed</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <div class="reviews-container">
+      <h2>What Our Patients Say</h2>
+      <p class="reviews-disclaimer">Example reviews for demonstration purposes</p>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"I've always been nervous about the dentist, but the team here made me feel completely at ease. They're patient, gentle, and explain everything clearly."</p>
+          <p class="review-author">— Example Patient</p>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"My kids actually look forward to their dental appointments! The staff is wonderful with children and makes it fun instead of scary."</p>
+          <p class="review-author">— Example Patient</p>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Professional, caring, and honest. They never try to upsell unnecessary treatments. I trust them completely with my family's dental health."</p>
+          <p class="review-author">— Example Patient</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="contact-container">
+      <h2>Schedule Your Visit</h2>
+      <a href="tel:555-123-4567" class="contact-phone" id="contact-phone">(555) 123-4567</a>
+      <p class="contact-address">
+        123 Main Street<br>
+        <span id="contact-city">Your City</span>, ON
+      </p>
+      <div class="contact-form">
+        <h3>Request an Appointment</h3>
+        <form>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Reason for visit (optional)</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 <span id="footer-name">Your Dental Practice</span>. All rights reserved.</p>
+    <p style="margin-top: var(--space-3); font-size: var(--text-sm);">
+      Website by <a href="https://harbourandmain.com">Harbour & Main</a>
+    </p>
+  </footer>
+
+  <div class="mobile-cta">
+    <a href="tel:555-123-4567" id="mobile-cta">📞 Book Appointment</a>
+  </div>
+
+  <script>
+    (function() {
+      const params = new URLSearchParams(window.location.search);
+      const biz = params.get('biz') || 'Your Dental Practice';
+      const city = params.get('city') || 'Your City';
+      const phone = params.get('phone') || '(555) 123-4567';
+      const address = params.get('address') || '123 Main Street';
+      const niche = params.get('niche') || 'dental';
+      const phoneRaw = phone.replace(/\D/g, '');
+      
+      document.getElementById('page-title').textContent = biz + ' | Dental Care in ' + city;
+      document.getElementById('header-name').textContent = biz;
+      document.getElementById('header-phone').textContent = 'Call ' + phone;
+      document.getElementById('header-phone').href = 'tel:' + phoneRaw;
+      document.getElementById('hero-city').textContent = city;
+      document.getElementById('hero-cta').textContent = 'Call ' + phone;
+      document.getElementById('hero-cta').href = 'tel:' + phoneRaw;
+      document.getElementById('contact-phone').textContent = phone;
+      document.getElementById('contact-phone').href = 'tel:' + phoneRaw;
+      document.querySelector('.contact-address').innerHTML = address + '<br><span id="contact-city">' + city + '</span>, ON';
+      document.getElementById('footer-name').textContent = biz;
+      document.getElementById('mobile-cta').textContent = '📞 Call ' + phone;
+      document.getElementById('mobile-cta').href = 'tel:' + phoneRaw;
+    })();
+  </script>
+</body>
+</html>
