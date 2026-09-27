@@ -1,0 +1,50 @@
+{
+  "business": "RYCO Solutions",
+  "source_url": "https://rycosolutions.ca/",
+  "research_file": "_research/pages/ryco.md",
+  "reviewed_on": "2026-09-27",
+  "facts_used": {
+    "trade": [
+      "Window Cleaning",
+      "Gutter Cleaning",
+      "Pressure Washing"
+    ],
+    "phone": "519-209-3528",
+    "email": "contactrycosolutions@gmail.com",
+    "address": "1778 Erie Ave, Amherstburg, ON",
+    "area": [
+      "Windsor",
+      "LaSalle",
+      "Amherstburg",
+      "Kingsville",
+      "Leamington",
+      "Tecumseh",
+      "Tilbury",
+      "Chatham-Kent"
+    ],
+    "published_statements": [
+      "Available 24/7",
+      "Receive Service Quotes within 24-Hours",
+      "Residential",
+      "Commercial",
+      "220 F° hot water solution",
+      "eco-friendly products"
+    ],
+    "testimonials": [
+      "D Renaud",
+      "Terry Noble",
+      "Brian Raheb"
+    ],
+    "faq_topics": [
+      "How often should I have my windows cleaned?",
+      "Do I need to be home during the window cleaning service?",
+      "How often should gutters be cleaned?",
+      "Is pressure washing safe for all surfaces?"
+    ]
+  },
+  "concept_only": {
+    "disclosure": "Concept website — designed by Harbour & Main for RYCO Solutions",
+    "offer": "Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front."
+  },
+  "note": "Business facts above are from RYCO's published site. This concept is not RYCO's official site."
+}
