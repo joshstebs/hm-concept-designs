@@ -43,8 +43,9 @@ A few targets have no working website of their own (only directory listings, or 
 longer resolves). Their pages stay deliberately restrained — business name, trade and known city
 only — rather than inventing services. `facts.json` marks them with `"thin_source": true`:
 
-- `larmik-plumbright`, `power-traxx`, `r-paterson`, `woodhams`,
-  and `crystal-clear` (no confidently-matching own site was found).
+- `larmik-plumbright`, `power-traxx`, `r-paterson`, `woodhams`, `crystal-clear` (no
+  confidently-matching own site could be found), and `melvilles` (their site renders
+  JavaScript-only, so nothing is readable from it).
 
 `extreme-car-cleaning` was on this list from the first search pass, but a live site of its own
 (`extremecarcleaning.com`, matching the Tecumseh address and phone in the directory listings) was
