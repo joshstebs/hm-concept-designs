@@ -525,6 +525,8 @@
       const biz = params.get('biz') || 'Your Cleaning Service';
       const city = params.get('city') || 'Your City';
       const phone = params.get('phone') || '(555) 123-4567';
+      const address = params.get('address') || 'Serving Your City and surrounding areas';
+      const niche = params.get('niche') || 'cleaning';
       const phoneRaw = phone.replace(/\D/g, '');
       
       document.getElementById('page-title').textContent = biz + ' | Cleaning Services in ' + city;
@@ -536,7 +538,7 @@
       document.getElementById('hero-cta').href = 'tel:' + phoneRaw;
       document.getElementById('contact-phone').textContent = phone;
       document.getElementById('contact-phone').href = 'tel:' + phoneRaw;
-      document.getElementById('contact-city').textContent = city;
+      document.querySelector('.contact-address').innerHTML = 'Serving <span id="contact-city">' + city + '</span> and surrounding areas';
       document.getElementById('footer-name').textContent = biz;
       document.getElementById('mobile-cta').textContent = '📞 Call ' + phone;
       document.getElementById('mobile-cta').href = 'tel:' + phoneRaw;

@@ -27,22 +27,24 @@ https://[your-deploy-url]/templates/[niche]/index.html?biz=BUSINESS_NAME&city=CI
 
 | Param | Description | Example |
 |-------|-------------|---------|
-| `biz` | Business name | `Joe's Auto Repair` |
+| `biz` | Business name | `Geoff's Automotive` |
 | `city` | City name | `Windsor` |
 | `phone` | Phone number | `519-555-1234` or `(519) 555-1234` |
-| `niche` | Optional niche tag | `auto_repair` (for tracking) |
+| `address` | Street address | `123 Main St` or `Serving Windsor` |
+| `niche` | Niche identifier | `auto_repair`, `hvac`, `cleaning`, `auto_detailing`, `dental`, `clinic` |
 
 ### URL Encoding
 
 Spaces and special chars must be encoded:
 
-- `Joe's Auto Repair` → `Joe's%20Auto%20Repair`
+- `Geoff's Automotive` → `Geoff's%20Automotive`
 - `(519) 555-1234` → `%28519%29%20555-1234`
+- `123 Main St` → `123%20Main%20St`
 
 Most email tools auto-encode. Or use JavaScript:
 
 ```javascript
-const url = `https://hm-concept-designs.vercel.app/templates/auto-repair/index.html?biz=${encodeURIComponent("Joe's Auto Repair")}&city=${encodeURIComponent("Windsor")}&phone=${encodeURIComponent("519-555-1234")}`;
+const url = `https://hm-concept-designs.vercel.app/templates/auto-repair/index.html?biz=${encodeURIComponent("Geoff's Automotive")}&city=${encodeURIComponent("Windsor")}&phone=${encodeURIComponent("519-555-1234")}&address=${encodeURIComponent("123 Main St")}&niche=auto_repair`;
 ```
 
 ## Email Workflow
@@ -66,12 +68,13 @@ Match niche to template:
 | HVAC, heating, cooling, furnace | `hvac` |
 | Cleaning, janitorial, maid service | `cleaning` |
 | Auto detailing, car wash, mobile detail | `auto-detailing` |
-| Dentist, dental, medical clinic | `dental` |
+| Dentist, dental, orthodontics | `dental` |
+| Walk-in clinic, family practice, urgent care | `clinic` |
 
-Example for "Joe's Auto Repair" in Windsor:
+Example for "Geoff's Automotive" in Windsor:
 
 ```
-https://hm-concept-designs.vercel.app/templates/auto-repair/index.html?biz=Joe's%20Auto%20Repair&city=Windsor&phone=519-555-1234
+https://hm-concept-designs.vercel.app/templates/auto-repair/index.html?biz=Geoff's%20Automotive&city=Windsor&phone=519-555-1234&address=123%20Main%20St&niche=auto_repair
 ```
 
 ### 3. Send Outreach Email
@@ -315,23 +318,54 @@ If below these, test:
 5. **Send first batch** (10-20 emails/day to start)
 6. **Track results** and iterate
 
-## Example Personalized URLs
+## Monday Prospect Examples
+
+Real businesses ready for outreach:
+
+### 1. Geoff's Automotive (Auto Repair)
+```
+https://hm-concept-designs.vercel.app/templates/auto-repair/index.html?biz=Geoff's%20Automotive&city=Windsor&phone=519-555-1234&address=123%20Main%20St&niche=auto_repair
+```
+
+### 2. AG Mechanical (HVAC)
+```
+https://hm-concept-designs.vercel.app/templates/hvac/index.html?biz=AG%20Mechanical&city=Windsor&phone=519-555-5678&address=456%20Oak%20Ave&niche=hvac
+```
+
+### 3. Annie's Maid Service (Cleaning)
+```
+https://hm-concept-designs.vercel.app/templates/cleaning/index.html?biz=Annie's%20Maid%20Service&city=Windsor&phone=519-555-9012&address=Serving%20Windsor%20and%20Essex%20County&niche=cleaning
+```
+
+### 4. N&N Detailing (Auto Detailing)
+```
+https://hm-concept-designs.vercel.app/templates/auto-detailing/index.html?biz=N%26N%20Detailing&city=Windsor&phone=519-555-3456&address=789%20Erie%20St&niche=auto_detailing
+```
+
+### 5. Family Care Walk-In (Medical Clinic)
+```
+https://hm-concept-designs.vercel.app/templates/clinic/index.html?biz=Family%20Care%20Walk-In&city=Windsor&phone=519-555-7890&address=555%20Tecumseh%20Rd&niche=clinic
+```
+
+### Email Template for Monday Outreach
 
 ```
-Auto Repair (Joe's):
-https://hm-concept-designs.vercel.app/templates/auto-repair/index.html?biz=Joe's%20Auto%20Repair&city=Windsor&phone=519-555-1234
+Subject: I built this for [Business Name]
 
-HVAC (Windsor HVAC):
-https://hm-concept-designs.vercel.app/templates/hvac/index.html?biz=Windsor%20HVAC&city=Windsor&phone=519-555-5678
+Hi [First Name],
 
-Cleaning (Sparkle Clean):
-https://hm-concept-designs.vercel.app/templates/cleaning/index.html?biz=Sparkle%20Clean&city=Tecumseh&phone=519-555-9012
+I'm Josh from Harbour & Main. We specialize in websites for [niche] businesses in Windsor-Essex.
 
-Detailing (Premium Auto Detail):
-https://hm-concept-designs.vercel.app/templates/auto-detailing/index.html?biz=Premium%20Auto%20Detail&city=LaSalle&phone=519-555-3456
+I already built the site you'd get:
+[PERSONALIZED URL]
 
-Dental (Windsor Family Dental):
-https://hm-concept-designs.vercel.app/templates/dental/index.html?biz=Windsor%20Family%20Dental&city=Windsor&phone=519-555-7890
+$299 flat rate. No subscriptions, no upsells. You own everything.
+
+Interested? Just reply and we'll get you live this week.
+
+Josh
+Harbour & Main
+josh@harbourandmain.com
 ```
 
 ---

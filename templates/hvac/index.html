@@ -516,6 +516,8 @@
       const biz = params.get('biz') || 'Your HVAC Company';
       const city = params.get('city') || 'Your City';
       const phone = params.get('phone') || '(555) 123-4567';
+      const address = params.get('address') || '123 Main Street';
+      const niche = params.get('niche') || 'hvac';
       const phoneRaw = phone.replace(/\D/g, '');
       
       document.getElementById('page-title').textContent = biz + ' | HVAC Services in ' + city;
@@ -529,7 +531,7 @@
       document.getElementById('emergency-phone').href = 'tel:' + phoneRaw;
       document.getElementById('contact-phone').textContent = phone;
       document.getElementById('contact-phone').href = 'tel:' + phoneRaw;
-      document.getElementById('contact-city').textContent = city;
+      document.querySelector('.contact-address').innerHTML = address + '<br><span id="contact-city">' + city + '</span>, ON';
       document.getElementById('footer-name').textContent = biz;
       document.getElementById('mobile-cta').textContent = '📞 Call ' + phone;
       document.getElementById('mobile-cta').href = 'tel:' + phoneRaw;

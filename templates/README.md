@@ -8,7 +8,7 @@ Niche-specific website templates for local businesses. Each template is personal
 
 **Perfect for:** Auto repair shops, mechanics, collision centers, brake specialists
 
-**Preview:** `auto-repair/index.html?biz=Joe's Auto Repair&city=Windsor&phone=519-555-1234`
+**Preview:** `auto-repair/index.html?biz=Geoff's Automotive&city=Windsor&phone=519-555-1234&address=123 Main St&niche=auto_repair`
 
 **Features:**
 - Service grid (repairs, oil changes, brakes, tires, AC, inspections)
@@ -23,7 +23,7 @@ Niche-specific website templates for local businesses. Each template is personal
 
 **Perfect for:** Heating & cooling, furnace repair, AC installation, HVAC contractors
 
-**Preview:** `hvac/index.html?biz=Windsor HVAC&city=Windsor&phone=519-555-1234`
+**Preview:** `hvac/index.html?biz=AG Mechanical&city=Windsor&phone=519-555-1234&address=456 Oak Ave&niche=hvac`
 
 **Features:**
 - Service cards (AC, heating, maintenance, repairs, installations, duct cleaning)
@@ -38,7 +38,7 @@ Niche-specific website templates for local businesses. Each template is personal
 
 **Perfect for:** House cleaning, commercial cleaning, janitorial services, office cleaning
 
-**Preview:** `cleaning/index.html?biz=Sparkle Clean&city=Windsor&phone=519-555-1234`
+**Preview:** `cleaning/index.html?biz=Annie's Maid Service&city=Windsor&phone=519-555-1234&address=Serving Windsor&niche=cleaning`
 
 **Features:**
 - Residential & commercial services
@@ -53,7 +53,7 @@ Niche-specific website templates for local businesses. Each template is personal
 
 **Perfect for:** Auto detailing, car wash, mobile detailing, paint correction
 
-**Preview:** `auto-detailing/index.html?biz=Premium Detail&city=Windsor&phone=519-555-1234`
+**Preview:** `auto-detailing/index.html?biz=N&N Detailing&city=Windsor&phone=519-555-1234&address=789 Erie St&niche=auto_detailing`
 
 **Features:**
 - Three-tier package pricing (Express, Complete, Premium)
@@ -64,11 +64,19 @@ Niche-specific website templates for local businesses. Each template is personal
 
 ---
 
-### 5. [Dental & Medical](./dental/)
+### 5. [Dental](./dental/)
 
-**Perfect for:** Dentists, family dentistry, medical clinics, healthcare practices
+**Perfect for:** Dentists, family dentistry, orthodontics
 
-**Preview:** `dental/index.html?biz=Windsor Dental&city=Windsor&phone=519-555-1234`
+**Preview:** `dental/index.html?biz=Windsor Family Dental&city=Windsor&phone=519-555-1234&address=321 University Ave&niche=dental`
+
+---
+
+### 6. [Walk-In Clinic](./clinic/)
+
+**Perfect for:** Walk-in medical clinics, family practice, urgent care
+
+**Preview:** `clinic/index.html?biz=Family Care Walk-In&city=Windsor&phone=519-555-1234&address=555 Tecumseh Rd&niche=clinic`
 
 **Features:**
 - Calm, trust-focused design
@@ -86,22 +94,24 @@ Each template reads URL parameters and updates the page content dynamically:
 
 ### Parameters
 
-- `biz` — Business name (e.g., "Joe's Auto Repair")
+- `biz` — Business name (e.g., "Geoff's Automotive")
 - `city` — City name (e.g., "Windsor")
 - `phone` — Phone number (e.g., "519-555-1234" or "(519) 555-1234")
-- `niche` — Optional niche identifier (not currently used in display, reserved for tracking)
+- `address` — Street address (e.g., "123 Main St" or "Serving Windsor")
+- `niche` — Niche identifier (e.g., "auto_repair", "hvac", "cleaning", "auto_detailing", "dental", "clinic")
 
 ### Example
 
 ```
-auto-repair/index.html?biz=Joe's Auto Repair&city=Windsor&phone=519-555-1234
+auto-repair/index.html?biz=Geoff's Automotive&city=Windsor&phone=519-555-1234&address=123 Main St&niche=auto_repair
 ```
 
 This updates:
-- Page title: "Joe's Auto Repair | Auto Repair in Windsor"
+- Page title: "Geoff's Automotive | Auto Repair in Windsor"
 - Hero headline: "Your Trusted Auto Repair Shop in Windsor"
-- All phone CTAs: "Call 519-555-1234"
-- Footer: "© 2026 Joe's Auto Repair"
+- All phone CTAs: "Call 519-555-1234" (tap-to-call)
+- Address: "123 Main St, Windsor, ON"
+- Footer: "© 2026 Geoff's Automotive"
 
 ### JavaScript Implementation
 
@@ -166,7 +176,9 @@ templates/
 ├── auto-detailing/
 │   └── index.html              # Auto detailing template
 ├── dental/
-│   └── index.html              # Dental/medical template
+│   └── index.html              # Dental template
+├── clinic/
+│   └── index.html              # Walk-in clinic template
 ├── README.md                   # This file
 └── OUTREACH.md                 # Outreach email guide
 ```
@@ -242,8 +254,9 @@ Questions? Contact josh@harbourandmain.com
 | Auto Repair | `auto-repair/` | Services grid, hours, reviews |
 | HVAC | `hvac/` | Emergency callout, installation focus |
 | Cleaning | `cleaning/` | Residential + commercial, trust section |
-| Auto Detailing | `auto-detailing/` | Package pricing, before/after focus |
+| Auto Detailing | `auto-detailing/` | Package pricing, add-on services |
 | Dental | `dental/` | Calm design, family-friendly, hours |
+| Walk-In Clinic | `clinic/` | Walk-ins welcome, short wait times |
 
 ---
 
