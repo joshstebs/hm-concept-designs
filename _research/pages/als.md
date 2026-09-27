@@ -1,0 +1,42 @@
+SOURCE: https://alsautorepair.ca/
+TITLE: Al's Auto Repair
+TEL_LINKS: []
+
+Al's Auto Repair Al's Auto Repair Al's Auto Repair Al's Auto Repair 
+Al's Auto Repair Al's Auto Repair Al's Auto Repair Al's Auto Repair 
+Home 
+Services 
+Contact Us 
+More 
+Home 
+Services 
+Contact Us 
+Home 
+Services 
+Contact Us 
+Fast & Honest Auto Repair Fast & Honest Auto Repair Fast & Honest Auto Repair Fast & Honest Auto Repair 
+FULL SERVICE REPAIR SHOP CARS, LIGHT TRUCKS, AND MORE. 
+LOCATED IN KINGSVILLE, ON 
+About Our Shop 
+WE OFFER 
+CODE OF ETHICS 
+CODE OF ETHICS 
+WE ARE A FULL SERVICE REPAIR SHOP. WE OFFER OIL CHANGES, FULL DIAGNOSTICS, ALIGNMENTS, SAFETY INSPECTIONS, BRAKES, ELECTRONICS, CUSTOM ACCESSORIES AND MUCH MORE! 
+CODE OF ETHICS 
+CODE OF ETHICS 
+CODE OF ETHICS 
+-ENSURE OUR ENTIRE STAFF IS QUALIFIED AND PROVIDED ONGOING TRAINING 
+- ACT WITH PROFESSIONALISM, HONESTY, AND INTEGRITY AT ALL TIMES. 
+- RESPECT OUR CUSTOMER'S TIME AND PROPERTY 
+-CLEARLY EXPLAIN ALL RECOMMENDED MAINTENANCE AND REPAIR SERVICES. 
+-PROVIDE A DETAILED ESTIMATE AND OBTAIN AUTHORIZATION PRIOR TO SERVICE. 
+Our Services 
+TECH-NET 
+CODE OF ETHICS 
+TECH-NET 
+AS A TECH NET PROFESSIONAL AUTOMOTIVE CENTER, WE ARE COMMITTED TO PROVIDING SUPERIOR SERVICE TO OUR CUSTOMERS AND THEIR VEHICLES. WE STAND BEHIND EVERYTHING WE DO WITH A NATIONWIDE WARRANTY, SUPPORTED BY A NETWORK OF INDEPENDENT REPAIR SHOPS. 
+Copyright © 2026 Al's Auto Repair - All Rights Reserved. 
+Powered by 
+This website uses cookies. 
+We use cookies to analyze website traffic and optimize your website experience. By accepting our use of cookies, your data will be aggregated with all other user data. 
+Decline Accept
