@@ -1,0 +1,43 @@
+{
+  "slug": "rigid",
+  "business": "Rigid Electric",
+  "source": "https://www.rigidelectrical.ca/",
+  "facts_used": [
+    "business name: Rigid Electric (title, 'Rigid Electric'). The body of the site also writes it 'Rigid Electrical'.",
+    "trade: electrical contractor, South Woodslee, Ontario",
+    "tagline: 'CREATING OR REVAMPING / WE ARE YOUR SOLUTION.'",
+    "services summary: 'We provide top-notch electrical services, including installation, repair, maintenance, and upgrades, ensuring reliable and efficient solutions for all your electrical needs.'",
+    "'EXPERTS IN ALL FORMS OF ELECTRICAL SERVICES'",
+    "standards: 'SAFTEY AWARNESS' (rendered Safety awareness) — 'We always follow safety protocols and standards, use appropriate personal protective equipment (PPE), and ensure proper circuit grounding and insulation to prevent accidents.'",
+    "standards: 'ATTENTION TO DETAIL' — 'We double-check all electrical connections, wiring, and components to ensure they are correct and comply with building codes and regulations, while being thorough in identifying potential issues or hazards.'",
+    "standards: 'PROBLEM SOLVING SKILLS' — 'We diagnose and troubleshoot electrical issues efficiently, find creative solutions to complex problems, and remain calm under pressure to think critically.'",
+    "'YEARS OF EXPERIENCE & EXPERTISE'",
+    "company statement: 'Rigid Electrical is dedicated to providing high-quality electrical services. With years of experience and a team of highly skilled professionals, we guarantee reliable, efficient, and safe solutions for every project. Customer satisfaction is our top priority, and we take pride in delivering exceptional electrical services tailored to meet your specific needs.'",
+    "project text: 'Take a look at some of our completed projects and ongoing works. These photos showcase the quality and precision that Rigid Electrical brings to every job. From complex wiring installations to efficient system upgrades, our work speaks for itself.'",
+    "testimonial (Andre Bouillon): 'Very knowledgeable and professional. Kyle and his small crew of electricians will solve any issues you may have or better come up with multiple solutions to eradicate the problem. Honestly, the best electric company I've used in a long time. Not one issue I had, he always had a cost-effective resolution. I would highly recommend Kyle and Rigid Electric for your next project.'",
+    "testimonial (Gillian Cator): 'Kyle and his team provided a quick response, clear communication, and great work! They went above our expectations and we will be seeking their services again in the future. Highly recommended.'",
+    "testimonial (Dave Tracey): \"He's your guy. He has combinations for my house and shops. If I'm on vacation, I just call Kyle.\"",
+    "phone: '(1) 226-787-0039' (published as CONTACT INFO Phone)",
+    "email: kylerigidelectric@gmail.com",
+    "address: '414E County Road 27, South Woodslee, ON N0R 1V0'",
+    "nav labels used as section names: Services, Projects, Contact Us"
+  ],
+  "sections": [
+    "concept banner (sticky)",
+    "utility bar: wordmark, section links, tel link",
+    "hero band: tagline headline, services lede, call button, angular contact spec box",
+    "01 Services — four service cards",
+    "02 Standards — three numbered principles",
+    "03 Years of experience — company statement as a quote",
+    "04 Hear from our clients — three stacked client letters",
+    "05 Featured jobs — project paragraph and three photo slots",
+    "06 Contact us",
+    "closer band: address and phone",
+    "footer",
+    "sticky mobile call bar (tel:2267870039)"
+  ],
+  "structural_device": "Spec-sheet ledger: every section is a full-width row in a two-column grid with a sticky left label column carrying a number and a small-caps label, divided by solid hairlines; the hero carries an angular zero-radius contact box; client quotes hang on monogram squares in stacked letter rows; project photography sits in dashed hatch frames. No centred section headers, no radius on structural elements, sign-yellow rule accents.",
+  "thin_source": false,
+  "invented": "none",
+  "notes": "Omitted deliberately: the site's 'AFFORDABLE PRICING' badge (pricing-adjacent, no pricing allowed on concept pages), the 'LOCATION' badge (replaced by the published address), and 'VIEW JOBS' (no job photos or URLs exist in the source, so the frames are empty placeholders). The site's own spelling 'SAFTEY AWARNESS' was corrected to 'Safety awareness'; no other wording was changed."
+}

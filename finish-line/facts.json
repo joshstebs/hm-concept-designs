@@ -1,0 +1,31 @@
+{
+  "slug": "finish-line",
+  "business": "Finish Line Auto Service",
+  "source": "https://www.finishlineautoservice.ca/",
+  "facts_used": [
+    "Finish Line Auto Service",
+    "Finish Line Auto Service Windsor - car repair",
+    "SERVICES - We do everything from basic maintenance to major car repair like oil change, brakes, tires, exhaust, electrical, air conditioning, engine swap and more!",
+    "MECHANICS - The owner is a master mechanic with over 30 years of experience. Your vehicle will be in capable hands. We also have a female mechanic apprentice!",
+    "TECHNOLOGY - Our shop has the latest tools, equipment, and technology which is regularly updated so we can quickly and accurately diagnose your vehicle.",
+    "CALL US (519) 254-0002",
+    "EMAIL US Finishlinewindsor@gmail.com",
+    "OPENING HOURS Monday - Friday 8am-6pm / Saturday 8am-3pm / Sunday Closed",
+    "HOURS OF OPERATION Sunday CLOSED, Monday 8am-6pm, Tuesday 8am-6pm, Wednesday 8am-6pm, Thursday 8am-6pm, Friday 8am-6pm, Saturday By appointment only",
+    "VISIT US 92 Erie Street East, Windsor, ON",
+    "Published shop hours table (Monday-Friday 8am-6pm, Saturday 8am-3pm by appointment only, Sunday closed)"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Sticky header with checkered strip, wordmark, inline nav and a black tel: call button",
+    "Hero: dark circuit-board gradient with 'in the bay' pit board panel listing the four published keyword groups",
+    "Service lanes: numbered L1-L8 lane rows of the services the shop publishes, plus the diagnosis note",
+    "Inside the shop: two side-by-side bays (Mechanics, Technology) using the shop's own published paragraphs",
+    "Hours: published opening-hours table rendered as a session sheet (Monday-Friday 8am-6pm, Saturday 8am-3pm by appointment only, Sunday closed)",
+    "Contact: three contact cards - phone (tel:), email (mailto:), address",
+    "Footer and mobile call bar, both linked to tel:5192540002"
+  ],
+  "structural_device": "Race-lane rows: full-bleed numbered lane strips across the page width, checkered-flag edge motif, and an 'in the bay' pit-board panel in the hero",
+  "thin_source": false,
+  "invented": "none"
+}

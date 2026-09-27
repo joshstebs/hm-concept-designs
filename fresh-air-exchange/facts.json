@@ -1,0 +1,33 @@
+{
+  "slug": "fresh-air-exchange",
+  "business": "Fresh Air Exchange",
+  "source": "https://www.freshairexchange.com/",
+  "facts_used": [
+    "Business name: Fresh Air Exchange",
+    "Windsor phone: 519-944-6803 (published as 'Windsor: 519-944-6803')",
+    "Email: info@freshairexchange.com",
+    "Service area: London, Windsor, Essex and Chatham areas of Ontario",
+    "Positioning sentence: specializes in professional commercial, industrial and residential air duct cleaning, furnace cleaning, dryer vent cleaning and A/C cleaning",
+    "Service list from site navigation: Duct Cleaning; Commercial / Industrial; Residential; Dryer Vent Cleaning; Furnace & A/C; Indoor Water Systems; Water Softener Systems; Tankless Water Heaters; Residential Air Quality Systems; Indoor Air Purification Systems; Indoor Air Quality FAQ",
+    "Duct cleaning copy: heating, cooling and ventilation system described as the lungs of the home; dirty/dusty duct systems found to contribute to allergy symptoms; regular cleaning",
+    "Technician claim: professional air duct cleaning technicians who are leaders in providing quality air duct cleaning and outstanding customer service in your area",
+    "When-to-clean checklist: visible mould; reduced airflow or odour at registers; pets that shed / pet dander; rodents, insects or other vermin; clogged ducts; dust or debris released through supply registers",
+    "Dryer vent reference to Canada Mortgage and Housing Corporation (CMHC) material on the risks of dirty/clogged dryer vents",
+    "Residential duct cleaning process: inspection and concerns; confirm estimated price, job length and vent access; vac truck hose connected; motor/blower removed or furnace bypassed depending on access, make and model; system placed under extreme suction; 1-2 access holes sealed with air-tight plugs; brushing of duct walls, tops and sides; multi-head high pressure cleaning at 250 psi in a 360 degree pattern; return air grills removed, forward skipper used; main lines including hot and cold air plenums power brushed; access holes secured with re-usable metal panels; furnace reassembled and tested"
+  ],
+  "sections": [
+    "Concept banner",
+    "Masthead (name + phone) + section subnav",
+    "Lead statement with key facts panel",
+    "Services ledger (7 numbered rows)",
+    "Residential duct cleaning editorial block",
+    "When should you have your ducts cleaned checklist",
+    "Residential duct cleaning process timeline (6 steps)",
+    "CTA band",
+    "Areas served + contact",
+    "Footer + sticky mobile call bar"
+  ],
+  "structural_device": "Editorial technical-manual layout: sticky concept banner over a serif masthead with a horizontal rule and a borderless text subnav, then a numbered service ledger of full-width rows with hairline rules and a vertical progress-rail process list. No card grid, no hero image, no icon set.",
+  "thin_source": false,
+  "invented": "none"
+}

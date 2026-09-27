@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titans Tidy Cleaners — Residential &amp; Commercial Cleaning in Windsor</title>
+<meta name="description" content="Titans Tidy Cleaners provides residential, commercial, retail and industrial cleaning in Windsor — bonded, background-checked staff, flexible contracts and post-service reports with pictures.">
+<style>
+  :root{
+    --ink:#0c1015; --steel:#5a646e; --concrete:#eceef0; --paper:#ffffff;
+    --blue:#1f4fd8; --blue-dk:#1537a0; --line:#0c1015; --soft:#d3d7dc;
+    --banner:#0c1015; --wrap:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--concrete);color:var(--ink);
+    font:16px/1.66 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{margin:0 0 .5em;line-height:1.06;text-transform:uppercase;
+    letter-spacing:-.02em;font-weight:800}
+  h1{font-size:clamp(2rem,5.6vw,3.9rem)}
+  h2{font-size:clamp(1.45rem,3.2vw,2.3rem)}
+  h3{font-size:1.08rem}
+  p{margin:0 0 1.05em;color:#3b444d}
+  a{color:var(--blue)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800;
+    color:var(--blue);margin:0 0 14px}
+  section{padding:70px 0}
+
+  .concept{position:sticky;top:0;z-index:60;background:var(--banner);color:#d7e2ff;
+    font-size:.78rem;text-align:center;padding:10px 16px;font-weight:600;letter-spacing:.01em}
+  .concept b{color:#fff}
+
+  /* utility bar + boxed nav */
+  .util{background:var(--paper);border-bottom:2px solid var(--line)}
+  .util-in{max-width:var(--wrap);margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;
+    align-items:stretch;justify-content:space-between}
+  .util-in span,.util-in a{display:inline-flex;align-items:center;min-height:48px;
+    font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+    text-decoration:none;color:var(--ink);padding:0 4px}
+  .util-in .pair{display:flex;gap:26px;flex-wrap:wrap}
+  .util-in a:hover{color:var(--blue)}
+  .nav{background:var(--ink);position:sticky;top:35px;z-index:55}
+  .nav-in{max-width:var(--wrap);margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap}
+  .nav-in a{display:inline-flex;align-items:center;min-height:54px;padding:0 22px;
+    color:#e6ecec;text-decoration:none;font-size:.8rem;letter-spacing:.16em;font-weight:700;
+    text-transform:uppercase;border-right:1px solid rgba(255,255,255,.2)}
+  .nav-in a:first-child{padding-left:0}
+  .nav-in a:hover{background:var(--blue);color:#fff}
+  .nav-in a.call{margin-left:auto;background:var(--blue);border-right:0;padding:0 26px;color:#fff}
+
+  /* hero */
+  .hero{padding:74px 0 66px}
+  .hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .hero h1 span{display:block;color:var(--blue)}
+  .hero p.lede{font-size:1.08rem;max-width:52ch;color:#39424b}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;
+    font-weight:800;text-decoration:none;letter-spacing:.1em;text-transform:uppercase;
+    font-size:.8rem;border:2px solid var(--ink)}
+  .btn-fill{background:var(--ink);color:#fff}
+  .btn-line{color:var(--ink);background:transparent}
+  .btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+  /* monogram block */
+  .mono{background:var(--paper);border:2px solid var(--ink);padding:22px}
+  .mono .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .mono .cell{aspect-ratio:1/1;border:2px solid var(--ink);display:flex;align-items:center;
+    justify-content:center;font-size:clamp(2.4rem,6vw,3.6rem);font-weight:900;letter-spacing:-.04em}
+  .mono .cell.fill{background:var(--ink);color:#fff}
+  .mono .cell.accent{background:var(--blue);color:#fff;border-color:var(--blue)}
+  .mono .cell.outline{color:var(--ink)}
+  .mono figcaption{margin-top:16px;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;
+    font-weight:800;color:var(--steel)}
+
+  /* assurance band */
+  .assure{background:var(--paper);border-top:2px solid var(--line);border-bottom:2px solid var(--line);
+    padding:0}
+  .assure-in{max-width:var(--wrap);margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);padding:0 24px}
+  .assure-in div{padding:26px 20px 26px 0;border-right:1px solid var(--soft)}
+  .assure-in div:last-child{border-right:0}
+  .assure-in b{display:block;font-size:.92rem;font-weight:800;text-transform:uppercase;
+    letter-spacing:.05em;margin-bottom:7px}
+  .assure-in small{color:var(--steel);font-size:.84rem;line-height:1.5;display:block}
+
+  /* quadrant services */
+  .quad{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);background:var(--paper);
+    margin-top:40px}
+  .quad article{padding:36px 32px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);
+    position:relative}
+  .quad article:nth-child(2n){border-right:0}
+  .quad article:nth-child(n+3){border-bottom:0}
+  .quad article.dark{background:var(--ink);color:#e7edf2}
+  .quad article.dark h3{color:#fff}
+  .quad article.dark p{color:#b9c3cc}
+  .quad .n{font-size:.74rem;letter-spacing:.24em;font-weight:800;color:var(--blue);display:block;
+    margin-bottom:18px}
+  .quad article.dark .n{color:#8fabff}
+  .quad p{margin:0}
+
+  /* why-choose offset list */
+  .why{margin-top:34px;border-top:2px solid var(--ink)}
+  .why .item{display:grid;grid-template-columns:96px 1fr;gap:28px;padding:28px 0;
+    border-bottom:1px solid var(--soft);align-items:start}
+  .why .item b{font-size:1.9rem;font-weight:900;color:var(--soft);line-height:1}
+  .why h3{margin-bottom:8px}
+  .why p{margin:0;max-width:66ch}
+
+  /* promise band */
+  .promise{background:var(--ink);color:#e8eef4;padding:62px 0}
+  .promise h2{color:#fff;max-width:26ch}
+  .promise p{color:#b6c1cb}
+  .promise .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .promise .stamp{border:2px solid var(--blue);padding:28px}
+  .promise .stamp b{display:block;font-size:1.02rem;color:#fff;text-transform:uppercase;
+    letter-spacing:.06em;margin-bottom:10px}
+  .promise .stamp p{margin:0;font-size:.94rem}
+
+  /* contact */
+  .contact-box{border:2px solid var(--ink);background:var(--paper);display:grid;
+    grid-template-columns:1.2fr .8fr}
+  .contact-box .left{padding:40px 36px;border-right:2px solid var(--ink)}
+  .contact-box .right{padding:40px 36px;background:var(--concrete)}
+  .contact-box dl{margin:0;display:grid;gap:20px}
+  .contact-box dt{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);
+    font-weight:800;margin-bottom:5px}
+  .contact-box dd{margin:0;font-size:1.06rem;font-weight:750;overflow-wrap:anywhere}
+  .contact-box dd a{color:var(--ink);text-decoration:none}
+  .contact-box dd a:hover{color:var(--blue);text-decoration:underline}
+  .contact-box .right h3{margin-bottom:10px}
+  .contact-box ul{margin:0;padding-left:20px;color:#3b444d;font-size:.93rem}
+  .contact-box ul li{margin-bottom:8px}
+
+  footer{background:var(--ink);border-top:2px solid var(--blue);padding:22px 0 106px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
+    font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#a9b5c0}
+  footer a{color:#cdd8e3}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(12,16,21,.97);
+    border-top:2px solid var(--blue)}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:48px;width:100%;
+    background:var(--blue);color:#fff;font-weight:800;text-decoration:none;
+    letter-spacing:.06em;text-transform:uppercase;font-size:.88rem}
+
+  @media(max-width:980px){
+    .hero-in{grid-template-columns:1fr;gap:34px}
+    .assure-in{grid-template-columns:1fr 1fr}
+    .assure-in div:nth-child(2){border-right:0}
+    .assure-in div:nth-child(-n+2){border-bottom:1px solid var(--soft)}
+    .promise .cols{grid-template-columns:1fr;gap:28px}
+    .contact-box{grid-template-columns:1fr}
+    .contact-box .left{border-right:0;border-bottom:2px solid var(--ink)}
+  }
+  @media(max-width:820px){
+    .quad{grid-template-columns:1fr}
+    .quad article{border-right:0;border-bottom:2px solid var(--ink) !important}
+    .quad article:last-child{border-bottom:0 !important}
+    .nav{position:static}
+    .why .item{grid-template-columns:1fr;gap:6px}
+    .why .item b{font-size:1.3rem}
+  }
+  @media(max-width:760px){.callbar{display:block}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Titans Tidy Cleaners</div>
+
+<div class="util">
+  <div class="util-in">
+    <span>Windsor <span class="sep"> | </span> Residential &amp; commercial cleaning</span>
+    <span class="pair">
+      <a href="mailto:info@titanstidycleaners.org">info@titanstidycleaners.org</a>
+      <a href="tel:19057818935">+1 905-781-8935</a>
+    </span>
+  </div>
+</div>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="#services">Our services</a>
+    <a href="#why">Why choose us</a>
+    <a href="#promise">Our promise</a>
+    <a href="#contact">Contact us</a>
+    <a class="call" href="tel:19057818935">Call +1 905-781-8935</a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">Titans Tidy Cleaners</p>
+        <h1>Residential &amp; commercial cleaning <span>in Windsor</span></h1>
+        <p class="lede">We do not just clean. Our mission is to create environments that are healthier, fresher and more inviting &mdash; whether it is your home, office, retail store or industrial facility.</p>
+        <div class="btnrow">
+          <a class="btn btn-fill" href="tel:19057818935">Call +1 905-781-8935</a>
+          <a class="btn btn-line" href="#services">Our services</a>
+        </div>
+      </div>
+      <figure class="mono" style="margin:0">
+        <div class="grid" aria-hidden="true">
+          <div class="cell fill">T</div>
+          <div class="cell outline">I</div>
+          <div class="cell outline">T</div>
+          <div class="cell accent">A</div>
+        </div>
+        <figcaption>Consistent quality <span class="sep"> | </span> reliability <span class="sep"> | </span> transparency</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="assure">
+    <div class="assure-in">
+      <div><b>Bonded</b><small>All employees are bonded and background-checked.</small></div>
+      <div><b>Professionally trained</b><small>Trained to the highest standards of quality, safety and accountability.</small></div>
+      <div><b>Flexible contracts</b><small>Short-term or long-term, built around your schedule and requirements.</small></div>
+      <div><b>No subcontracting</b><small>We serve you directly, with consistent quality and complete peace of mind.</small></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">Our services</p>
+      <h2>Four settings, one standard</h2>
+      <p style="max-width:66ch">We deliver consistent quality, reliability and transparency, with exceptional results backed by flexible contracts designed around your requirements.</p>
+      <div class="quad">
+        <article>
+          <span class="n">Service 01</span>
+          <h3>Retail Store Cleaning</h3>
+          <p>We ensure your retail space shines every day, creating a clean, inviting shopping experience for your customers.</p>
+        </article>
+        <article class="dark">
+          <span class="n">Service 02</span>
+          <h3>Industrial Cleaning</h3>
+          <p>Tailored solutions for warehouses, factories and industrial premises, with a strong focus on safety, compliance and efficiency.</p>
+        </article>
+        <article class="dark">
+          <span class="n">Service 03</span>
+          <h3>Residential Cleaning</h3>
+          <p>From deep cleaning to routine upkeep, we help homeowners maintain spaces that promote health, freshness and comfort.</p>
+        </article>
+        <article>
+          <span class="n">Service 04</span>
+          <h3>Commercial Cleaning</h3>
+          <p>Keep your workplace spotless, boosting productivity and leaving lasting impressions on clients and employees.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <p class="eyebrow">Why choose us</p>
+      <h2>Built around your business, not ours</h2>
+      <div class="why">
+        <div class="item">
+          <b>01</b>
+          <div>
+            <h3>Flexible contracts</h3>
+            <p>Short-term or long-term &mdash; contracts built around your needs, your schedule and the way your operation actually runs.</p>
+          </div>
+        </div>
+        <div class="item">
+          <b>02</b>
+          <div>
+            <h3>Affordable excellence</h3>
+            <p>Professional service you can rely on, without compromising on the result.</p>
+          </div>
+        </div>
+        <div class="item">
+          <b>03</b>
+          <div>
+            <h3>Trusted professionals</h3>
+            <p>Every employee is bonded and background-checked, and professionally trained to meet the highest standards of quality, safety and accountability.</p>
+          </div>
+        </div>
+        <div class="item">
+          <b>04</b>
+          <div>
+            <h3>Transparency</h3>
+            <p>Post-service reports with pictures, so you see exactly what was done.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="promise" class="promise">
+    <div class="wrap cols">
+      <div>
+        <p class="eyebrow" style="color:#8fabff">Our promise</p>
+        <h2>We do not subcontract. We serve you directly.</h2>
+        <p>That means consistent quality and complete peace of mind about who is on site, because the people who clean your building are our own.</p>
+      </div>
+      <div class="stamp">
+        <b>Post-service reports with pictures</b>
+        <p>After each service you receive a report with pictures, so you see exactly what was done.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact us</p>
+      <h2>Request a quote</h2>
+      <div class="contact-box" style="margin-top:30px">
+        <div class="left">
+          <dl>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:19057818935">+1 905-781-8935</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@titanstidycleaners.org">info@titanstidycleaners.org</a></dd>
+            </div>
+            <div>
+              <dt>Service area</dt>
+              <dd>Windsor</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="right">
+          <h3>Tell us about your space</h3>
+          <ul>
+            <li>Home, office, retail store or industrial facility</li>
+            <li>Short-term or long-term contract</li>
+            <li>Post-service reports with pictures</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
+    <div class="wrap">
+      <span>Titans Tidy Cleaners <span class="sep"> | </span> Residential &amp; commercial cleaning in Windsor</span>
+      <span><a href="tel:19057818935">+1 905-781-8935</a></span>
+    </div>
+  </footer>
+
+</main>
+
+<div class="callbar"><a href="tel:19057818935">Call Titans Tidy &mdash; +1 905-781-8935</a></div>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+ "slug": "convenient-perfection",
+ "business": "Convenient Perfection",
+ "source": "https://convenientperfection.ca/",
+ "facts_used": [
+  "Convenient Perfection",
+  "Automotive repair, detailing & vehicle care in Windsor, Ontario",
+  "Monday-Friday: 8:00 AM-5:00 PM",
+  "519-919-9964",
+  "convenientdetailingandrepairs@gmail.com",
+  "849 Walker Rd, Windsor, ON",
+  "Professional Auto Repair & Vehicle Care in Windsor, Ontario",
+  "Reliable care for every part of your vehicle",
+  "Repair, maintenance, safety inspections, detailing and protection services-all through one local Windsor automotive business",
+  "One place for the work your vehicle needs and the care you want it to receive",
+  "services: Auto Repair, Electrical, Brakes, Oil Changes, Tires, Suspension, Safety Inspections, Detailing, Paint Correction & Ceramic Coating, Rustproofing",
+  "service descriptions for each of the ten services, as published on the business's service section",
+  "why us: Clear communication / Multiple services, one location / Local Windsor service",
+  "Google reviews published by the business: Krista Palframan, M Hoss, Chelsey Locher, Ellie Gauvin, with the business's own summary of each",
+  "Reviews are displayed and managed on Google",
+  "Tell us what your vehicle is doing, what service you have in mind and when you would like to visit"
+ ],
+ "sections": [
+  "sticky index sidebar",
+  "hero + work-order panel",
+  "service directory (10 rows)",
+  "why us (3 reasons)",
+  "published Google reviews",
+  "visit the shop",
+  "footer",
+  "sticky mobile call bar"
+ ],
+ "structural_device": "Document shell: sticky left section-index sidebar beside a single content column, services as a numbered directory of ruled rows with category tags and a work-order metadata panel; light paper palette with one dark contact band.",
+ "thin_source": false,
+ "invented": "none"
+}

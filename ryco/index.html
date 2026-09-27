@@ -30,7 +30,7 @@
   .concept b{color:#fff}
   /* nav */
   header.nav{background:rgba(247,249,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
-    position:relative;z-index:50}
+    position:sticky;top:33px;z-index:50}
   .nav-in{display:flex;align-items:center;gap:26px;padding:14px 22px;max-width:var(--wrap);margin:0 auto}
   .brand{font-weight:800;letter-spacing:.02em;font-size:1.12rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
   .brand span.mark{width:11px;height:11px;border-radius:3px;background:var(--accent);display:inline-block;transform:rotate(45deg)}
@@ -123,9 +123,6 @@
   .panel ol li{margin-bottom:10px}
   footer{background:#08161b;color:#93aab0;font-size:.86rem;padding:30px 0 96px}
   footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
-  .hm-offer{background:#e2efe9;color:#102d2b;padding:54px 0}
-  .hm-offer h2{max-width:24ch}
-  .hm-offer p:last-child{max-width:55ch;font-size:1.08rem}
   /* sticky mobile call */
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
     padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(8,22,27,.96);
@@ -159,7 +156,7 @@
       <div>
         <p class="eyebrow">Windsor-Essex exterior cleaning specialists</p>
         <h1>Cleaner windows, clear gutters, brighter property.</h1>
-        <p class="lede">RYCO Solutions handles window washing, eavestrough cleaning and pressure washing for homes and businesses across Windsor-Essex .</p>
+        <p class="lede">RYCO Solutions handles window washing, eavestrough cleaning and pressure washing for homes and businesses across Windsor-Essex — using advanced techniques and eco-friendly products.</p>
         <div class="btnrow">
           <a class="btn btn-primary" href="tel:5192093528">Call 519-209-3528</a>
           <a class="btn btn-ghost" href="#services">See our services</a>
@@ -195,9 +192,10 @@
       <article>
         <div class="num">SERVICE 01</div>
         <h3>Window Cleaning</h3>
-        <p>Window cleaning for residential and commercial properties.</p>
+        <p>Crystal clear, spotless glass inside and out, with screens and runners detailed as part of the job.</p>
         <ul>
-          <li>Residential and commercial</li>
+          <li>Interior and exterior glass</li>
+          <li>Screens and runners</li>
           <li>Eco-friendly products</li>
         </ul>
       </article>
@@ -218,7 +216,7 @@
         <ul>
           <li>220&nbsp;°F hot water solution</li>
           <li>Dirt and stain removal</li>
-          <li>Exterior surfaces</li>
+          <li>Stains, algae and grime</li>
         </ul>
       </article>
     </div>
@@ -302,21 +300,15 @@
       </div>
     </div>
   </section>
-
-  <section class="hm-offer" aria-label="Harbour and Main concept offer">
-    <div class="wrap">
-      <p class="eyebrow">A note from Harbour &amp; Main</p>
-      <h2>Like what you see?</h2>
-      <p>Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p>
-    </div>
-  </section>
 </main>
 
-<footer>
+<section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
   <div class="wrap">
     <span>RYCO Solutions — Window, eavestrough &amp; pressure washing · Amherstburg, ON</span>
     <span><a href="tel:5192093528" style="color:#9fe3dc">519-209-3528</a></span>
-  </div>
+  
+    </div>
+  
 </footer>
 
 <div class="callbar"><a href="tel:5192093528">Call RYCO Solutions — 519-209-3528</a></div>

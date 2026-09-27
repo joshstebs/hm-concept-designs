@@ -1,0 +1,42 @@
+{
+  "slug": "pro-trades",
+  "business": "Pro Trades",
+  "source": "https://protrades.ca/",
+  "facts_used": [
+    "Pro Trades Mechanical Inc.",
+    "Pro Trades Mechanical is proud to be Your Home Team for heating, cooling, plumbing, and electrical services in Windsor-Essex and Chatham-Kent since 2005.",
+    "From residential comfort to commercial and industrial excellence, we are grateful for the opportunity to continue delivering the quality, service, and satisfaction you deserve.",
+    "Here's to more than 20 years of hard work and the future ahead",
+    "24 HOUR EMERGENCY SERVICE!",
+    "HEATING - AIR CONDITIONING - PLUMBING - ELECTRICAL - HOT WATER TANKS",
+    "PLUMBING - From leaking pipes and faucets to full additions and renovations, we can handle your plumbing needs of all sizes.",
+    "24/7 Emergency Plumbing Repair - From leaky sinks, clogged toilets and no hot water, to blocked sewer lines and broken pipes, Pro Trades is on call 24 hours a day.",
+    "COOLING - Maximize your investment! We install the highest quality systems to ensure our work is long-lasting.",
+    "ELECTRICAL - We always provide prompt, professional, and friendly service in residential and commercial applications alike.",
+    "Plumbing: 24 Hr Emergency Plumber, Hot Water Tanks & Tankless Units, Home Flood Prevention Devices, Maintenance Plans",
+    "Heating & Cooling: 24 Hr Emergency Furnace Repair, Heating / Air Conditioning, Carrier Heating & Cooling, Boilers & Hydronic Heating, Geothermal Systems, Fireplaces, Ductwork & Metal Fabrication, Maintenance Plans",
+    "Electrical: 24 Hr Emergency Electrical, Maintenance, Home Generators",
+    "YOUR HOME TEAM Since 2005. Heating, Cooling, Plumbing & Electrical. One Call Does It All.",
+    "HOME GENERATORS (published navigation item and Instagram post about standby generators for storms and outages)",
+    "Published reviews: Stephanie Champ (13 August 2024), Donna Snow (15 July 2024), Allan Bacon (4 July 2024), Carol Simard (2 July 2024), Jeff Libby (18 June 2024), Gail Morris (6 June 2024) - quoted verbatim as published on protrades.ca",
+    "5160 Hennin Drive, Oldcastle, ON N0R 1L0",
+    "Phone: 519-945-8800",
+    "info@protrades.ca",
+    "24/7 emergency service available"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Sticky orange emergency ribbon with a tel: link",
+    "Header: monogram tile, wordmark, inline nav (no call pill - the ribbon carries the number)",
+    "Hero: dark angular circuit board with load-schedule hero and a home-generator specification card",
+    "Operating record band: content-derived figures the shop publishes (2005, 20+ years, 24 hours)",
+    "Divisions: three oversize capability columns (plumbing / heating & cooling / electrical) with the shop's published business lines, each with an emergency tag",
+    "Sectors served: residential / commercial / industrial three-up band",
+    "Reviews: two-column blocks of the reviews the business publishes on its own site, with name and publish date",
+    "Contact: bordered field grid (phone, email, address, availability)",
+    "Footer and mobile call bar, both linked to tel:5199458800"
+  ],
+  "structural_device": "Division-and-sector MATRIX: emergency ribbon above a dark load-schedule hero, a content-derived record band, and three full capability divisions against a three-up sector band - industrial contractor layout rather than a shop page",
+  "thin_source": false,
+  "invented": "none"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "titans-tidy",
+  "business": "Titans Tidy Cleaners",
+  "source": "https://www.titanstidycleaners.org/",
+  "facts_used": [
+    "Business name: Titans Tidy Cleaners",
+    "Trade: residential and commercial cleaning",
+    "City: Windsor (page title: Residential & Commercial Cleaning in Windsor)",
+    "Mission statement: create environments that are healthier, fresher and more inviting",
+    "Settings served: home, office, retail store, industrial facility",
+    "Phone: +1 905-781-8935 (published tel: link on their own site)",
+    "Email: info@titanstidycleaners.org",
+    "Services: Retail Store Cleaning, Industrial Cleaning, Residential Cleaning, Commercial Cleaning (with their descriptions)",
+    "Team is bonded, background-checked and professionally trained to the highest standards of quality, safety and accountability",
+    "Flexible contracts: short-term or long-term, built around schedule and requirements",
+    "Transparency: post-service reports with pictures so the client sees exactly what was done",
+    "We don't subcontract - we serve you directly, for consistent quality and complete peace of mind",
+    "Positioning: consistent quality, reliability and transparency with exceptional results"
+  ],
+  "sections": [
+    "sticky banner + uppercase utility bar and boxed dark navigation",
+    "split hero with CSS monogram block",
+    "four-cell assurance band (bonded / trained / flexible contracts / no subcontracting)",
+    "2x2 bordered service quadrant with alternating dark tiles",
+    "numbered why-choose-us offset rule list",
+    "dark promise band with post-service-report callout",
+    "bordered contact split (details + list)",
+    "uppercase footer bar + sticky mobile call bar"
+  ],
+  "structural_device": "Industrial print aesthetic: 2px black rules everywhere, all-uppercase headings, a CSS-built four-cell monogram block in place of a hero photo, and services as a 2x2 bordered quadrant with two inverted (dark) tiles.",
+  "thin_source": false,
+  "invented": "none"
+}

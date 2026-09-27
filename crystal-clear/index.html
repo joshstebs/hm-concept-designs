@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crystal Clear — Cleaning Services</title>
+<meta name="description" content="Crystal Clear, cleaning services. A spare, typographic layout concept.">
+<style>
+  :root{
+    --paper:#f4f6f5; --ink:#0f1917; --soft:#5c6a67; --mint:#0f7a6a;
+    --mint-pale:#dcece8; --hair:#d5ddda;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16.5px/1.75 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3{margin:0 0 .6em;line-height:1.15;letter-spacing:-.01em}
+  p{margin:0 0 1.1em}
+  .concept{position:sticky;top:0;z-index:90;background:#0f1917;color:#d7e8e4;
+    font-size:.78rem;font-weight:600;text-align:center;padding:9px 14px;letter-spacing:.012em}
+  .concept b{color:#fff}
+  .frame{max-width:1000px;margin:0 auto;padding:0 24px}
+  /* top hairline bar */
+  .topbar{display:flex;justify-content:space-between;gap:16px;align-items:center;
+    padding:20px 0;border-bottom:1px solid var(--hair);
+    font-size:.7rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase}
+  .topbar .dotrow{display:flex;gap:7px;align-items:center}
+  .topbar .dotrow i{width:6px;height:6px;background:var(--mint);display:block}
+  /* hero */
+  .hero{position:relative;text-align:center;padding:clamp(72px,15vw,150px) 0 clamp(60px,12vw,116px);
+    overflow:hidden}
+  .orb{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);
+    width:min(76vw,620px);aspect-ratio:1;border-radius:50%;
+    background:radial-gradient(circle at 34% 30%,#ffffff 0%,#e6f2ef 26%,#bcded7 56%,#8fc9bf 78%,#63ab9f 100%);
+    opacity:.85}
+  .orb:after{content:"";position:absolute;inset:0;border-radius:50%;
+    background:linear-gradient(200deg,rgba(255,255,255,.75),transparent 46%)}
+  .hero .inner{position:relative;z-index:2}
+  .eyebrow{font-size:.7rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--mint);margin:0 0 24px}
+  .wordmark{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    font-weight:600;font-size:clamp(2.5rem,11.5vw,6.4rem);line-height:.98;
+    letter-spacing:.055em;text-transform:uppercase;margin:0 0 26px}
+  .rule{width:64px;height:2px;background:var(--mint);margin:0 auto 26px}
+  .trade{font-size:clamp(1.05rem,2.4vw,1.4rem);letter-spacing:.06em;color:var(--ink);
+    text-transform:uppercase;font-weight:600}
+  .hero p.sub{max-width:46ch;margin:22px auto 0;color:var(--soft)}
+  /* statement block */
+  .statement{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);
+    padding:clamp(46px,8vw,86px) 0}
+  .statement .grid{display:grid;grid-template-columns:190px minmax(0,1fr);gap:40px}
+  .statement .label{font-size:.7rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--mint)}
+  .statement p{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    font-size:clamp(1.16rem,2.6vw,1.6rem);line-height:1.5;margin:0}
+  @media(max-width:720px){.statement .grid{grid-template-columns:1fr;gap:16px}}
+  /* reserved slots */
+  .slots{padding:clamp(52px,9vw,96px) 0}
+  .slots h2{font-size:1.05rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;
+    color:var(--soft)}
+  .slotgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;
+    border:1px solid var(--hair);margin-top:30px;background:#fff}
+  .slot{padding:30px 26px;border-right:1px solid var(--hair);min-height:186px}
+  .slot:last-child{border-right:0}
+  .slot .n{font-family:"Iowan Old Style",Georgia,serif;font-size:1.5rem;color:var(--mint-pale);
+    line-height:1;display:block;margin-bottom:16px}
+  .slot h3{font-size:.96rem;letter-spacing:.04em;margin-bottom:8px}
+  .slot p{font-size:.9rem;color:var(--soft);margin:0}
+  @media(max-width:820px){
+    .slotgrid{grid-template-columns:1fr}
+    .slot{border-right:0;border-bottom:1px solid var(--hair)}
+    .slot:last-child{border-bottom:0}
+  }
+  /* closing */
+  .closing{background:#0f1917;color:#cfe0dc;padding:clamp(46px,8vw,80px) 0}
+  .closing h2{color:#fff;font-size:clamp(1.4rem,3.4vw,2rem);
+    font-family:"Iowan Old Style",Georgia,serif;word-spacing:.02em}
+  .closing p{color:#a8bfba;max-width:58ch}
+  .closing .hairline{height:1px;background:#24352f;margin:32px 0 26px}
+  footer{padding:26px 0 90px;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--soft);border-top:1px solid var(--hair);display:flex;justify-content:space-between;
+    gap:16px;flex-wrap:wrap}
+  @media(max-width:600px){footer{padding-bottom:34px}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Crystal Clear</div>
+
+<div class="frame">
+
+  <div class="topbar">
+    <span class="dotrow"><i aria-hidden="true"></i> Layout concept</span>
+    <span>One page</span>
+  </div>
+
+  <header class="hero">
+    <div class="orb" aria-hidden="true"></div>
+    <div class="inner">
+      <p class="eyebrow">Cleaning</p>
+      <h1 class="wordmark">Crystal<br>Clear</h1>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="trade">Cleaning services</p>
+      <p class="sub">A spare, typographic single-page layout, built to be filled in with Crystal Clear's own words, services and contact details.</p>
+    </div>
+  </header>
+
+  <section class="statement" aria-labelledby="st-h">
+    <div class="grid">
+      <p class="label" id="st-h">About this concept</p>
+      <p>This concept page is deliberately sparse. It uses only what can be confirmed about the business — the name Crystal Clear and the trade, cleaning — so that nothing here is guessed at. There are no invented services, reviews or contact details anywhere on it.</p>
+    </div>
+  </section>
+
+  <section class="slots" aria-labelledby="slot-h">
+    <h2 id="slot-h">What the finished page would hold</h2>
+    <div class="slotgrid">
+      <article class="slot">
+        <span class="n" aria-hidden="true">01</span>
+        <h3>Services</h3>
+        <p>Reserved for Crystal Clear's own service list, set out in their words.</p>
+      </article>
+      <article class="slot">
+        <span class="n" aria-hidden="true">02</span>
+        <h3>Service area</h3>
+        <p>Reserved for the towns and neighbourhoods they actually cover.</p>
+      </article>
+      <article class="slot">
+        <span class="n" aria-hidden="true">03</span>
+        <h3>Contact</h3>
+        <p>Reserved for a published phone number and email address, as tap-to-call links.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="closing">
+    <h2>A working page, not a mock-up</h2>
+    <p>Send over the details you want customers to see — the services you offer, where you work and the best number to reach you on — and the layout above gets filled with real content, a real quote request route and a tap-to-call bar for phones.</p>
+    <div class="hairline" aria-hidden="true"></div>
+    <p style="margin:0">Crystal Clear · Cleaning</p>
+  </section>
+
+  <section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
+    <span>Crystal Clear — cleaning</span>
+    <span>Single-page concept</span>
+  </footer>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "slug": "pro-star",
+  "business": "Pro Star HVAC",
+  "source": "https://prostarhvacwindsor.ca/",
+  "facts_used": [
+    "Business name: Pro Star HVAC",
+    "Phone: 519-981-8280",
+    "Positioning: top-rated heating and cooling services in Windsor; 'Windsor's trusted name in heating, ventilation and air conditioning solutions'; locally owned and operated; over a decade of hands-on experience",
+    "Call to action text: Book your service now (and 'Call Us Today - 519-981-8280')",
+    "Service area: Windsor and surrounding communities; Amherstburg, Tecumseh, LaSalle, Kingsville, Belle River, and more",
+    "Services with their published descriptions: Furnace Repair & Installation; AC Repair and Installation; Full HVAC Replacements and Installation; HVAC Tune-Up Services and Installation; Duct Cleaning & Indoor Air Quality; Smart Thermostat Installation; Tank and Tankless Service and Installation; Fireplace Repair and Installation; Gas Line Installation",
+    "Four-step process wording: Book Your Service; On-Site Assessment; Expert Service Delivered; Follow-Up & Support",
+    "FAQ questions and answers as published (areas served, certified and insured technicians, 24/7 emergency service, response times, free estimates, maintenance plans, brands serviced, tune-up contents, smart thermostats, residential and light commercial)",
+    "Published customer reviews (verbatim excerpts) with the reviewer names shown on their site: Derek Smyth; hassenin aljaishi; purivatm - each shown as 'Posted on Google'",
+    "Service-area wording: 'From Amherstburg to Tecumseh, we bring the same trusted HVAC service wherever you are.'"
+  ],
+  "sections": [
+    "Concept banner",
+    "Centred stacked masthead with underlined nav",
+    "Split hero with service-area side panel and Fast/Local/Reliable tag row",
+    "Three-word full-width colour strip",
+    "Service index (9 numbered entries, two columns, hairline rules)",
+    "Four-step process rail on soft background",
+    "FAQ as a two-column definition list",
+    "Customer reviews on dark background",
+    "Contact colour band",
+    "Footer + sticky mobile call bar"
+  ],
+  "structural_device": "Split hero paired with a bordered service-area panel, a full-bleed three-word colour strip, then a two-column numbered 'index' of services with hairline rules and a four-column process rail; FAQ presented as a definition list (dl/dt/dd) rather than accordions.",
+  "thin_source": false,
+  "invented": "none"
+}

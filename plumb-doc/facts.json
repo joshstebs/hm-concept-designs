@@ -1,0 +1,41 @@
+{
+  "slug": "plumb-doc",
+  "business": "Plumb Doc Inc",
+  "source": "https://plumbdoc.ca/",
+  "facts_used": [
+    "Plumb Doc Inc",
+    "Plumbing, Heating & Cooling",
+    "For all your Plumbing, Heating & Cooling needs please don't hesitate to call 519-996-4381",
+    "Fast & Reliable Plumbing & HVAC solutions for your home or business.",
+    "(519) 996-4381",
+    "519-996-4381",
+    "Info@plumbdoc.ca",
+    "2703 Norman Rd Windsor ON N8T 1T2",
+    "Windsor, Ontario and surrounding areas",
+    "At Plumb Doc Inc, we pride ourselves on delivering exceptional plumbing and HVAC services to our clients in Windsor, Ontario and surrounding areas.",
+    "Our Commitment to Quality",
+    "Our team is dedicated to quality workmanship and customer satisfaction",
+    "we use only the highest quality materials and equipment to ensure the job is done right",
+    "Our team offers around the clock 24/7 emergency and after hour service",
+    "we offer a wide range of plumbing and HVAC services, including repairs, installations, and maintenance",
+    "Our team is trained to handle any plumbing and HVAC issue, big or small",
+    "We stay in constant communication with our customers until the job is done",
+    "To get a free quote, or if you have questions or special requests, just drop us a line",
+    "08:00 a.m. – 04:30 p.m.",
+    "Sat Closed",
+    "Sun Closed"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Masthead (wordmark + Windsor, Ontario + phone) with contents line",
+    "Centred editorial hero (tagline h1, lede, call / free-quote buttons)",
+    "Dark at-a-glance band (24/7 emergency; big or small; free quote)",
+    "About Plumb Doc Inc (Our Commitment to Quality + pull quote)",
+    "Our Services (numbered 01-03 hairline index list)",
+    "Contact & Hours (address, phone, email + dotted-leader hours list)",
+    "Footer"
+  ],
+  "structural_device": "Editorial masthead page: double-rule letterpress header, left-margin section labels in a two-column editorial grid, hairline numbered service index and a dotted-leader hours list (no cards, no sticky nav).",
+  "thin_source": false,
+  "invented": "none"
+}

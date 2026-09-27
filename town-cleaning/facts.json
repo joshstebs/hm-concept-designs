@@ -1,0 +1,39 @@
+{
+  "slug": "town-cleaning",
+  "business": "Town Cleaning",
+  "source": "https://towncleaning.ca/",
+  "facts_used": [
+    "Business name: Town Cleaning",
+    "Trade: janitorial cleaning service in Ontario",
+    "Hours: Mon - Sat, 09:00 AM - 08:00 PM",
+    "Fully bonded, insured and WSIB coverage",
+    "Phone: 226-622-3857 (published tel: link)",
+    "Email: admin@towncleaning.ca",
+    "Tagline: Cleaning local, living local",
+    "Offices: main office Listowel, ON; other offices Windsor, Chatham and Woodstock",
+    "Services (10): Commercial Cleaning, Residential Cleaning, Office Cleaning, Institution Cleaning, Industrial Business Office Cleaning, Farm and Barn Offices Cleaning, Real Estate Cleaning, Carpet Cleaning, Floor Maintenance - Stripping, Sealing, Waxing and Buffing, Green Cleaning",
+    "Positioning: full range of cleaning services; light office cleaning to deep institutional kitchen cleaning; highly trained staff ensuring a pleasant, safe and healthy environment",
+    "Carries comprehensive general liability and property damage insurance; all staff covered by Workers' Compensation",
+    "6-step process: Consultation, Scheduling, Cleaning Process, Cleaning Checklist, Quality Control, Follow-Up (with their descriptions)",
+    "Why choose us: Easy to Get Help, Only The Best Quality, Seamless communication, Eco-Friendly Cleaning, Saves Your Time, Cash Free Payment",
+    "Published FAQs: office locations; service areas (North Perth, Woodstock, Chatham, Windsor, Stratford and surrounding); licensed and insured; key-holder responsibility; continuity of the same cleaner",
+    "Published testimonials: Kerry-Ann de Gelder, Gordana Sekulic, Uzair Saleem, Simona B",
+    "Areas served: Listowel and surrounding area, Woodstock ON, Kitchener & Waterloo, Brantford, Palmerston and Harriston, Windsor ON, Chatham ON, Stratford ON"
+  ],
+  "sections": [
+    "sticky banner + slim sticky utility strip (name, hours, nav, phone)",
+    "hero with at-a-glance definition card",
+    "horizontal service-category ticker row",
+    "numbered two-column service index (10 services)",
+    "vertical six-step process checklist on a connector line",
+    "three-by-two why-choose-us grid",
+    "two-column FAQ (plain question-and-answer blocks, no accordion widgets)",
+    "dark testimonial band with lead quote plus three-up",
+    "three-column areas-served list",
+    "closing contact block",
+    "four-column sitemap footer + sticky mobile call bar"
+  ],
+  "structural_device": "Spec-sheet/document layout: section heads set as a two-column label-plus-content grid, the process as a vertical numbered checklist on a connector line, FAQs as static two-column question blocks, and a full sitemap footer. No pricing section at all - the source page's pricing plan block was deliberately excluded.",
+  "thin_source": false,
+  "invented": "none"
+}

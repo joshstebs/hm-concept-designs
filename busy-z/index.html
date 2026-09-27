@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Busy Z Cleaning — Professional Cleaning Solutions in Windsor, ON</title>
+<meta name="description" content="Busy Z Cleaning provides residential, commercial and short-term rental cleaning in Windsor, Ontario.">
+<style>
+  :root{
+    --cream:#fbf6f1; --paper:#ffffff; --ink:#1d1418; --ink-soft:#4a3b41;
+    --plum:#3a1128; --plum-2:#57193c; --coral:#c94d28; --gold:#c89a52;
+    --line:#e6dbd2; --rail:#25101c; --rail-ink:#e9d9e0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font:17px/1.7 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3{margin:0 0 .55em;line-height:1.12;font-weight:600;letter-spacing:-.015em}
+  h1{font-size:clamp(2.2rem,5.4vw,3.7rem)}
+  h2{font-size:clamp(1.6rem,3.4vw,2.35rem)}
+  h3{font-size:1.18rem}
+  p{margin:0 0 1.05em}
+  a{color:var(--coral)}
+  .concept{position:sticky;top:0;z-index:90;background:var(--plum);color:#f3e4ea;
+    font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    font-size:.78rem;line-height:20px;font-weight:600;text-align:center;padding:9px 14px;letter-spacing:.01em}
+  .concept b{color:#fff}
+  .shell{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100vh}
+  /* ---- vertical rail ---- */
+  .rail{background:var(--rail);color:var(--rail-ink);padding:34px 26px 40px;
+    position:sticky;top:38px;height:calc(100vh - 38px);display:flex;flex-direction:column;
+    border-right:1px solid #3a1c2c}
+  .mark{width:34px;height:34px;border:1px solid var(--gold);position:relative;flex:none}
+  .mark:before{content:"";position:absolute;inset:8px;background:var(--gold)}
+  .rail .brand{font-family:Georgia,serif;font-size:1.02rem;letter-spacing:.16em;
+    text-transform:uppercase;color:#fff;margin:20px 0 6px}
+  .rail .brand small{display:block;font-size:.66rem;letter-spacing:.24em;color:var(--gold);
+    text-transform:uppercase;margin-top:8px;font-family:"Segoe UI",system-ui,sans-serif}
+  .rail nav{display:flex;flex-direction:column;gap:2px;margin:30px 0 auto}
+  .rail nav a{color:var(--rail-ink);text-decoration:none;font-family:"Segoe UI",system-ui,sans-serif;
+    font-size:.86rem;font-weight:600;padding:12px 0;border-bottom:1px solid #3a1c2c;
+    display:flex;justify-content:space-between;align-items:center;min-height:44px}
+  .rail nav a span{color:var(--gold);font-size:.7rem;letter-spacing:.1em}
+  .rail nav a:hover{color:#fff}
+  .rail .rail-cta{display:block;background:var(--gold);color:#26120a;text-decoration:none;
+    font-family:"Segoe UI",system-ui,sans-serif;font-weight:800;font-size:.92rem;
+    text-align:center;padding:15px 12px;margin-top:26px;min-height:44px}
+  .rail .rail-mail{font-family:"Segoe UI",system-ui,sans-serif;font-size:.76rem;
+    word-break:break-all;color:#c7a9b6;margin-top:14px;text-decoration:none;display:block;padding:6px 0}
+  /* ---- main ---- */
+  main{min-width:0}
+  .band{padding:64px 5.5vw}
+  .kicker{font-family:"Segoe UI",system-ui,sans-serif;font-size:.7rem;font-weight:800;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--coral);margin:0 0 18px}
+  .lede{font-size:1.12rem;color:var(--ink-soft);max-width:56ch}
+  /* hero */
+  .hero{background:linear-gradient(180deg,#fbf6f1 0%,#f6ece4 100%);
+    border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;
+    border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(201,77,40,.20),transparent 68%)}
+  .hero h1{max-width:19ch}
+  .hero h1 em{font-style:italic;color:var(--plum-2)}
+  .hero .row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+    padding:13px 26px;text-decoration:none;font-family:"Segoe UI",system-ui,sans-serif;
+    font-weight:700;font-size:.94rem;border:1px solid var(--plum)}
+  .btn-solid{background:var(--plum);color:#fff}
+  .btn-line{color:var(--plum);border-color:var(--line);background:#fff}
+  .hero .note{font-family:"Segoe UI",system-ui,sans-serif;font-size:.82rem;color:#7a666e;margin:22px 0 0}
+  /* specialties as rows */
+  .spec{border-top:1px solid var(--line)}
+  .spec-row{display:grid;grid-template-columns:86px minmax(0,1fr) 190px;gap:30px;
+    padding:40px 5.5vw;border-bottom:1px solid var(--line);align-items:start;background:var(--paper)}
+  .spec-row:nth-child(even){background:#fdfaf7}
+  .spec-row .idx{font-family:"Segoe UI",system-ui,sans-serif;font-size:1.5rem;font-weight:800;
+    color:var(--gold);letter-spacing:-.02em}
+  .spec-row h3{font-size:1.42rem;margin-bottom:.35em}
+  .spec-row p{color:var(--ink-soft);margin:0;max-width:60ch}
+  .spec-row .tag{font-family:"Segoe UI",system-ui,sans-serif;font-size:.74rem;font-weight:800;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--coral);text-align:right;
+    border-top:2px solid var(--coral);padding-top:10px}
+  @media(max-width:880px){
+    .shell{grid-template-columns:1fr}
+    .rail{position:static;height:auto;flex-direction:row;flex-wrap:wrap;gap:14px;
+      align-items:center;padding:18px 20px}
+    .rail .brand{margin:0;font-size:.9rem}
+    .rail .brand small{display:none}
+    .rail nav{flex-direction:row;flex-wrap:wrap;gap:6px;margin:0 0 0 auto}
+    .rail nav a{border:1px solid #4a2338;padding:10px 13px;font-size:.78rem;min-height:44px}
+    .rail nav a span{display:none}
+    .rail .rail-cta{margin:0;padding:13px 16px}
+    .rail .rail-mail{display:none}
+    .spec-row{grid-template-columns:56px minmax(0,1fr);gap:18px;padding:30px 20px}
+    .spec-row .tag{grid-column:2;text-align:left}
+  }
+  /* trust */
+  .trust{background:var(--plum);color:#f0dfe6}
+  .trust h2{color:#fff}
+  .trust .kicker{color:var(--gold)}
+  .tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#552a41;
+    margin-top:36px;border:1px solid #552a41}
+  .tgrid figure{margin:0;background:#42152d;padding:32px 28px}
+  .tgrid blockquote{margin:0;font-size:1.03rem;line-height:1.6}
+  .tgrid figcaption{font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-top:18px}
+  .tgrid .qmark{font-family:Georgia,serif;font-size:2.6rem;line-height:.6;color:#7d4a63;display:block;margin-bottom:6px}
+  @media(max-width:880px){.tgrid{grid-template-columns:1fr}}
+  /* contact */
+  .contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+    gap:48px;align-items:start;background:#fdfaf7;border-top:1px solid var(--line)}
+  @media(max-width:880px){.contact{grid-template-columns:1fr;gap:30px}}
+  .contact dl{margin:0;font-family:"Segoe UI",system-ui,sans-serif}
+  .contact dt{font-size:.7rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
+    color:#8a737c;margin-top:22px}
+  .contact dd{margin:6px 0 0;font-size:1.06rem;font-weight:600}
+  .contact dd a{text-decoration:none;border-bottom:1px solid var(--line);padding:6px 0;display:inline-block}
+  .accentcard{border:1px solid var(--line);background:#fff;padding:32px 28px}
+  .accentcard ul{margin:0;padding-left:20px;color:var(--ink-soft)}
+  .accentcard li{margin-bottom:9px}
+  footer{background:var(--rail);color:#c9aebc;padding:0 0 92px;
+    font-family:"Segoe UI",system-ui,sans-serif;font-size:.84rem}
+  footer .fin{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;
+    padding:40px 5.5vw 50px;border-top:1px solid #3a1c2c}
+  footer .ghost{display:block;font-family:Georgia,serif;font-size:clamp(2rem,8vw,4.4rem);
+    letter-spacing:.06em;color:#3f1c2f;text-transform:uppercase;padding:0 5.5vw 34px;line-height:1}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:none;
+    padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(37,16,28,.97);
+    border-top:1px solid #4a2338}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:48px;
+    background:var(--gold);color:#26120a;font-family:"Segoe UI",system-ui,sans-serif;
+    font-weight:800;text-decoration:none;font-size:1rem;border-radius:2px}
+  @media(max-width:780px){.callbar{display:block} footer{padding-bottom:104px}}
+
+  /* tap targets: every link at least 44px tall */
+  a{display:inline-flex;align-items:center;min-height:44px}
+  footer a,.contact dd a,.consult dd a{min-height:44px}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Busy Z Cleaning</div>
+
+<div class="shell">
+
+  <aside class="rail">
+    <div class="mark" aria-hidden="true"></div>
+    <a class="brand" href="#top">Busy Z<small>Cleaning · Windsor</small></a>
+    <nav aria-label="Sections">
+      <a href="#specialties">Specialties <span>02</span></a>
+      <a href="#trust">Clients <span>03</span></a>
+      <a href="#contact">Contact <span>04</span></a>
+    </nav>
+    <a class="rail-cta" href="tel:2266262261">Call 226-626-2261</a>
+    <a class="rail-mail" href="mailto:busyzcleaning@gmail.com">busyzcleaning@gmail.com</a>
+  </aside>
+
+  <main id="top">
+
+    <section class="hero band">
+      <p class="kicker">Windsor, Ontario</p>
+      <h1>Professional cleaning solutions for <em>busy lives.</em></h1>
+      <p class="lede">At Busy Z Cleaning, we provide reliable, professional cleaning solutions to make life easier. From routine home cleanings to deep cleans and turnovers, our team delivers spotless results so you can spend less time cleaning and more time enjoying what matters most.</p>
+      <div class="row">
+        <a class="btn btn-solid" href="tel:2266262261">Call 226-626-2261</a>
+        <a class="btn btn-line" href="mailto:busyzcleaning@gmail.com">Email for a quote</a>
+      </div>
+      <p class="note">Serving Windsor, ON · Residential, commercial and short-term rental properties</p>
+    </section>
+
+    <section id="specialties" aria-labelledby="spec-h">
+      <div class="band" style="padding-bottom:8px">
+        <p class="kicker">Our specialties</p>
+        <h2 id="spec-h">Built for short-term rentals and demanding properties</h2>
+        <p class="lede">We provide specialized cleaning solutions designed to meet the rigorous demands of short-term hospitality and professional management.</p>
+      </div>
+      <div class="spec">
+        <article class="spec-row">
+          <div class="idx">01</div>
+          <div>
+            <h3>Residential Homes</h3>
+            <p>Superior deep-clean options for homes and condos. We bring a high-standard sparkling finish to every room, ensuring your sanctuary is pristine.</p>
+          </div>
+          <div class="tag">Homes &amp; condos</div>
+        </article>
+        <article class="spec-row">
+          <div class="idx">02</div>
+          <div>
+            <h3>Commercial Cleans</h3>
+            <p>Reliable maintenance for offices and retail hubs. We focus on high-traffic sanitation and professional presentation to keep your business operating best.</p>
+          </div>
+          <div class="tag">Offices &amp; retail</div>
+        </article>
+        <article class="spec-row">
+          <div class="idx">03</div>
+          <div>
+            <h3>Airbnb Specialists</h3>
+            <p>Our signature service for vacation rentals. Fast turnarounds, thorough linen management, and restock reporting for 5-star hospitality.</p>
+          </div>
+          <div class="tag">Vacation rentals</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="trust" class="trust band">
+      <p class="kicker">Client trust &amp; satisfaction</p>
+      <h2>Serving properties with excellence</h2>
+      <p style="max-width:56ch;color:#e5c9d5">In the words of the clients who have published these notes about Busy Z Cleaning.</p>
+      <div class="tgrid">
+        <figure>
+          <blockquote>
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            If you need a professional, hard working, knowledgeable and affordable service then definitely go with Busy Z Cleaning. They left me amazed at how clean and fast they were able to work. Thanks
+          </blockquote>
+          <figcaption>Theo Toney — Home Owner</figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            Very friendly staff, left everything the way it was, totally would use again in the future
+          </blockquote>
+          <figcaption>Wan Now — Real Estate Owner</figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            Never used a cleaning company before and was referred to this one. The owner made the process so simple and stress free. I am blown away with the results! The attention to detail and the thorough work was incredible and have recommended this company to friends already!
+          </blockquote>
+          <figcaption>Nathan Greene — Home Owner</figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            Busy Z Cleaning has been a lifesaver for our Airbnb properties. Always on time and the place is spotless!
+          </blockquote>
+          <figcaption>Elena R — Airbnb Superhost</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="band contact">
+      <div>
+        <p class="kicker">Contact details</p>
+        <h2>Making properties shine for every guest arriving</h2>
+        <dl>
+          <dt>Phone</dt>
+          <dd><a href="tel:2266262261">+1 (226) 626-2261</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:busyzcleaning@gmail.com">busyzcleaning@gmail.com</a></dd>
+          <dt>Service area</dt>
+          <dd>Windsor, ON</dd>
+        </dl>
+      </div>
+      <div class="accentcard">
+        <h3>Talk to Busy Z Cleaning</h3>
+        <ul>
+          <li>Residential deep cleans for homes and condos</li>
+          <li>Commercial maintenance for offices and retail</li>
+          <li>Short-term rental turnarounds and linen management</li>
+        </ul>
+        <p style="margin:20px 0 0"><a class="btn btn-solid" href="tel:2266262261">Call 226-626-2261</a></p>
+      </div>
+    </section>
+
+    <section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
+      <span class="ghost" aria-hidden="true">Busy Z</span>
+      <div class="fin">
+        <span>Busy Z Cleaning — Windsor, ON</span>
+        <span><a href="tel:2266262261" style="color:#e5c9d5">+1 (226) 626-2261</a></span>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<div class="callbar"><a href="tel:2266262261">Call Busy Z Cleaning — 226-626-2261</a></div>
+
+</body>
+</html>

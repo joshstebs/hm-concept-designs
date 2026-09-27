@@ -1,0 +1,25 @@
+{
+  "slug": "melvilles",
+  "business": "Melville's Plumbing",
+  "source": "https://melvillesplumbing.ca/",
+  "facts_used": [
+    "Melville's Plumbing (from the page title 'Melville's Plumbing | Trusted Plumbing Services in Windsor, Ontario')",
+    "Trusted plumbing services in Windsor, Ontario (from the same page title)",
+    "Windsor, Ontario (city, from the same page title)",
+    "Plumbing (trade)"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Minimal top line with business name and town",
+    "Centred typographic hero: trade label, business name, short rule, single-line descriptor",
+    "Contact placeholder panel with an email link",
+    "Two-cell business/trade definition panel",
+    "Note stating that only details confirmed from their own website are shown",
+    "Footer",
+    "Sticky mobile contact bar (email link, not a phone number)"
+  ],
+  "structural_device": "Ultra-restrained single-column notice page: centred serif name with a short rule, one bordered contact placeholder panel and a two-cell business/trade table, all inside a narrow 660px measure.",
+  "thin_source": true,
+  "invented": "none",
+  "notes": "Their own site returned only a page title and no body content, so no services, hours, phone number or testimonials exist to publish. No phone number was available, so the sticky mobile bar uses a mailto: link as instructed. The only location and descriptor strings used are the ones inside their own page title."
+}

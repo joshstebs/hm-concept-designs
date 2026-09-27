@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rigid Electric — Electrical Installation, Repair &amp; Upgrades | South Woodslee, ON</title>
+<meta name="description" content="Rigid Electric provides electrical installation, repair, maintenance and upgrades for homes and businesses in South Woodslee and the surrounding area.">
+<style>
+  :root{
+    --ink:#0b1420; --steel:#12324c; --steel2:#0e2438; --paper:#f5f7f9;
+    --blue:#1f7ac0; --blue2:#39a6ee; --sign:#f2c14e; --line:#dde3e9; --muted:#5c6b78;
+    --label:236px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16.5px/1.66 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3{line-height:1.14;margin:0 0 .5em;letter-spacing:-.012em}
+  p{margin:0 0 1em}
+  a{color:var(--blue)}
+  .concept{position:sticky;top:0;z-index:90;background:var(--ink);color:#cfe2f2;
+    font-size:.78rem;font-weight:600;text-align:center;padding:10px 16px}
+  .concept b{color:#fff}
+
+  /* utility bar */
+  .util{background:var(--steel2);color:#d6e4ef;border-bottom:1px solid #071726}
+  .util-in{max-width:1140px;margin:0 auto;padding:6px 22px;display:flex;align-items:center;
+    gap:18px;flex-wrap:wrap}
+  .mark{font-weight:900;letter-spacing:.2em;text-transform:uppercase;font-size:.82rem;color:#fff;
+    text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+  .mark i{width:9px;height:20px;background:var(--sign);display:inline-block;font-style:normal}
+  .util nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+  .util nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:#c3d4e2;
+    text-decoration:none;font-size:.83rem;font-weight:700;letter-spacing:.06em}
+  .util nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+  .util nav a.tel{background:var(--blue);color:#fff;padding:0 16px;margin-left:6px}
+
+  /* hero band */
+  .hero{background:
+      linear-gradient(115deg, rgba(11,20,32,.94) 0%, rgba(18,50,76,.92) 58%, rgba(14,36,56,.96) 100%),
+      linear-gradient(180deg,#0e2438,#0b1420);
+    color:#fff;border-bottom:4px solid var(--sign)}
+  .hero-in{max-width:1140px;margin:0 auto;padding:64px 22px 56px;
+    display:grid;grid-template-columns:1.25fr .75fr;gap:52px;align-items:end}
+  .hero .kicker{font-size:.72rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--sign)}
+  .hero h1{font-size:clamp(2.05rem,5.6vw,3.6rem);font-weight:850;color:#fff;margin-top:16px;max-width:20ch}
+  .hero p.lede{color:#c8dced;font-size:1.05rem;max-width:54ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;
+    padding:0 22px;font-weight:750;text-decoration:none;border:1px solid var(--blue)}
+  .btn-solid{background:var(--blue);color:#fff}
+  .btn-line{border-color:rgba(255,255,255,.42);color:#fff}
+  /* angular spec list, no radius */
+  .specbox{border:1px solid rgba(255,255,255,.26);background:rgba(6,16,26,.5);padding:22px 22px 6px}
+  .specbox .spec-title{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--sign);font-weight:800;margin:0}
+  .specbox dl{margin:0}
+  .specbox dt{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#8fabc2;font-weight:800;margin-top:16px}
+  .specbox dd{margin:3px 0 0;font-size:1rem;font-weight:650;color:#fff;word-break:break-word}
+  .specbox dd a{color:#9fd4ff}
+
+  /* spec sheet rows: sticky label column + content */
+  .sheet{max-width:1140px;margin:0 auto;padding:0 22px}
+  .row{display:grid;grid-template-columns:var(--label) 1fr;gap:36px;
+    padding:44px 0;border-bottom:1px solid var(--line)}
+  .row > .label{align-self:start;position:sticky;top:64px}
+  .label .n{display:block;font-size:.72rem;font-weight:900;letter-spacing:.26em;color:var(--blue)}
+  .label .t{display:block;font-size:1.02rem;font-weight:800;color:var(--ink);margin-top:8px;letter-spacing:.01em}
+  .row h2{font-size:clamp(1.3rem,3vw,1.8rem);font-weight:820}
+  .row h2 + p{color:var(--muted);max-width:64ch}
+  .svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
+    border:1px solid var(--line);margin-top:6px}
+  .svc-grid article{background:#fff;padding:22px 20px}
+  .svc-grid h3{font-size:1.02rem;font-weight:800}
+  .svc-grid p{margin:0;color:var(--muted);font-size:.94rem}
+  .principles{margin:6px 0 0;padding:0;list-style:none;counter-reset:p}
+  .principles li{counter-increment:p;padding:22px 0;border-top:1px solid var(--line);
+    display:grid;grid-template-columns:52px 1fr;gap:18px}
+  .principles li:before{content:counter(p,decimal-leading-zero);font-weight:900;color:var(--blue);
+    font-size:.95rem;padding-top:3px}
+  .principles h3{margin:0 0 .3em;font-size:1.05rem}
+  .principles p{margin:0;color:var(--muted);max-width:66ch}
+  blockquote{margin:6px 0 0;background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);
+    padding:26px 26px 18px;font-size:1rem;color:var(--steel2)}
+  blockquote p:last-child{margin-bottom:0}
+  blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:.82rem;font-weight:800;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  /* client letters */
+  .letters{margin:6px 0 0;padding:0;list-style:none}
+  .letters li{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:24px 0;border-top:1px solid var(--line)}
+  .letters .mono{width:56px;height:56px;background:var(--steel);color:var(--sign);display:grid;place-items:center;
+    font-weight:900;letter-spacing:.06em;font-size:1rem}
+  .letters p{margin:0;color:#22303c}
+  .letters .who{display:block;margin-top:10px;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--muted)}
+  .frames{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+  .frame{aspect-ratio:4/3;border:1px dashed #b9c4cf;background:
+      repeating-linear-gradient(45deg,#eef2f6 0 12px,#e6ecf2 12px 24px);
+    display:grid;place-items:center;text-align:center;padding:12px}
+  .frame span{font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#7c8b98}
+
+  .closer{background:var(--steel);color:#dbe8f3;border-top:4px solid var(--sign)}
+  .closer-in{max-width:1140px;margin:0 auto;padding:46px 22px;display:flex;gap:28px;
+    flex-wrap:wrap;align-items:center;justify-content:space-between}
+  .closer h2{color:#fff;font-size:1.5rem;margin:0 0 .2em}
+  .closer p{margin:0;color:#a9c3d8;font-size:.95rem}
+  footer{background:var(--ink);color:#93a7b8;font-size:.85rem;padding:26px 0 92px}
+  footer .wrap{max-width:1140px;margin:0 auto;padding:0 22px;display:flex;gap:16px;
+    flex-wrap:wrap;justify-content:space-between}
+  footer a{color:#9fd4ff}
+  .specbox dd a,footer a{display:inline-flex;align-items:center;min-height:44px}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:none;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(11,20,32,.97);
+    border-top:1px solid rgba(255,255,255,.16)}
+  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;
+    background:var(--blue);color:#fff;font-weight:800;text-decoration:none;font-size:1rem}
+  @media(max-width:760px){.callbar{display:block} footer{padding-bottom:104px}}
+  @media(max-width:900px){
+    .hero-in{grid-template-columns:1fr;gap:32px;padding:48px 22px 42px}
+    .row{grid-template-columns:1fr;gap:14px;padding:34px 0}
+    .row > .label{position:static}
+    .label .n,.label .t{display:inline;margin-right:10px}
+    .svc-grid{grid-template-columns:1fr}
+    .frames{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:520px){.frames{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Rigid Electric</div>
+
+<div class="util">
+  <div class="util-in">
+    <a class="mark" href="#top"><i></i>Rigid Electric</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#standards">Standards</a>
+      <a href="#clients">Clients</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:2267870039">226-787-0039</a>
+    </nav>
+  </div>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-in">
+      <div>
+        <p class="kicker">Electrical contractor · South Woodslee, Ontario</p>
+        <h1>Creating or revamping — we are your solution.</h1>
+        <p class="lede">We provide top-notch electrical services, including installation, repair, maintenance, and upgrades, ensuring reliable and efficient solutions for all your electrical needs.</p>
+        <div class="cta">
+          <a class="btn btn-solid" href="tel:2267870039">Call 226-787-0039</a>
+          <a class="btn btn-line" href="#services">Our services</a>
+        </div>
+      </div>
+      <aside class="specbox">
+        <p class="spec-title">Contact info</p>
+        <dl>
+          <dt>Phone</dt>
+          <dd><a href="tel:2267870039">226-787-0039</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:kylerigidelectric@gmail.com">kylerigidelectric@gmail.com</a></dd>
+          <dt>Address</dt>
+          <dd>414E County Road 27,<br>South Woodslee, ON N0R 1V0</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <div class="sheet">
+    <section class="row" id="services">
+      <div class="label"><span class="n">01</span><span class="t">Services</span></div>
+      <div>
+        <h2>Experts in all forms of electrical services</h2>
+        <p>Electrical services covering installation, repair, maintenance and upgrades. Connections, wiring and components are double-checked to ensure they are correct and comply with building codes and regulations.</p>
+        <div class="svc-grid">
+          <article><h3>Installation</h3><p>Installation as part of the electrical services we provide.</p></article>
+          <article><h3>Repair</h3><p>We diagnose and troubleshoot electrical issues efficiently.</p></article>
+          <article><h3>Maintenance</h3><p>Maintenance work ensuring reliable and efficient solutions.</p></article>
+          <article><h3>Upgrades</h3><p>Upgrades that ensure reliable and efficient solutions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="row" id="standards">
+      <div class="label"><span class="n">02</span><span class="t">Standards</span></div>
+      <div>
+        <h2>How the work is done</h2>
+        <ol class="principles">
+          <li>
+            <div>
+              <h3>Safety awareness</h3>
+              <p>We always follow safety protocols and standards, use appropriate personal protective equipment (PPE), and ensure proper circuit grounding and insulation to prevent accidents.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Attention to detail</h3>
+              <p>We double-check all electrical connections, wiring, and components to ensure they are correct and comply with building codes and regulations, while being thorough in identifying potential issues or hazards.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Problem solving skills</h3>
+              <p>We diagnose and troubleshoot electrical issues efficiently, find creative solutions to complex problems, and remain calm under pressure to think critically.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="row" id="company">
+      <div class="label"><span class="n">03</span><span class="t">Years of experience</span></div>
+      <div>
+        <h2>Make us confident</h2>
+        <blockquote>
+          <p>Rigid Electrical is dedicated to providing high-quality electrical services. With years of experience and a team of highly skilled professionals, we guarantee reliable, efficient, and safe solutions for every project. Customer satisfaction is our top priority, and we take pride in delivering exceptional electrical services tailored to meet your specific needs.</p>
+          <cite>Rigid Electric, on their own website</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="row" id="clients">
+      <div class="label"><span class="n">04</span><span class="t">Hear from our clients</span></div>
+      <div>
+        <h2>What customers say</h2>
+        <ul class="letters">
+          <li>
+            <span class="mono" aria-hidden="true">AB</span>
+            <div>
+              <p>Very knowledgeable and professional. Kyle and his small crew of electricians will solve any issues you may have or better come up with multiple solutions to eradicate the problem. Honestly, the best electric company I've used in a long time. Not one issue I had, he always had a cost-effective resolution. I would highly recommend Kyle and Rigid Electric for your next project.</p>
+              <span class="who">Andre Bouillon</span>
+            </div>
+          </li>
+          <li>
+            <span class="mono" aria-hidden="true">GC</span>
+            <div>
+              <p>Kyle and his team provided a quick response, clear communication, and great work! They went above our expectations and we will be seeking their services again in the future. Highly recommended.</p>
+              <span class="who">Gillian Cator</span>
+            </div>
+          </li>
+          <li>
+            <span class="mono" aria-hidden="true">DT</span>
+            <div>
+              <p>He's your guy. He has combinations for my house and shops. If I'm on vacation, I just call Kyle.</p>
+              <span class="who">Dave Tracey</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="row" id="projects">
+      <div class="label"><span class="n">05</span><span class="t">Featured jobs</span></div>
+      <div>
+        <h2>Our projects</h2>
+        <p>Take a look at some of our completed projects and ongoing works. These photos showcase the quality and precision that Rigid Electrical brings to every job. From complex wiring installations to efficient system upgrades, our work speaks for itself.</p>
+        <div class="frames" role="list" aria-label="Project photo slots">
+          <div class="frame" role="listitem"><span>Project photo</span></div>
+          <div class="frame" role="listitem"><span>Project photo</span></div>
+          <div class="frame" role="listitem"><span>Project photo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="row" id="contact">
+      <div class="label"><span class="n">06</span><span class="t">Contact us</span></div>
+      <div>
+        <h2>Need electrical solutions? We can help.</h2>
+        <p>Call, email or send the details of the job and we will take it from there. Based at 414E County Road 27, South Woodslee, ON N0R 1V0.</p>
+        <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-solid" href="tel:2267870039" style="border-color:var(--blue)">Call 226-787-0039</a>
+          <a class="btn" href="mailto:kylerigidelectric@gmail.com" style="border-color:var(--line);color:var(--ink)">Email Rigid Electric</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="closer">
+    <div class="closer-in">
+      <div>
+        <h2>Based in South Woodslee, Ontario</h2>
+        <p>Rigid Electric — 414E County Road 27, South Woodslee, ON N0R 1V0</p>
+      </div>
+      <a class="btn btn-solid" href="tel:2267870039">226-787-0039</a>
+    </div>
+  </section>
+</main>
+
+<section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
+  <div class="wrap">
+    <span>Rigid Electric — electrical installation, repair, maintenance &amp; upgrades · South Woodslee, ON</span>
+    <span><a href="tel:2267870039">226-787-0039</a> · <a href="mailto:kylerigidelectric@gmail.com">kylerigidelectric@gmail.com</a></span>
+  
+    </div>
+  
+</footer>
+
+<div class="callbar"><a href="tel:2267870039">Call Rigid Electric — 226-787-0039</a></div>
+
+</body>
+</html>

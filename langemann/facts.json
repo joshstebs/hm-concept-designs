@@ -1,0 +1,39 @@
+{
+  "slug": "langemann",
+  "business": "Langemann Heating & Cooling",
+  "source": "https://langemannhvac.com/",
+  "facts_used": [
+    "Business name: Langemann Heating & Cooling (Langemann HVAC)",
+    "Positioning: Heating & Cooling Contractor in Windsor-Essex; trusted HVAC services in Windsor-Essex",
+    "Phones: 1 (226) 918-5781 and (519) 903-6038",
+    "Email: info@langemannhvac.com",
+    "Address: 255 Ellis St. E. Unit #14, Windsor, Ontario, N8X 5E5",
+    "Published licence reference: LIC#15435-CF-TP",
+    "Business hours: Monday-Friday 8:00 am - 5:00 pm; Saturday 24 hrs emergency service; Sunday 24 hrs emergency service",
+    "Published counters on their site: 2,005 Clients / 18 Services / 15 Staff / 12 Years",
+    "Mission wording: simple mission to become the best provider of heating and cooling services in the major metropolitan area; working nonstop providing excellent customer service at competitive prices; experienced team of HVAC professionals; straight answers and upfront about service costs and work experience; outstanding customer service, timely repairs and a realistic timeline",
+    "Sectors: Residential (install a brand-new HVAC system to keep your temperature regulated); Commercial (all of the repair and maintenance HVAC services you need to ensure your system stays up and running efficiently); Industrial (we will come to your location with all equipment required to ensure the job gets done)",
+    "Service list from site navigation and service section: Residential Furnace Service and Repair; Residential Furnace Installation; Residential Central Air Conditioning Services; Residential Ductless Air Conditioning Services; Residential Boiler Services; Residential Gas Line Services; Residential Heat Pump Services; Residential Indoor Air Quality; Commercial; Industrial; Plans",
+    "Residential service description: helps keep your family comfortable year round, specializing in repair, replacement and installs",
+    "HVAC rental program benefits: reduced upfront costs; predictable monthly payments covering equipment, installation and routine maintenance; always up-to-date equipment; maintenance by qualified technicians; no worry repair coverage; flexibility at the end of the term (continue renting, purchase at a discounted price, or upgrade); equipment options include high-efficiency furnaces, air conditioners and combination systems",
+    "Indoor air quality copy: pollutants such as dust, pollen, pet dander, mould spores and volatile organic compounds can circulate in your home leading to respiratory irritation, allergies and asthma; Langemann offers a variety of air filtration and purification systems",
+    "Plans copy: choosing Langemann's maintenance plans ensures efficient and reliable heating and cooling for homes and businesses in Windsor, ON",
+    "Booking copy: 'To cut down on your waiting time, simply book your appointment online.'"
+  ],
+  "sections": [
+    "Concept banner",
+    "Fixed left vertical-rail navigation (desktop)",
+    "Top bar with wordmark and call button",
+    "Angled multi-plane dark hero",
+    "Published figures band (4 counters)",
+    "Mission two-column with drop cap",
+    "Residential / Commercial / Industrial sectors",
+    "Service catalogue table (10 rows)",
+    "Plans & programs dark duo (rentals + air quality)",
+    "Contact + business hours split panel",
+    "Footer + sticky mobile call bar"
+  ],
+  "structural_device": "Angled-plane dark hero with a fixed vertical left navigation rail (rotated link text), a numbered-figure band, a drop-cap mission column and a two-column service catalogue table. No cards, no chips, no accordion.",
+  "thin_source": false,
+  "invented": "none"
+}

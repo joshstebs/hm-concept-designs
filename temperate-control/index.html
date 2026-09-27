@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temperate Control Services Inc. — Commercial Mechanical | Windsor, ON</title>
+<meta name="description" content="Licensed mechanical contractors in Windsor, Ontario specializing in heating, refrigeration, food equipment service and commercial laundry, with 24/7 on-call service.">
+<style>
+  :root{
+    --steel:#101c26; --steel-2:#17293650; --panel:#16242f; --ink:#0d1720;
+    --amber:#e0a325; --amber-2:#f2b93d; --paper:#f4f6f7; --line:#d5dde1;
+    --muted:#5b6c78; --wrap:1160px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.65 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{line-height:1.14;margin:0 0 .5em;letter-spacing:-.015em}
+  h1{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:800}
+  h2{font-size:clamp(1.4rem,2.9vw,2rem);font-weight:800}
+  h3{font-size:1.06rem;font-weight:700}
+  p{margin:0 0 1em}
+  a{color:#0f6d7a}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+  .concept{position:sticky;top:0;z-index:60;background:#08131a;color:#dfeaee;font-size:.78rem;
+    text-align:center;padding:9px 16px;font-weight:600}
+  .concept b{color:#fff}
+  /* dispatch bar */
+  .dispatch{background:var(--steel);color:#dbe7ec;font-size:.82rem}
+  .dispatch .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:11px 22px}
+  .dispatch .oncall{margin-left:auto;color:var(--amber-2);font-weight:800;letter-spacing:.04em}
+  .dispatch a{color:#fff;text-decoration:none;font-weight:700}
+  /* masthead */
+  header.bar{position:sticky;top:33px;z-index:50;background:rgba(244,246,247,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar-in{display:flex;align-items:center;gap:20px;padding:15px 22px;max-width:var(--wrap);margin:0 auto}
+  .logo{font-weight:800;text-decoration:none;color:var(--ink);letter-spacing:-.02em;font-size:1.06rem;line-height:1.2}
+  .logo small{display:block;font-size:.66rem;letter-spacing:.2em;color:var(--amber);font-weight:800;text-transform:uppercase}
+  nav.menu{margin-left:auto;display:flex;gap:22px;font-size:.88rem;font-weight:700}
+  nav.menu a{color:#22323d;text-decoration:none}
+  nav.menu a:hover{color:var(--amber)}
+  .callbtn{background:var(--steel);color:#fff;padding:11px 18px;border-radius:6px;text-decoration:none;font-weight:800;font-size:.88rem}
+  @media(max-width:880px){nav.menu{display:none}}
+  /* hero */
+  .hero{background:
+      linear-gradient(120deg, rgba(16,28,38,.97) 0%, rgba(16,28,38,.9) 46%, rgba(24,52,64,.82) 100%),
+      repeating-linear-gradient(135deg, #16323f 0 14px, #122630 14px 28px);
+    color:#fff;padding:66px 0 62px;position:relative}
+  .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:start}
+  @media(max-width:940px){.hero-in{grid-template-columns:1fr;gap:32px}}
+  .kicker{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--amber)}
+  .hero h1{color:#fff}
+  .hero p{color:#bdd0d8;max-width:56ch}
+  .hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .btn{display:inline-block;padding:14px 22px;border-radius:6px;text-decoration:none;font-weight:800;font-size:.94rem}
+  .btn-a{background:var(--amber);color:#20160a}
+  .btn-b{border:1px solid rgba(255,255,255,.4);color:#fff}
+  .factbar{list-style:none;margin:28px 0 0;padding:0;display:flex;gap:26px;flex-wrap:wrap;font-size:.82rem;color:#9fb6c0;font-weight:700}
+  /* hours card */
+  .card{background:#fff;color:var(--ink);border-radius:10px;padding:26px;border-top:4px solid var(--amber)}
+  .card h3{margin-bottom:14px}
+  .card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:.9rem}
+  .card dt{font-weight:800;color:var(--muted);text-transform:uppercase;font-size:.68rem;letter-spacing:.12em;padding-top:3px}
+  .card dd{margin:0;font-weight:600}
+  .card a{font-weight:700}
+  /* services */
+  section{padding:70px 0}
+  .svc{border-top:1px solid var(--line)}
+  .svc-row{display:grid;grid-template-columns:76px 1fr 1.15fr;gap:26px;padding:30px 0;border-bottom:1px solid var(--line);align-items:start}
+  @media(max-width:860px){.svc-row{grid-template-columns:1fr;gap:12px}}
+  .svc-row .idx{font-size:1.5rem;font-weight:800;color:var(--amber);letter-spacing:-.03em}
+  .svc-row h3{margin:0 0 6px}
+  .svc-row .body{color:var(--muted);font-size:.95rem}
+  .tag{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    color:#0f6d7a;border:1px solid #bcd7db;border-radius:999px;padding:4px 10px;margin-top:10px}
+  /* contracts band */
+  .band{background:var(--panel);color:#e7f0f3;padding:56px 0}
+  .band h2{color:#fff}
+  .band p{color:#a9c1ca}
+  .split{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+  @media(max-width:880px){.split{grid-template-columns:1fr}}
+  .split div{border-top:2px solid var(--amber);padding-top:16px}
+  .split h3{color:#fff}
+  .split p{font-size:.92rem;margin:0}
+  /* sectors */
+  .sectors ul{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:var(--line)}
+  .sectors li{background:#fff;padding:18px 20px;font-weight:700;font-size:.94rem}
+  /* contact */
+  .contact{background:
+      linear-gradient(160deg,#0b1620,#123039);color:#fff}
+  .contact h2{color:#fff}
+  .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  @media(max-width:900px){.cgrid{grid-template-columns:1fr;gap:26px}}
+  .contact a{color:#8fd3dd}
+  .contact dl{margin:0;font-size:1rem}
+  .contact dt{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#93b3bd;font-weight:800;margin-top:16px}
+  .contact dd{margin:4px 0 0;font-weight:700}
+  footer{background:#071218;color:#8da4ae;font-size:.85rem;padding:28px 0 100px}
+  footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(7,18,24,.97);border-top:1px solid rgba(255,255,255,.14)}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--amber);color:#20160a;
+    font-weight:800;text-decoration:none;padding:15px;border-radius:8px}
+  @media(max-width:780px){.callbar{display:block} footer{padding-bottom:116px}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Temperate Control Services Inc.</div>
+
+<div class="dispatch">
+  <div class="wrap">
+    <span>4237 7th Concession Road, Windsor, ON N8V 0A7</span>
+    <span>Mon–Fri: 8:00 am – 4:30 pm</span>
+    <span class="oncall">24/7 Emergency On-Call</span>
+    <a href="tel:5197370111">519-737-0111</a>
+  </div>
+</div>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="logo" href="#top">Temperate Control Services Inc.<small>Commercial Mechanical</small></a>
+    <nav class="menu">
+      <a href="#services">Services</a>
+      <a href="#contracts">Service Contracts</a>
+      <a href="#sectors">Sectors</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="callbtn" href="tel:5197370111">Call 519-737-0111</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:66px 0 62px">
+    <div class="wrap hero-in">
+      <div>
+        <p class="kicker">Windsor, Ontario &amp; surrounding area</p>
+        <h1>Your commercial mechanical services provider.</h1>
+        <p>Licensed mechanical contractors specializing in Heating, Refrigeration, Food Equipment Service and Commercial Laundry. Serving Windsor and the surrounding area for over 20 years.</p>
+        <div class="acts">
+          <a class="btn btn-a" href="tel:5197370111">Call 519-737-0111</a>
+          <a class="btn btn-b" href="mailto:service@temperatecontrols.com">Email service</a>
+        </div>
+        <ul class="factbar">
+          <li>24/7 on-call service</li>
+          <li>Service contracts available</li>
+          <li>Licensed &amp; certified</li>
+          <li>Commercial &amp; industrial</li>
+        </ul>
+      </div>
+      <aside class="card">
+        <h3>Reach the service desk</h3>
+        <dl>
+          <dt>Phone</dt><dd><a href="tel:5197370111">519-737-0111</a></dd>
+          <dt>Email</dt><dd><a href="mailto:service@temperatecontrols.com">service@temperatecontrols.com</a></dd>
+          <dt>Address</dt><dd>4237 7th Concession Road<br>Windsor, ON N8V 0A7</dd>
+          <dt>Hours</dt><dd>Mon–Fri: 8:00 am – 4:30 pm</dd>
+          <dt>Emergency</dt><dd>24/7 on-call</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services" class="wrap">
+    <p class="kicker">What we do</p>
+    <h2>Four service lines, one contractor</h2>
+    <div class="svc">
+      <div class="svc-row">
+        <div class="idx">01</div>
+        <div><h3>Heating</h3><span class="tag">Residential &amp; commercial</span></div>
+        <div class="body">Installation, maintenance and repair of residential and commercial heating systems. Service contracts available for year-round performance and peace of mind.</div>
+      </div>
+      <div class="svc-row">
+        <div class="idx">02</div>
+        <div><h3>Refrigeration</h3><span class="tag">Commercial &amp; industrial</span></div>
+        <div class="body">Commercial and industrial refrigeration, including walk-in coolers and freezers, reach-in units, display cases, chillers and environmental chambers. Service contracts available.</div>
+      </div>
+      <div class="svc-row">
+        <div class="idx">03</div>
+        <div><h3>Food Equipment Service</h3><span class="tag">Factory-authorized warranty</span></div>
+        <div class="body">Factory-authorized warranty service for fryers, soft-serve machines, combo ovens, ice machines and all commercial kitchen equipment. All makes and models.</div>
+      </div>
+      <div class="svc-row">
+        <div class="idx">04</div>
+        <div><h3>Commercial Laundry Service</h3><span class="tag">Service contracts</span></div>
+        <div class="body">Maintenance, repair and service contracts for commercial laundry equipment in hotels, healthcare facilities and other commercial settings.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contracts" class="band">
+    <div class="wrap">
+      <p class="kicker">Keep equipment running</p>
+      <h2>Service contracts</h2>
+      <p>Scheduled, contract-based service on the equipment your operation depends on — plus 24/7 on-call coverage when something fails outside business hours.</p>
+      <div class="split">
+        <div>
+          <h3>Commercial</h3>
+          <p>Heating and refrigeration for businesses that cannot afford unplanned downtime.</p>
+        </div>
+        <div>
+          <h3>Industrial</h3>
+          <p>Industrial refrigeration and mechanical systems, including process-related equipment.</p>
+        </div>
+        <div>
+          <h3>Institutional</h3>
+          <p>Kitchen and laundry equipment service for healthcare, hospitality and other institutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sectors" class="wrap sectors">
+    <p class="kicker">Who we work with</p>
+    <h2>Equipment we service</h2>
+    <ul>
+      <li>Walk-in coolers &amp; freezers</li>
+      <li>Reach-in units</li>
+      <li>Display cases</li>
+      <li>Chillers</li>
+      <li>Environmental chambers</li>
+      <li>Fryers &amp; combo ovens</li>
+      <li>Soft-serve machines</li>
+      <li>Ice machines</li>
+      <li>Commercial laundry equipment</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap cgrid">
+      <div>
+        <p class="kicker">Contact</p>
+        <h2>Reach the service desk</h2>
+        <dl>
+          <dt>Phone</dt><dd><a href="tel:5197370111">519-737-0111</a></dd>
+          <dt>Email</dt><dd><a href="mailto:service@temperatecontrols.com">service@temperatecontrols.com</a></dd>
+          <dt>Address</dt><dd>4237 7th Concession Road, Windsor, ON N8V 0A7</dd>
+          <dt>Office hours</dt><dd>Mon–Fri: 8:00 am – 4:30 pm</dd>
+          <dt>Emergency</dt><dd>24/7 on-call service</dd>
+        </dl>
+      </div>
+      <div>
+        <h3 style="color:#fff">Service area</h3>
+        <p style="color:#b7cdd5">Windsor, Ontario and the surrounding area.</p>
+        <h3 style="color:#fff">Service contracts</h3>
+        <p style="color:#b7cdd5">Contract coverage is available across heating, refrigeration, food equipment and commercial laundry, so scheduled maintenance and on-call response are handled by one contractor.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
+  <div class="wrap">
+    <span>Temperate Control Services Inc. — Commercial mechanical · Windsor, ON</span>
+    <span><a href="tel:5197370111" style="color:#8fd3dd">519-737-0111</a></span>
+  
+    </div>
+  
+</footer>
+
+<div class="callbar"><a href="tel:5197370111">Call Temperate Control — 519-737-0111</a></div>
+
+</body>
+</html>

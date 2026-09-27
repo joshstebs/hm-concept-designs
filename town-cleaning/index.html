@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Town Cleaning — Janitorial &amp; Commercial Cleaning in Windsor, Chatham, Woodstock &amp; Listowel</title>
+<meta name="description" content="Town Cleaning is a janitorial cleaning service in Ontario — commercial, residential, office, institutional, industrial and real estate cleaning across Windsor, Chatham, Woodstock, Listowel and surrounding areas. Fully bonded, insured and WSIB covered.">
+<style>
+  :root{
+    --ink:#111a30; --slate:#57617a; --paper:#ffffff; --wash:#f5f6fa;
+    --line:#e3e6ef; --line-2:#cfd4e2; --indigo:#2c3e8f; --amber:#c9861f;
+    --banner:#111a30; --wrap:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.7 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{line-height:1.15;margin:0 0 .55em;letter-spacing:-.015em;font-weight:780}
+  h1{font-size:clamp(1.95rem,4.8vw,3.3rem)}
+  h2{font-size:clamp(1.4rem,2.9vw,2.05rem)}
+  h3{font-size:1.04rem}
+  p{margin:0 0 1.05em;color:var(--slate)}
+  a{color:var(--indigo)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 26px}
+  .eyebrow{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;
+    color:var(--amber);margin:0 0 14px}
+  .sec{padding:72px 0;border-top:1px solid var(--line)}
+  .sec-head{display:grid;grid-template-columns:.42fr 1fr;gap:34px;margin-bottom:34px}
+  .sec-head .eyebrow{margin-top:8px}
+
+  .concept{position:sticky;top:0;z-index:60;background:var(--banner);color:#e3e9ff;
+    font-size:.78rem;text-align:center;padding:10px 16px;font-weight:600;letter-spacing:.01em}
+  .concept b{color:#fff}
+
+  /* slim sticky utility strip */
+  .strip{position:sticky;top:35px;z-index:55;background:rgba(255,255,255,.96);
+    backdrop-filter:blur(8px);border-bottom:2px solid var(--amber)}
+  .strip-in{max-width:var(--wrap);margin:0 auto;padding:0 26px;display:flex;align-items:center;
+    gap:20px;flex-wrap:wrap}
+  .strip .name{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.94rem;
+    text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;min-height:52px}
+  .strip .name i{width:10px;height:10px;background:var(--amber);display:inline-block;
+    margin-right:10px;transform:rotate(45deg)}
+  .strip .hours{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;
+    color:var(--slate);display:inline-flex;align-items:center;min-height:52px}
+  .strip nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:2px}
+  .strip nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;
+    text-decoration:none;color:var(--slate);font-size:.86rem;font-weight:650}
+  .strip nav a:hover{color:var(--ink);background:var(--wash)}
+  .strip nav a.tel{background:var(--indigo);color:#fff;padding:0 20px;font-weight:750;margin-left:6px}
+
+  /* hero */
+  .hero{padding:70px 0 56px}
+  .hero-in{display:grid;grid-template-columns:1.25fr .75fr;gap:52px;align-items:start}
+  .hero h1{max-width:20ch}
+  .hero h1 em{font-style:normal;color:var(--indigo)}
+  .hero .lede{font-size:1.07rem;max-width:54ch}
+  .btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 26px;
+    border-radius:4px;text-decoration:none;font-weight:750;border:1px solid var(--indigo)}
+  .btn-fill{background:var(--indigo);color:#fff}
+  .btn-line{color:var(--indigo)}
+  .glance{border:1px solid var(--line-2);border-radius:6px;padding:28px;background:var(--wash)}
+  .glance h3{margin-bottom:16px}
+  .glance dl{margin:0;display:grid;gap:16px}
+  .glance dt{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);
+    font-weight:800}
+  .glance dd{margin:3px 0 0;font-size:.95rem;font-weight:650;color:var(--ink);overflow-wrap:anywhere}
+  .glance dd a{color:var(--ink)}
+
+  /* category ticker row */
+  .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--wash)}
+  .ticker ul{list-style:none;margin:0 auto;max-width:var(--wrap);padding:0 26px;display:flex;
+    flex-wrap:wrap}
+  .ticker li{display:inline-flex;align-items:center;min-height:52px;padding-right:22px;
+    font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:var(--ink)}
+  .ticker li + li{padding-left:22px;border-left:1px solid var(--line-2)}
+
+  /* service index: numbered two-column list */
+  .index{list-style:none;margin:0;padding:0;columns:2;column-gap:52px}
+  .index li{break-inside:avoid;display:grid;grid-template-columns:46px 1fr;gap:16px;
+    padding:18px 0;border-bottom:1px solid var(--line)}
+  .index .n{font-size:.78rem;font-weight:800;color:var(--amber);letter-spacing:.1em;padding-top:4px}
+  .index b{display:block;font-weight:750;font-size:.99rem}
+  .index small{color:var(--slate);font-size:.88rem;line-height:1.55;display:block;margin-top:4px}
+
+  /* process checklist (vertical) */
+  .checklist{list-style:none;margin:0;padding:0 0 0 34px;position:relative}
+  .checklist:before{content:"";position:absolute;left:7px;top:12px;bottom:12px;width:1px;
+    background:var(--line-2)}
+  .checklist li{position:relative;padding:0 0 30px 0}
+  .checklist li:before{content:"";position:absolute;left:-34px;top:9px;width:15px;height:15px;
+    border:2px solid var(--indigo);background:#fff;border-radius:50%}
+  .checklist li:last-child{padding-bottom:0}
+  .checklist .n{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;
+    color:var(--amber);display:block;margin-bottom:5px}
+  .checklist h3{margin-bottom:6px}
+  .checklist p{margin:0;max-width:70ch}
+
+  /* why grid */
+  .why{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line-2);border-radius:6px;
+    overflow:hidden}
+  .why div{padding:22px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);
+    font-weight:750;font-size:.96rem}
+  .why div:nth-child(3n){border-right:0}
+  .why div:nth-child(n+4){border-bottom:0}
+
+  /* faq two-column, no widgets */
+  .faq{display:grid;grid-template-columns:1fr 1fr;gap:0 52px}
+  .faq .qa{padding:22px 0;border-top:1px solid var(--line-2)}
+  .faq h3{margin-bottom:8px}
+  .faq p{margin:0}
+
+  /* testimonials band */
+  .band{background:var(--ink);color:#dfe4f2;padding:66px 0}
+  .band h2{color:#fff}
+  .band .lead{font-size:1.16rem;color:#fff;max-width:70ch;font-style:italic;line-height:1.6;
+    margin:0 0 14px}
+  .band .who{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;
+    color:#f0bd63;margin:0 0 34px}
+  .band .rest{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.2)}
+  .band .rest figure{margin:0;padding:26px 26px 0 0;border-right:1px solid rgba(255,255,255,.2)}
+  .band .rest figure:last-child{border-right:0;padding-right:0}
+  .band .rest p{color:#c3cbe0;font-size:.94rem;margin-bottom:12px}
+  .band .rest figcaption{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;
+    font-weight:800;color:#f0bd63}
+
+  /* areas */
+  .areas{list-style:none;margin:0;padding:0;columns:3;column-gap:44px}
+  .areas li{break-inside:avoid;padding:13px 0;border-bottom:1px solid var(--line);
+    font-size:.94rem;font-weight:650;display:flex;justify-content:space-between;gap:14px}
+  .areas li span{color:var(--slate);font-weight:600;font-size:.84rem}
+
+  footer{background:var(--wash);border-top:1px solid var(--line-2);padding:52px 0 112px}
+  .footgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:32px}
+  footer h4{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);
+    font-weight:800;margin-bottom:14px}
+  footer ul{list-style:none;margin:0;padding:0}
+  footer li{padding:4px 0;font-size:.88rem;color:var(--slate)}
+  footer a{color:var(--indigo);text-decoration:none}
+  .legal{grid-column:1/-1;border-top:1px solid var(--line-2);margin-top:12px;padding-top:18px;
+    display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;font-size:.8rem;color:var(--slate)}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(17,26,48,.97);
+    border-top:2px solid var(--amber)}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:48px;width:100%;
+    background:var(--indigo);color:#fff;font-weight:800;text-decoration:none;border-radius:4px}
+
+  @media(max-width:1000px){
+    .hero-in{grid-template-columns:1fr;gap:34px}
+    .sec-head{grid-template-columns:1fr;gap:10px}
+    .index{columns:1}
+    .faq{grid-template-columns:1fr}
+    .why{grid-template-columns:1fr 1fr}
+    .why div:nth-child(3n){border-right:1px solid var(--line)}
+    .why div:nth-child(2n){border-right:0}
+    .why div:nth-child(n+4){border-bottom:1px solid var(--line)}
+    .why div:nth-child(n+5){border-bottom:0}
+    .band .rest{grid-template-columns:1fr}
+    .band .rest figure{border-right:0;padding-right:0;border-bottom:1px solid rgba(255,255,255,.2);
+      padding-bottom:22px}
+    .band .rest figure:last-child{border-bottom:0}
+    .areas{columns:2}
+    .footgrid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:700px){
+    .strip{position:static}
+    .strip nav{margin-left:0;width:100%}
+    .areas{columns:1}
+    .footgrid{grid-template-columns:1fr}
+    .sec{padding:54px 0}
+  }
+  @media(max-width:760px){.callbar{display:block}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Town Cleaning</div>
+
+<div class="strip">
+  <div class="strip-in">
+    <a class="name" href="#top"><i aria-hidden="true"></i>Town Cleaning</a>
+    <span class="hours">Mon &ndash; Sat <span class="sep"> | </span> 09:00 AM &ndash; 08:00 PM</span>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">How we work</a>
+      <a href="#faq">FAQs</a>
+      <a href="#areas">Areas</a>
+      <a class="tel" href="tel:2266223857">226-622-3857</a>
+    </nav>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">Janitorial cleaning service in Ontario</p>
+        <h1>Cleaning local, <em>living local</em>.</h1>
+        <p class="lede">Town Cleaning offers a full range of janitorial cleaning services. From light office cleaning to deep institutional kitchen cleaning, our trained staff ensure your environment is pleasant, safe and healthy.</p>
+        <div class="btnrow">
+          <a class="btn btn-fill" href="tel:2266223857">Call 226-622-3857</a>
+          <a class="btn btn-line" href="#services">All services</a>
+        </div>
+      </div>
+      <aside class="glance">
+        <h3>At a glance</h3>
+        <dl>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:2266223857">226-622-3857</a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:admin@towncleaning.ca">admin@towncleaning.ca</a></dd>
+          </div>
+          <div>
+            <dt>Hours</dt>
+            <dd>Monday &ndash; Saturday, 09:00 AM &ndash; 08:00 PM</dd>
+          </div>
+          <div>
+            <dt>Coverage</dt>
+            <dd>Fully bonded, insured and WSIB coverage</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <div class="ticker">
+    <ul>
+      <li>Commercial cleaning</li>
+      <li>Residential cleaning</li>
+      <li>Office cleaning</li>
+      <li>Institution cleaning</li>
+      <li>Industrial business offices</li>
+      <li>Farm and barn offices</li>
+      <li>Real estate cleaning</li>
+      <li>Floor maintenance</li>
+    </ul>
+  </div>
+
+  <section id="services" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Services</p></div>
+        <div>
+          <h2>A full range of cleaning services</h2>
+          <p>Town Cleaning offers services to suit any business. From light office cleaning to deep institutional kitchen cleaning, our highly trained staff ensure your environment is pleasant, safe and healthy. We carry comprehensive general liability and property damage insurance, and all our staff members are covered by Workers&rsquo; Compensation.</p>
+        </div>
+      </div>
+      <ol class="index">
+        <li><span class="n">01</span><div><b>Commercial Cleaning</b><small>Eco-friendly commercial cleaning that leaves your space spotless and safe.</small></div></li>
+        <li><span class="n">02</span><div><b>Residential Cleaning</b><small>Professional cleaning that keeps your home a comfortable, healthy living space.</small></div></li>
+        <li><span class="n">03</span><div><b>Office Cleaning</b><small>A clean, productive and welcoming workspace, tailored to your office.</small></div></li>
+        <li><span class="n">04</span><div><b>Institution Cleaning</b><small>Thorough institution cleaning for a safe, healthy and hygienic environment for staff and visitors.</small></div></li>
+        <li><span class="n">05</span><div><b>Industrial Business Office Cleaning</b><small>A clean and hygienic workspace for maximum productivity and safety.</small></div></li>
+        <li><span class="n">06</span><div><b>Farm and Barn Offices Cleaning</b><small>Tidy, clean workspaces free from harmful bacteria, keeping your livestock and farm safe.</small></div></li>
+        <li><span class="n">07</span><div><b>Real Estate Cleaning</b><small>Real estate cleaning, available across our full service area.</small></div></li>
+        <li><span class="n">08</span><div><b>Carpet Cleaning</b><small>Carpet cleaning as part of our full range of cleaning services.</small></div></li>
+        <li><span class="n">09</span><div><b>Floor Maintenance</b><small>Stripping, sealing, waxing and buffing.</small></div></li>
+        <li><span class="n">10</span><div><b>Green Cleaning</b><small>Eco-friendly cleaning using environmentally responsible products.</small></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="process" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Our process</p></div>
+        <div>
+          <h2>How we work</h2>
+          <p>Our process is simple and effective. Here is how we work to provide you with the best cleaning services possible.</p>
+        </div>
+      </div>
+      <ol class="checklist">
+        <li>
+          <span class="n">Step 01</span>
+          <h3>Consultation</h3>
+          <p>Schedule a consultation to discuss your cleaning needs and get a quote.</p>
+        </li>
+        <li>
+          <span class="n">Step 02</span>
+          <h3>Scheduling</h3>
+          <p>We book a cleaning appointment that works for you.</p>
+        </li>
+        <li>
+          <span class="n">Step 03</span>
+          <h3>Cleaning process</h3>
+          <p>Trained professionals arrive on time with all necessary supplies.</p>
+        </li>
+        <li>
+          <span class="n">Step 04</span>
+          <h3>Cleaning checklist</h3>
+          <p>We review a cleaning checklist with you to ensure everyone is on the same page.</p>
+        </li>
+        <li>
+          <span class="n">Step 05</span>
+          <h3>Quality control</h3>
+          <p>We perform a quality control check to ensure client satisfaction.</p>
+        </li>
+        <li>
+          <span class="n">Step 06</span>
+          <h3>Follow-up</h3>
+          <p>We follow up with you after the cleaning appointment to ensure your satisfaction.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Why Town Cleaning</p></div>
+        <div>
+          <h2>Why choose us</h2>
+          <p>Our team is dedicated to delivering exceptional results and top-quality cleaning services.</p>
+        </div>
+      </div>
+      <div class="why">
+        <div>Easy to get help</div>
+        <div>Only the best quality</div>
+        <div>Seamless communication</div>
+        <div>Eco-friendly cleaning</div>
+        <div>Saves your time</div>
+        <div>Cash-free payment</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">FAQs</p></div>
+        <div>
+          <h2>Usually asked questions</h2>
+          <p>Straight answers about how we work, where we work and who is responsible for what.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <h3>Where are you located?</h3>
+          <p>Our main office is located in Listowel, ON. Our other offices are located in Windsor, Chatham and Woodstock.</p>
+        </div>
+        <div class="qa">
+          <h3>In which areas do you provide cleaning services?</h3>
+          <p>We provide cleaning service in North Perth, Woodstock, Chatham, Windsor, Stratford and surrounding areas.</p>
+        </div>
+        <div class="qa">
+          <h3>Are you licensed and insured to conduct the cleaning services?</h3>
+          <p>Yes. We are a fully licensed and insured company, licensed to provide reliable and professional cleaning services.</p>
+        </div>
+        <div class="qa">
+          <h3>Who will be responsible for the keys to our building?</h3>
+          <p>Town Cleaning requires that employees sign a form indicating they are responsible for the keys to your building. If an employee quits or is terminated, they must immediately return the keys to our office.</p>
+        </div>
+        <div class="qa">
+          <h3>Do the same people come for cleaning services on every visit?</h3>
+          <p>We understand the importance of continuity in cleaners and try our best to ensure the same cleaning expert goes to the same client. At times it is not possible to send the same person; in that case we send a cleaning expert who is as trained and capable as the former.</p>
+        </div>
+        <div class="qa">
+          <h3>What coverage do you carry?</h3>
+          <p>We carry comprehensive general liability and property damage insurance, and all our staff members are covered by Workers&rsquo; Compensation. Town Cleaning is fully bonded, insured and WSIB covered.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <p class="eyebrow" style="color:#f0bd63">Our clients&rsquo; feedback</p>
+      <h2>What clients say</h2>
+      <p class="lead">Town Cleaning came through when I ran out of time to clean at the end of a move. They were professional and went above and beyond and did an excellent job. We highly recommend them.</p>
+      <p class="who">Kerry-Ann de Gelder</p>
+      <div class="rest">
+        <figure>
+          <p>One of the best cleaning services so far. Staff are professional, polite and honest. They are top notch. I highly recommend you try them once and you will never go anywhere else.</p>
+          <figcaption>Gordana Sekulic</figcaption>
+        </figure>
+        <figure>
+          <p>I had a very good experience with the team. They did a good job. Professional, and they know what they are doing. I will definitely recommend them to others.</p>
+          <figcaption>Uzair Saleem</figcaption>
+        </figure>
+        <figure>
+          <p>The staff were professional, caring and did a thorough job. Would definitely recommend.</p>
+          <figcaption>Simona B</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Areas we serve</p></div>
+        <div>
+          <h2>Janitorial cleaning service across Ontario</h2>
+          <p>Cleaning local, living local. Our main office is in Listowel, with offices in Windsor, Chatham and Woodstock.</p>
+        </div>
+      </div>
+      <ul class="areas">
+        <li>Windsor, ON</li>
+        <li>Chatham, ON</li>
+        <li>Woodstock, ON</li>
+        <li>Listowel and surrounding area</li>
+        <li>North Perth</li>
+        <li>Stratford, ON</li>
+        <li>Kitchener &amp; Waterloo</li>
+        <li>Brantford</li>
+        <li>Palmerston and Harriston</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Get in touch</p></div>
+        <div>
+          <h2>The perfect cleaning in Ontario</h2>
+          <p>Call us now, or email the office with the details of your space and what you need cleaned.</p>
+          <div class="btnrow">
+            <a class="btn btn-fill" href="tel:2266223857">Call 226-622-3857</a>
+            <a class="btn btn-line" href="mailto:admin@towncleaning.ca">admin@towncleaning.ca</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
+    <div class="wrap footgrid">
+      <div>
+        <h4>Town Cleaning</h4>
+        <ul>
+          <li>Janitorial cleaning service in Ontario</li>
+          <li>Cleaning local, living local</li>
+          <li>Fully bonded, insured and WSIB coverage</li>
+          <li>Mon &ndash; Sat: 09:00 AM &ndash; 08:00 PM</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li>Commercial cleaning</li>
+          <li>Residential cleaning</li>
+          <li>Office cleaning</li>
+          <li>Institution cleaning</li>
+          <li>Industrial business office cleaning</li>
+          <li>Farm and barn offices cleaning</li>
+        </ul>
+      </div>
+      <div>
+        <h4>More services</h4>
+        <ul>
+          <li>Real estate cleaning</li>
+          <li>Carpet cleaning</li>
+          <li>Floor maintenance &mdash; stripping, sealing, waxing and buffing</li>
+          <li>Green cleaning</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="tel:2266223857">226-622-3857</a></li>
+          <li><a href="mailto:admin@towncleaning.ca">admin@towncleaning.ca</a></li>
+          <li>Offices: Listowel, Windsor, Chatham and Woodstock</li>
+          <li><a href="#services">Services</a> <span class="sep"> | </span> <a href="#faq">FAQs</a> <span class="sep"> | </span> <a href="#areas">Areas</a></li>
+        </ul>
+      </div>
+      <div class="legal">
+        <span>&copy; Town Cleaning &mdash; all rights reserved.</span>
+        <span>Janitorial cleaning service in Ontario</span>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<div class="callbar"><a href="tel:2266223857">Call Town Cleaning &mdash; 226-622-3857</a></div>
+
+</body>
+</html>

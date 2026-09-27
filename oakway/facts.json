@@ -1,0 +1,30 @@
+{
+  "slug": "oakway",
+  "business": "Oakway Automotive",
+  "source": "https://oakwayauto.com/",
+  "facts_used": [
+    "Oakway Automotive",
+    "Oakway Automotive - 40 years of Excellence and Quality",
+    "We're an automotive repair shop located in Leamington, Ontario Canada, which provides vehicle maintenance and repair services for all makes and models.",
+    "The Oakway Principle - Oakway is committed to giving you peace of mind, by taking the stress and fear out of proper auto repair services to give you the safest, most dependable transportation.",
+    "So Good, Your Car Will Want More",
+    "From regular inspections, tune ups, and manufacturer recommended maintenance, we will keep your car running as it was intended to. Our in depth inspections detect and prevent most catastrophic failures.",
+    "We'll Make Scheduling Easy",
+    "We've made booking an appointment easier than ever. With our online booking service, you'll be in for service in no time.",
+    "Ready For Service? Request Appointment",
+    "Leamington, Ontario, Canada"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Centred masthead (stacked wordmark, city, boxed nav links directly beneath) - no side-by-side logo/nav row",
+    "Hero: centred single-column serif layout with the published '40 years of Excellence and Quality' line as the label, followed by a full-bleed rule",
+    "The Oakway Principle: centred navy interlude using the shop's own published principle text",
+    "Services: centred intro using the 'So Good, Your Car Will Want More' copy, with a two-column ruled list of the six things the shop publishes doing",
+    "Scheduling: centred interlude using the published online-booking copy",
+    "Request appointment: centred close block with business, trade, city and an explicit 'no published contact details' note",
+    "Footer and mobile action bar: request an appointment (no tel: or mailto: because the shop publishes neither)"
+  ],
+  "structural_device": "Single centred editorial column in serif type (rule ornaments, no cards, no coloured blocks except one navy interlude) with a stacked centred masthead",
+  "thin_source": false,
+  "invented": "none"
+}

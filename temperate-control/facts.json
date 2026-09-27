@@ -1,0 +1,36 @@
+{
+ "slug": "temperate-control",
+ "business": "Temperate Control Services Inc.",
+ "source": "https://temperatecontrols.com",
+ "facts_used": [
+  "4237 7th Concession Road, Windsor, ON N8V 0A7",
+  "Mon-Fri: 8:00 am - 4:30 pm",
+  "24/7 Emergency On-Call",
+  "519-737-0111",
+  "service@temperatecontrols.com",
+  "Licensed mechanical contractors specializing in Heating, Refrigeration, Food Equipment Service, and Commercial Laundry",
+  "Serving Windsor and surrounding area for over 20 years",
+  "Service contracts available",
+  "Licensed & Certified",
+  "Commercial & Industrial",
+  "walk-in coolers/freezers, reach-in units, display cases, chillers, environmental chambers",
+  "factory-authorized warranty service for fryers, soft-serve machines, combo ovens, ice machines",
+  "hotels, healthcare facilities",
+  "Windsor, Ontario & Surrounding Area"
+ ],
+ "sections": [
+  "concept banner",
+  "dispatch bar",
+  "masthead",
+  "hero + service desk card",
+  "four service lines",
+  "service contracts band",
+  "equipment list",
+  "contact"
+ ],
+ "structural_device": "Dispatch-bar + three-column service ledger with sticky service-desk card",
+ "thin_source": false,
+ "invented": "none",
+ "source_note": "REBUILT by Herb from the CORRECT company (temperatecontrols.com, Windsor ON, 519-737-0111). The first pass used temperaturecontrolsolutions.ca, a GTA company with a near-identical name, and that page was replaced wholesale.",
+ "emoji_note": "Their site marks sections with emoji characters; those were stripped and replaced with typographic labels."
+}

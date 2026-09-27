@@ -1,0 +1,20 @@
+{
+  "slug": "larmik-plumbright",
+  "business": "LARMIK PlumbRight",
+  "source": "NONE",
+  "facts_used": [
+    "LARMIK PlumbRight (business name as supplied by the client)",
+    "plumbing (trade as supplied by the client)"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Centred name card: plumbing rule mark, business name, trade line, hairline",
+    "Concept notice paragraph",
+    "Contact placeholder (dashed box stating the phone number and email will appear once confirmed)",
+    "Footer"
+  ],
+  "structural_device": "Minimal dark name card: single centred column on a near-black gradient, letterspaced uppercase wordmark, hairline rules and a dashed contact placeholder - no nav, no cards, no service grid.",
+  "thin_source": true,
+  "invented": "none",
+  "notes": "No own-website content exists for this business (search found only directory listings on Nextdoor, Chamber of Commerce, YellowPages, ProScore, Firmania, CanadaPlumbersSpot and Birdeye). Directory data was deliberately NOT used: no city, no phone number, no address, no services and no hours appear on the page; the sticky mobile bar links to the on-page contact placeholder instead of a tel: or mailto: link because the business publishes neither a phone number nor an email of its own. Their page under _research/pages/ for this slug does not exist."
+}

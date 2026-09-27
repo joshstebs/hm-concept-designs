@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atkinson Plumbing — Family Owned Since 1977 | Amherstburg, ON</title>
+<meta name="description" content="Atkinson Plumbing is family owned and operated since 1977, serving Windsor-Essex County with bathroom renovations, hydronic heating, in home plumbing, backflow testing and natural gas work.">
+<style>
+  :root{
+    --forest:#14352a; --forest-2:#1d4b3b; --brass:#a67c34; --brass-2:#c99a4a;
+    --cream:#faf7f0; --paper:#fffdf8; --ink:#1b1a17; --muted:#6a6558; --line:#e2dccd;
+    --serif:Georgia,"Times New Roman",serif; --wrap:1100px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font:16.5px/1.7 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.16;margin:0 0 .5em;letter-spacing:-.005em}
+  h1{font-size:clamp(2.1rem,5.6vw,3.6rem)}
+  h2{font-size:clamp(1.4rem,3.2vw,2rem)}
+  h3{font-size:1.06rem;font-family:inherit;font-weight:700;margin:0}
+  p{margin:0 0 1em}
+  a{color:var(--forest)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+  .label{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800;color:var(--brass);margin:0 0 16px}
+  .rule-thin{height:1px;background:var(--line);border:0;margin:0}
+  /* concept banner */
+  .concept{position:sticky;top:0;z-index:90;background:var(--forest);color:#eae6dc;
+    font-size:.76rem;text-align:center;padding:10px 16px;font-weight:600}
+  .concept b{color:#fff}
+  /* centred masthead */
+  .masthead{border-bottom:1px solid var(--line);background:rgba(250,247,240,.96)}
+  .mast-in{max-width:var(--wrap);margin:0 auto;padding:24px 22px 0;text-align:center}
+  .mast-name{display:inline-block;text-decoration:none;color:var(--ink)}
+  .mast-name b{display:block;font-family:var(--serif);font-size:1.55rem;letter-spacing:.02em;font-weight:700}
+  .mast-name span{display:block;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);font-weight:800;margin-top:7px}
+  nav.centred{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px 0 0}
+  nav.centred a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;
+    font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#4c4739}
+  nav.centred a:hover{color:var(--forest)}
+  nav.centred a.tel{color:var(--forest);border:1px solid var(--forest);border-radius:2px;padding:0 16px;margin-left:6px}
+  .mast-rule{height:1px;background:var(--line);margin-top:12px}
+  /* hero */
+  .hero{text-align:center;padding:76px 0 66px;position:relative;
+    background:
+      radial-gradient(760px 340px at 50% -12%, rgba(20,53,42,.1), transparent 68%),
+      linear-gradient(180deg,#fffdf8,#faf7f0)}
+  .hero .est{display:inline-block;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;font-weight:800;
+    color:var(--brass);border-top:1px solid var(--brass);border-bottom:1px solid var(--brass);padding:8px 18px;margin-bottom:26px}
+  .hero h1{max-width:24ch;margin:0 auto .45em}
+  .hero p{max-width:66ch;margin:0 auto 1em;color:#3d3a30;font-size:1.04rem}
+  .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 28px;
+    text-decoration:none;font-weight:700;letter-spacing:.02em;border-radius:2px}
+  .btn-a{background:var(--forest);color:#fff}
+  .btn-b{border:1px solid var(--forest);color:var(--forest)}
+  /* milestone rail */
+  .mile{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+  .mile-in{display:grid;grid-template-columns:repeat(3,1fr);max-width:var(--wrap);margin:0 auto}
+  .mile-in div{padding:32px 26px;text-align:center;border-right:1px solid var(--line)}
+  .mile-in div:last-child{border-right:0}
+  .mile-in strong{display:block;font-family:var(--serif);font-size:2.1rem;color:var(--forest);line-height:1;margin-bottom:8px}
+  .mile-in span{font-size:.82rem;color:var(--muted);font-weight:600}
+  @media(max-width:720px){.mile-in{grid-template-columns:1fr}.mile-in div{border-right:0;border-bottom:1px solid var(--line)}
+    .mile-in div:last-child{border-bottom:0}}
+  section{padding:76px 0}
+  .two{display:grid;grid-template-columns:.85fr 1.3fr;gap:48px}
+  @media(max-width:900px){.two{grid-template-columns:1fr;gap:22px}}
+  /* services list: two columns of ruled names */
+  .svc-lead{max-width:70ch;color:#46433a}
+  ul.svclist{list-style:none;margin:34px 0 0;padding:0;columns:2;column-gap:52px}
+  @media(max-width:700px){ul.svclist{columns:1}}
+  ul.svclist li{break-inside:avoid;display:flex;gap:14px;align-items:baseline;padding:15px 0;border-bottom:1px solid var(--line)}
+  ul.svclist li:before{content:"";width:6px;height:6px;background:var(--brass);flex:0 0 auto;transform:rotate(45deg);position:relative;top:-2px}
+  ul.svclist b{font-weight:700;font-size:1rem}
+  /* work band */
+  .workband{background:var(--forest);color:#e7ece6}
+  .workband h2{color:#fff}
+  .workband p{color:#c2d1c6;max-width:62ch}
+  /* testimonials as stacked rows */
+  .triple{border-top:1px solid var(--line);margin-top:36px}
+  .triple article{padding:32px 0;border-bottom:1px solid var(--line);
+    display:grid;grid-template-columns:1fr 200px;gap:32px;align-items:center}
+  @media(max-width:760px){.triple article{grid-template-columns:1fr;gap:12px}}
+  .triple blockquote{margin:0;font-family:var(--serif);font-size:1.13rem;line-height:1.62;color:#22201a}
+  .triple cite{font-style:normal;font-weight:800;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--brass);text-align:right}
+  @media(max-width:760px){.triple cite{text-align:left}}
+  /* hours + contact */
+  .contact-wrap{background:var(--paper);border-top:1px solid var(--line)}
+  .cgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:start}
+  @media(max-width:900px){.cgrid{grid-template-columns:1fr;gap:34px}}
+  table.hours{width:100%;border-collapse:collapse;margin-top:8px;font-size:.96rem}
+  table.hours caption{text-align:left;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;
+    font-weight:800;color:var(--brass);padding-bottom:12px}
+  table.hours th,table.hours td{text-align:left;padding:13px 0;border-bottom:1px solid var(--line);font-weight:500}
+  table.hours th{width:42%;font-weight:700}
+  dl.details{margin:0}
+  dl.details dt{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800;color:var(--brass);margin:22px 0 6px}
+  dl.details dd{margin:0;font-size:1.05rem;overflow-wrap:anywhere}
+  dl.details dd a{text-decoration:none;border-bottom:1px solid var(--brass);display:inline-flex;align-items:center;min-height:44px;padding-right:14px}
+  address{font-style:normal;line-height:1.6}
+  footer{background:#0f281f;color:#a9b7ac;font-size:.83rem;padding:30px 0 96px}
+  footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+  footer a{color:#d8c79a;display:inline-flex;align-items:center;min-height:44px}
+  /* sticky mobile call */
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:none;
+    padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(20,53,42,.97);
+    border-top:1px solid rgba(255,255,255,.16)}
+  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;
+    background:var(--brass-2);color:#20180a;font-weight:800;text-decoration:none;font-size:1rem;border-radius:2px}
+  @media(max-width:760px){.callbar{display:block}footer{padding-bottom:110px}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Atkinson Plumbing</div>
+
+<header class="masthead">
+  <div class="mast-in">
+    <a class="mast-name" href="#top"><b>Atkinson Plumbing</b><span>Amherstburg <span class="sep"> | </span> Windsor-Essex County</span></a>
+    <nav class="centred" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#customers">Customers</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:5197363293">(519) 736-3293</a>
+    </nav>
+    <div class="mast-rule"></div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <span class="est">Family owned &amp; operated since 1977</span>
+      <h1>Generations of Plumbing</h1>
+      <p>We have been family owned and operated since William and Nancy founded Atkinson plumbing way back in 1977, serving Windsor-Essex County for forty plus years.</p>
+      <p>Our secret? We believe that anything worth doing is worth doing right. So whether it&rsquo;s a leaky faucet, or a full bathroom renovation, you know you can count on us to get the job done.</p>
+      <div class="hero-btns">
+        <a class="btn btn-a" href="tel:5197363293">Call (519) 736-3293</a>
+        <a class="btn btn-b" href="#services">See what we do</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="mile">
+    <div class="mile-in">
+      <div><strong>1977</strong><span>Founded by William and Nancy</span></div>
+      <div><strong>40+</strong><span>Years serving Windsor-Essex County</span></div>
+      <div><strong>90%</strong><span>Of customers returning for repeat work</span></div>
+    </div>
+  </div>
+
+  <section id="services" class="wrap">
+    <div class="two">
+      <div>
+        <p class="label">What we do</p>
+        <h2>From a leaky faucet to a full renovation</h2>
+      </div>
+      <div>
+        <p class="svc-lead">Over the last 40+ years in the industry we have learned to tackle more than a few different challenges. From our core services like full bathroom renovations, hydronic heating systems, and in home plumbing, to backflow testing, repairs, faucets and fixtures, sewer and water main replacement, or natural gas, we have the team to tackle your challenge.</p>
+        <ul class="svclist">
+          <li><b>Full bathroom renovations</b></li>
+          <li><b>Hydronic heating systems</b></li>
+          <li><b>In home plumbing</b></li>
+          <li><b>Backflow testing</b></li>
+          <li><b>Repairs, faucets and fixtures</b></li>
+          <li><b>Sewer and water main replacement</b></li>
+          <li><b>Natural gas</b></li>
+          <li><b>Heated flooring</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="workband">
+    <div class="wrap">
+      <p class="label" style="color:#c99a4a">Our work</p>
+      <h2>No job is too big or too small</h2>
+      <p>With over 90% of our customers coming back for repeat work, we guarantee excellent customer service, and a team dedicated to craftsmanship. Whether you need us to come out and unclog a tricky drain, or redo your bathroom (we do heated flooring too), you can count on enjoying every step of the process.</p>
+      <p style="margin-bottom:0">Looking to request a quote, or get a member of the team out to see you? Get in touch and we will take it from there.</p>
+    </div>
+  </section>
+
+  <section id="customers" class="wrap">
+    <p class="label">From our customers</p>
+    <h2>What people say about the work</h2>
+    <div class="triple">
+      <article>
+        <blockquote>I used Atkinson for a very large project at my house in Amherstburg a few years ago. They did a great job, and over saw other contractors. I have also used them for small projects with great success. If you need honest, quality work I highly recommend them.</blockquote>
+        <cite>Kevin Airgid</cite>
+      </article>
+      <article>
+        <blockquote>They have been with us now through two moves, and LOTS of renovations. Bill and the boys are always so great to work with and do a great job!</blockquote>
+        <cite>Maryanne Gibson</cite>
+      </article>
+      <article>
+        <blockquote>If you need proof that these guys are really, really good, come check out the bathroom remodel they did for me.</blockquote>
+        <cite>Dave Charette</cite>
+      </article>
+    </div>
+  </section>
+
+  <div class="contact-wrap">
+    <section id="contact" class="wrap">
+      <p class="label">Contact</p>
+      <h2>Request a quote</h2>
+      <div class="cgrid">
+        <div>
+          <p style="color:#4a4638;max-width:52ch">Contact a member of the team to talk through your project, big or small.</p>
+          <dl class="details">
+            <dt>Phone</dt>
+            <dd><a href="tel:5197363293">(519) 736-3293</a></dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:wma@hotplumbing.com">wma@hotplumbing.com</a></dd>
+            <dt>Address</dt>
+            <dd><address>5448 Concession Road 5 North,<br>Amherstburg, ON, N9V 2Y9,<br>Canada</address></dd>
+          </dl>
+        </div>
+        <div>
+          <table class="hours">
+            <caption>Hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday</th><td>9am - 5pm</td></tr>
+              <tr><th scope="row">Tuesday</th><td>9am - 5pm</td></tr>
+              <tr><th scope="row">Wednesday</th><td>9am - 5pm</td></tr>
+              <tr><th scope="row">Thursday</th><td>9am - 5pm</td></tr>
+              <tr><th scope="row">Friday</th><td>9am - 5pm</td></tr>
+              <tr><th scope="row">Saturday</th><td>Closed</td></tr>
+              <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
+  <div class="wrap">
+    <span>Atkinson Plumbing <span class="sep"> | </span> 5448 Concession Road 5 North, Amherstburg, ON, N9V 2Y9</span>
+    <span><a href="tel:5197363293">(519) 736-3293</a></span>
+  
+    </div>
+  
+</footer>
+
+<div class="callbar"><a href="tel:5197363293">Call Atkinson Plumbing — (519) 736-3293</a></div>
+
+</body>
+</html>

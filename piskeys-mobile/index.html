@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piskey’s Mobile Auto Detailing — Ceramic Coating, Paint Correction &amp; PPF | Windsor &amp; Essex County</title>
+<meta name="description" content="Piskey’s Mobile Auto Detailing provides mobile auto detailing, paint correction, ceramic coatings and paint protection film across Windsor, Tecumseh, LaSalle and Essex County. 13165 Tecumseh Road East, Unit K.">
+<style>
+  :root{
+    --ink:#0d1230; --ink-2:#181e42; --paper:#f7f7fb; --card:#ffffff;
+    --cobalt:#2440d6; --cobalt-2:#4d63ee; --steel:#5a637c; --line:#e2e4ee;
+    --sans:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.68 var(--sans);-webkit-font-smoothing:antialiased}
+  h1,h2,h3{margin:0 0 .5em;line-height:1.15;letter-spacing:-.02em;font-weight:750}
+  h1{font-size:clamp(2rem,4.8vw,3.3rem)}
+  h2{font-size:clamp(1.4rem,2.8vw,2.05rem)}
+  h3{font-size:1.05rem}
+  p{margin:0 0 1em}
+  a{color:var(--cobalt)}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  .kicker{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--cobalt);margin:0 0 16px}
+  .lede{color:var(--steel);max-width:64ch}
+
+  .concept{position:sticky;top:0;z-index:80;background:var(--ink);color:#e7e9f5;font-size:.76rem;
+    text-align:center;padding:10px 16px;font-weight:600}
+  .concept b{color:#fff}
+
+  header.top{background:#fff;border-bottom:1px solid var(--line)}
+  .top-in{max-width:1140px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:24px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-height:44px}
+  .brand i{width:26px;height:26px;border:2px solid var(--cobalt);border-radius:50%;
+    display:inline-flex;align-items:center;justify-content:center;color:var(--cobalt);
+    font-size:.72rem;font-weight:800;font-style:normal}
+  .brand span{font-weight:800;font-size:.98rem;letter-spacing:-.01em;display:block;line-height:1.2}
+  .brand small{color:var(--steel);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+  .top nav{margin-left:auto;display:flex;align-items:center;gap:24px;font-size:.85rem;font-weight:650}
+  .top nav a{color:var(--ink-2);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+  .top nav a:hover{color:var(--cobalt)}
+  .top nav a.tel{color:var(--cobalt)}
+  @media(max-width:860px){.top nav a.opt{display:none}}
+  @media(max-width:560px){.top nav a:not(.tel){display:none}.brand span{font-size:.92rem}}
+  @media(max-width:520px){.top nav{gap:14px}.top-in{padding:12px 16px}}
+
+  /* hero with spine */
+  .hero{position:relative;background:
+      radial-gradient(720px 360px at 82% -18%, rgba(77,99,238,.4), transparent 62%),
+      linear-gradient(178deg,#0d1230 0%,#151c44 70%,#0d1230 100%);color:#eef0fa;overflow:hidden}
+  .hero-in{display:grid;grid-template-columns:1.2fr .8fr;gap:52px;padding:78px 0 72px}
+  @media(max-width:920px){.hero-in{grid-template-columns:1fr;gap:38px;padding:54px 0 50px}}
+  .hero h1{color:#fff;max-width:23ch}
+  .hero .lede{color:#c3c8e4}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;
+    font-weight:750;font-size:.92rem;text-decoration:none;border:1px solid transparent}
+  .btn-a{background:#fff;color:var(--ink)}
+  .btn-b{border-color:rgba(255,255,255,.4);color:#fff}
+  .route-line{list-style:none;margin:0;padding:0;border-left:1px solid rgba(255,255,255,.22);position:relative}
+  .route-line li{position:relative;padding:0 0 26px 26px}
+  .route-line li:last-child{padding-bottom:0}
+  .route-line li:before{content:"";position:absolute;left:-4.5px;top:9px;width:8px;height:8px;border-radius:50%;
+    background:#fff}
+  .route-line b{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#9aa2cc;margin-bottom:5px}
+  .route-line span{font-size:.98rem;color:#e7e9f5}
+
+  section{padding:80px 0}
+  @media(max-width:700px){section{padding:56px 0}}
+
+  /* spec sheet */
+  .spec{border-top:2px solid var(--ink);margin-top:30px}
+  .spec .r{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;padding:24px 0;border-bottom:1px solid var(--line)}
+  .spec .r h3{margin:0;font-size:.95rem;letter-spacing:.02em;text-transform:uppercase;font-weight:800}
+  .spec .r h3 small{display:block;font-family:var(--mono);font-size:.68rem;font-weight:600;
+    color:var(--cobalt);letter-spacing:.1em;margin-top:6px;text-transform:none}
+  .spec .r p{margin:0;color:var(--steel);font-size:.95rem}
+  @media(max-width:720px){.spec .r{grid-template-columns:1fr;gap:10px}}
+  .brands{margin-top:34px;background:#fff;border:1px solid var(--line);padding:26px}
+  .brands h3{margin:0 0 14px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--steel)}
+  .brands ul{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin:0;padding:0}
+  .brands li{border:1px solid var(--line);padding:11px 18px;font-size:.86rem;font-weight:650;min-height:44px;display:flex;align-items:center}
+
+  /* coverage spine */
+  .coverage{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .cov-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+  @media(max-width:860px){.cov-grid{grid-template-columns:1fr;gap:24px}}
+  .places{list-style:none;margin:0;padding:0;columns:2;column-gap:34px}
+  .places li{break-inside:avoid;border-bottom:1px solid var(--line);padding:0}
+  .places span{display:flex;align-items:center;min-height:46px;font-size:.96rem;font-weight:600;position:relative;padding-left:20px}
+  .places span:before{content:"";position:absolute;left:0;top:50%;width:8px;height:8px;border:2px solid var(--cobalt);
+    border-radius:50%;transform:translateY(-50%)}
+  @media(max-width:480px){.places{columns:1}}
+
+  /* timeline */
+  .story{background:linear-gradient(180deg,#0d1230,#171e46);color:#eef0fa}
+  .story h2{color:#fff}
+  .story .kicker{color:#9aa2cc}
+  .tl{list-style:none;margin:36px 0 0;padding:0;border-left:1px solid rgba(255,255,255,.22)}
+  .tl li{position:relative;padding:0 0 34px 30px}
+  .tl li:last-child{padding-bottom:0}
+  .tl li:before{content:"";position:absolute;left:-5px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--cobalt-2)}
+  .tl .yr{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#9aa2cc}
+  .tl h3{color:#fff;margin:6px 0 6px;font-size:1.06rem}
+  .tl p{margin:0;color:#c3c8e4;font-size:.95rem}
+
+  /* pull quote */
+  .pq{background:var(--ink);color:#fff;padding:74px 0}
+  .pq-in{max-width:900px;margin:0 auto;padding:0 24px}
+  .pq blockquote{margin:0;font-size:clamp(1.1rem,2.2vw,1.5rem);line-height:1.5;font-weight:300}
+  .pq blockquote:before{content:"\201C"}
+  .pq blockquote:after{content:"\201D"}
+  .pq cite{display:block;margin-top:24px;font-style:normal;font-size:.8rem;letter-spacing:.18em;
+    text-transform:uppercase;color:#9aa2cc;font-weight:700}
+  .pq cite b{display:block;color:#fff;font-size:.95rem;letter-spacing:.02em;text-transform:none;margin-bottom:4px}
+
+  /* faq */
+  .qa{display:grid;grid-template-columns:1fr 1fr;gap:32px 46px;margin-top:32px}
+  .qa article{border-top:1px solid var(--line);padding-top:20px}
+  .qa h3{margin:0 0 10px;font-size:.98rem}
+  .qa h3 span{font-family:var(--mono);color:var(--cobalt);margin-right:10px;font-size:.85rem}
+  .qa p{margin:0;color:var(--steel);font-size:.94rem}
+  @media(max-width:780px){.qa{grid-template-columns:1fr}}
+
+  /* contact */
+  .contact{background:#fff;border-top:1px solid var(--line)}
+  .cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:32px}
+  .cgrid b{display:block;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cobalt);margin-bottom:10px}
+  .cgrid p,.cgrid a{font-size:.95rem;color:var(--ink);margin:0;word-break:break-word}
+  .cgrid a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+  .cgrid a:hover{text-decoration:underline}
+  @media(max-width:820px){.cgrid{grid-template-columns:1fr 1fr}}
+  @media(max-width:460px){.cgrid{grid-template-columns:1fr}}
+  .tip{margin-top:34px;border-left:3px solid var(--cobalt);background:var(--paper);padding:20px 24px;
+    font-size:.93rem;color:var(--steel)}
+
+  footer{background:var(--ink);color:#9aa2cc;font-size:.85rem;padding:34px 0 112px}
+  footer .wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:20px}
+  footer a{color:#c3c8e4;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+  footer a:hover{color:#fff}
+  footer p{margin:0 0 8px}
+  @media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;
+    padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(13,18,48,.97)}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:44px;background:#fff;
+    color:var(--ink);font-weight:800;text-decoration:none;font-size:.95rem}
+  @media(max-width:760px){.callbar{display:block}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Piskey’s Mobile Auto Detailing</div>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#top">
+      <i aria-hidden="true">P</i>
+      <span>Piskey’s Mobile Auto Detailing<small>Windsor &amp; Essex County</small></span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#services">Services</a>
+      <a class="opt" href="#coverage">Coverage</a>
+      <a class="opt" href="#story">Our story</a>
+      <a class="opt" href="#faq">FAQ</a>
+      <a class="tel" href="tel:5198197713">519-819-7713</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="kicker" style="color:#9aa2cc">Mobile auto detailing · Windsor, Ontario</p>
+        <h1>Setting Windsor’s highest standard for ceramic coatings, paint correction &amp; vehicle protection</h1>
+        <p class="lede">Piskey’s Mobile Auto Detailing proudly serves Windsor and surrounding neighbourhoods. Whether you prefer the convenience of our fully equipped mobile detailing service or visiting our professional detailing shop — we bring the shop to you.</p>
+        <div class="cta">
+          <a class="btn btn-a" href="tel:5198197713">Call 519-819-7713</a>
+          <a class="btn btn-b" href="mailto:info@detailingwindsor.com">Email Piskey’s</a>
+        </div>
+      </div>
+      <aside>
+        <ul class="route-line">
+          <li><b>Mobile service</b><span>Convenient, professional mobile detailing performed at your home or workplace.</span></li>
+          <li><b>In-shop service</b><span>Select shop-based services depending on the vehicle and service requirements.</span></li>
+          <li><b>Protection focus</b><span>Paint correction, ceramic coatings and protective film installation.</span></li>
+          <li><b>Workshop hours</b><span>Mon – Fri: 8am – 5pm · Saturday: 8am – 3pm · Sunday: Closed</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services" class="wrap">
+    <p class="kicker">Tailored auto detailing services in Windsor</p>
+    <h2>Services, listed the way they are done</h2>
+    <p class="lede">From daily drivers to luxury and collector cars — addressing Windsor’s climate conditions, from harsh winters to humid summers, so your vehicle stays protected against road salt, environmental contaminants and everyday wear.</p>
+    <div class="spec">
+      <div class="r">
+        <h3>Ceramic Coating<small>Gloss &amp; long-term protection</small></h3>
+        <p>High-performance ceramic coatings tailored to your vehicle, driving habits, and long-term ownership goals for unmatched gloss and protection. Coating options include C.Quartz Finest Reserve and Opti-Coat Pro.</p>
+      </div>
+      <div class="r">
+        <h3>Paint Correction<small>Clear coat restoration</small></h3>
+        <p>Professional machine polishing to remove swirl marks, scratches, and defects, restoring depth, clarity, and showroom-level finish.</p>
+      </div>
+      <div class="r">
+        <h3>Mobile Auto Detailing<small>At your home or workplace</small></h3>
+        <p>Convenient, professional mobile detailing services performed at your home or workplace without compromising quality or results — including mobile car washes.</p>
+      </div>
+      <div class="r">
+        <h3>Paint Protection Film<small>Impact-resistant film</small></h3>
+        <p>Invisible, impact-resistant protection designed to guard high-impact areas from rock chips, road debris, and abrasion.</p>
+      </div>
+      <div class="r">
+        <h3>Window Tint<small>Comfort on the road</small></h3>
+        <p>Window tint installation is part of the service list, alongside complete auto detailing for every vehicle.</p>
+      </div>
+    </div>
+    <div class="brands">
+      <h3>Products used</h3>
+      <ul>
+        <li>C.Quartz Finest Reserve</li>
+        <li>Opti-Coat Pro</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="coverage" class="coverage">
+    <div class="wrap cov-grid">
+      <div>
+        <p class="kicker">We come to you</p>
+        <h2>Proudly serving neighbourhoods throughout Windsor &amp; Essex County</h2>
+        <p class="lede">Piskey’s Mobile Auto Detailing provides professional auto detailing, ceramic coating and paint correction services throughout Windsor, Ontario and surrounding areas.</p>
+      </div>
+      <div>
+        <ul class="places">
+          <li><span>South Windsor</span></li>
+          <li><span>Riverside</span></li>
+          <li><span>Walkerville</span></li>
+          <li><span>East Windsor</span></li>
+          <li><span>Tecumseh</span></li>
+          <li><span>LaSalle</span></li>
+          <li><span>Lakeshore</span></li>
+          <li><span>Amherstburg</span></li>
+          <li><span>Oldcastle</span></li>
+          <li><span>Essex County</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="story">
+    <div class="wrap">
+      <p class="kicker">Born and raised in Windsor, Ontario</p>
+      <h2>Meet Luke — the story behind Piskey’s</h2>
+      <ol class="tl">
+        <li>
+          <span class="yr">The beginning</span>
+          <h3>Learning the craft after school</h3>
+          <p>At just 16 years old, Luke worked as a car wash attendant after school, learning the foundations of proper automotive care through hands-on experience.</p>
+        </li>
+        <li>
+          <span class="yr">2010</span>
+          <h3>Going mobile, full time</h3>
+          <p>Luke turned that passion into a full-time career, launching one of Windsor Essex County’s first dedicated mobile auto detailing units.</p>
+        </li>
+        <li>
+          <span class="yr">Earning trust</span>
+          <h3>Door to door</h3>
+          <p>Determined to earn trust and prove his craftsmanship, he went door-to-door detailing vehicles to demonstrate the quality and precision of his work.</p>
+        </li>
+        <li>
+          <span class="yr">2014</span>
+          <h3>New Business of the Year</h3>
+          <p>His dedication and entrepreneurial drive were recognized with the Windsor Chamber of Commerce “New Business of the Year” Award.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="pq">
+    <div class="pq-in">
+      <blockquote>Luke knows the true meaning of paint correction and that is why every vehicle that I purchase new goes directly to Piskey’s for a proper paint correction, ceramic coating and clear bra protection on many parts of the vehicle.</blockquote>
+      <cite><b>Dr. David Mady</b>Customer since day 1 for Piskey’s</cite>
+    </div>
+  </div>
+
+  <section id="faq" class="wrap">
+    <p class="kicker">Frequently asked questions</p>
+    <h2>Auto detailing in Windsor, Ontario</h2>
+    <div class="qa">
+      <article>
+        <h3><span aria-hidden="true">01</span>Do you offer mobile auto detailing throughout Windsor?</h3>
+        <p>Yes — professional mobile auto detailing services are provided throughout Windsor, Ontario and surrounding areas including Tecumseh, LaSalle, Riverside, Walkerville, and Essex County.</p>
+      </article>
+      <article>
+        <h3><span aria-hidden="true">02</span>Do you offer both mobile and shop-based detailing?</h3>
+        <p>Yes. Both mobile services and select shop-based services are available, depending on the vehicle and service requirements.</p>
+      </article>
+      <article>
+        <h3><span aria-hidden="true">03</span>What services do you specialize in?</h3>
+        <p>Paint correction, ceramic coatings, and premium vehicle detailing for daily drivers, luxury vehicles, and performance cars.</p>
+      </article>
+      <article>
+        <h3><span aria-hidden="true">04</span>How do I book an appointment?</h3>
+        <p>Book professional auto detailing services through the website or by contacting Piskey’s directly to schedule a consultation.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="kicker">Contact us</p>
+      <h2>Book mobile detailing or visit the shop</h2>
+      <div class="cgrid">
+        <div><b>Phone</b><p><a href="tel:5198197713">519-819-7713</a></p></div>
+        <div><b>Email</b><p><a href="mailto:info@detailingwindsor.com">info@detailingwindsor.com</a></p></div>
+        <div><b>Shop location</b><p>13165 Tecumseh Road East, Unit K<br>Windsor, Ontario</p></div>
+        <div><b>Opening hours</b><p>Mon – Fri: 8am – 5pm<br>Saturday: 8am – 3pm<br>Sunday: Closed</p></div>
+      </div>
+      <p class="tip">Please include your vehicle year, make, model, a brief description of condition, and which services you are interested in so we can serve you better.</p>
+    </div>
+  </section>
+
+</main>
+
+<section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
+  <div class="wrap">
+    <div>
+      <p>Piskey’s Mobile Auto Detailing</p>
+      <p>Proudly serving neighbourhoods throughout Windsor and Essex County including South Windsor, Riverside, Walkerville, East Windsor, Tecumseh, LaSalle, and Essex County.</p>
+    </div>
+    <div>
+      <p><a href="tel:5198197713">519-819-7713</a></p>
+      <p><a href="mailto:info@detailingwindsor.com">info@detailingwindsor.com</a></p>
+      <p>13165 Tecumseh Road East, Unit K, Windsor, Ontario</p>
+    </div>
+  
+    </div>
+  
+</footer>
+
+<div class="callbar"><a href="tel:5198197713">Call Piskey’s — 519-819-7713</a></div>
+
+</body>
+</html>

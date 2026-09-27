@@ -1,0 +1,36 @@
+{
+  "slug": "weir-bros",
+  "business": "Weir Bros. Heating & Cooling Ltd.",
+  "source": "https://www.weirbros.ca/",
+  "facts_used": [
+    "Business name: Weir Bros. Heating & Cooling Ltd. (Weir Bros. Heating and Cooling)",
+    "Trade/positioning: residential & commercial HVAC contractor in Windsor, ON; furnace, air conditioner installation & repair",
+    "Phone: (519) 969-1144",
+    "Address: 4745 Ray Road, Maidstone, Ontario N0R 1K0, Canada",
+    "Service area: Tecumseh, Belle River, Windsor, Amherstburg, Harrow, Kingsville, Tilbury, Essex, and Cottam",
+    "Published claim: served the people of Windsor-Essex for more than 50 years",
+    "Published claim: member of the Windsor Home Builders Association for over 25 years",
+    "Published statement: service and installation technicians have all the necessary industry licences required to complete the job right, the first time",
+    "Complete line of HVAC services listed: full-service sheet metal works; gas fitting (TSSA certified); residential and commercial/industrial equipment installations (featuring many popular brands); new house construction (member of the Windsor Home Builders Association for over 25 years); indoor air quality solutions; boilers; gas fireplace installation; pool heater repair and replacement; and so much more",
+    "Fireplace copy: 'the convenience of having a warm flickering glow at the flip of a switch (or clicking a remote in many cases!)'",
+    "Commercial copy: carries a full line of package heat/cool rooftop units for replacement or new construction",
+    "Safety statement: 'We put safety first and adhere to the industry regulations stipulated and enforced by the Technical Standards and Safety Authority (TSSA)'",
+    "Contact copy: 'Let the courteous and professionally trained service staff at Weir Bros. Heating & Cooling Ltd. help you with heating and cooling repairs.'",
+    "Payment note published on site: 'We accept Visa and Master Card'"
+  ],
+  "sections": [
+    "Concept banner",
+    "Utility bar with address and phone",
+    "Masthead with wordmark, oversized phone and ruled nav",
+    "Hero with rotated heritage tag",
+    "Two-marker heritage timeline",
+    "Nine service tiles in a ruled grid",
+    "Safety band with TSSA note",
+    "Service checklist with numbered area panel",
+    "Contact block with address and payment note",
+    "Footer + sticky mobile call bar"
+  ],
+  "structural_device": "Heritage-builder layout on a warm paper palette: a ruled utility bar and masthead with an oversized phone figure, a hero with a rotated '50 years' tag, a two-point timeline rail, then a nine-cell ruled service tile grid and a numbered service-area panel. No card shadows, no dark full-bleed hero, no icon set.",
+  "thin_source": false,
+  "invented": "none"
+}

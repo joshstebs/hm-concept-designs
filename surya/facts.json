@@ -1,0 +1,40 @@
+{
+  "slug": "surya",
+  "business": "Surya Cleaning",
+  "source": "https://suryacleaning.com/",
+  "facts_used": [
+    "Business name: Surya Cleaning (SuryaCleaningLTD)",
+    "Trade: residential, commercial and specialty cleaning",
+    "Service area: Windsor, Chatham, Amherstburg & surrounding communities in Southwestern Ontario",
+    "Phone: (519) 791-7325 (published tel: link)",
+    "Email: suryacleaningltd@gmail.com",
+    "Business hours: Monday - Sunday 24/7",
+    "Contact hours: Monday - Saturday 9:00 AM - 5:00 PM",
+    "Locally owned & operated; fully insured; professional team",
+    "Services: Office & Commercial (daily/weekly maintenance, restroom sanitization, breakroom & kitchen cleaning)",
+    "Services: Residential (kitchen & bath deep clean, dusting & vacuuming, linen changing)",
+    "Services: Floor & Carpet Care (carpet extraction, tile & grout scrubbing, hardwood polishing)",
+    "Services: Deep / Move-In-Out (inside cabinets & appliances, baseboards & trim, window sills & tracks)",
+    "Services: Specialty (hospital-grade disinfection, post-construction debris, high-touch sanitization)",
+    "Services: Eco-Friendly (non-toxic products, pet & child safe, allergen reduction)",
+    "About: trusted commercial cleaning company serving businesses across Ontario with reliable, high-quality, eco-friendly janitorial services and customized solutions",
+    "Professional standards: experienced, fully insured cleaners trained in health, safety and sanitation protocols, using professional-grade equipment and environmentally responsible products",
+    "Tailored solutions: flexible scheduling and dependable service for routine janitorial or detailed deep cleaning",
+    "Documented work captions and locations: Commercial Kitchen Deep Clean (Windsor), Office Floor Restoration (Windsor), Waiting Area Transformation (Chatham), Bathroom Sink Restoration (Amherstburg), Window & Frame Deep Clean (Windsor), Showroom Floor Polishing (Windsor)",
+    "Published client testimonials: Mirna Ohan, Taileen Ohan, Aidn Tariq",
+    "Published cleaning tip about microfiber cloths for streak-free glass and mirrors"
+  ],
+  "sections": [
+    "sticky banner + floating capsule navigation",
+    "asymmetric hero with at-a-glance contact card",
+    "bento service mosaic (6 tiles, varied spans)",
+    "before-and-after work band built from CSS gradients",
+    "about (two-column) with a cleaning-tip callout",
+    "three-up client testimonials",
+    "contact cards (details + hours list)",
+    "multi-column footer + sticky mobile call bar"
+  ],
+  "structural_device": "Light and warm with a floating pill navigation: services as a six-tile bento mosaic of unequal spans, and a dark 'before & after' band where each panel is a CSS gradient that brightens on hover - no photography anywhere.",
+  "thin_source": false,
+  "invented": "none"
+}

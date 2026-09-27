@@ -1,0 +1,22 @@
+{
+  "slug": "r-paterson",
+  "business": "R. Paterson Electric",
+  "source": "NONE — no own website found. Search returned only directory listings (Chamber of Commerce, findglocal, ontariodirectory, tradesverified, yellowpages) and a Facebook page; neither is the business's own site.",
+  "facts_used": [
+    "business name: R. Paterson Electric (from the target list)",
+    "trade: electrical contractor (from the target list)"
+  ],
+  "sections": [
+    "concept banner (sticky)",
+    "hero statement + sub",
+    "01 On file",
+    "02 Blank on purpose",
+    "03 What goes in",
+    "04 Next step",
+    "footer"
+  ],
+  "structural_device": "Two-part split shell: a dark fixed-height side rail holding the business name set vertically (writing-mode) with a copper rule, beside a scrolling single column of numbered blocks separated by solid hairlines. On mobile the rail flattens to a banner above the column. No hero image band, no card grid.",
+  "thin_source": true,
+  "invented": "none",
+  "notes": "No phone, email or address is published anywhere that could be confirmed as the business's own (the Facebook page profile text and directory listings were not treated as a source), so no tel: link and no mobile call bar are rendered. The page states only the name and the trade; everything else is explicitly marked as blank pending the client's own details. The 'since 1988' / 'licensed and insured' wording seen in directory and Facebook descriptions was deliberately not used because it could not be sourced from the business's own website."
+}

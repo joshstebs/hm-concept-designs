@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DH&amp;C Mechanical — Plumbing, Air Conditioning &amp; Heating in Leamington, ON</title>
+<meta name="description" content="DH&amp;C Mechanical provides plumbing, air conditioning and heating services for residential and light commercial clients in the Leamington area, since 1997.">
+<style>
+  :root{
+    --graphite:#101418; --panel:#181f26; --panel2:#1f2932; --steel:#4f8fbd; --copper:#c07f45;
+    --text:#e9edf0; --dim:#9aa6b1; --line:#2b3742; --banner:#0a0d10;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--graphite);color:var(--text);
+    font:16px/1.66 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+  h1,h2,h3{margin:0 0 .55em;line-height:1.1;font-weight:800}
+  h1{font-size:clamp(2rem,5.4vw,3.2rem);letter-spacing:-.02em}
+  h2{font-size:clamp(1.3rem,3.2vw,1.85rem)}
+  h3{font-size:1rem;letter-spacing:.02em}
+  p{margin:0 0 1em}
+  a{color:var(--steel)}
+  .concept{position:sticky;top:0;z-index:60;background:var(--banner);color:#dfe6ea;text-align:center;
+    font-size:.78rem;padding:9px 14px;font-weight:600}
+  .concept b{color:#fff}
+  /* top bar */
+  .topbar{position:sticky;top:33px;z-index:50;background:#0d1116;border-bottom:1px solid var(--line)}
+  .topbar-in{max-width:1280px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-height:44px}
+  .logo i{width:26px;height:26px;background:linear-gradient(140deg,var(--steel),var(--copper));
+    display:inline-block;clip-path:polygon(50% 0,100% 26%,100% 74%,50% 100%,0 74%,0 26%);font-style:normal}
+  .logo b{letter-spacing:.16em;text-transform:uppercase;font-size:1rem}
+  .topbar .meta{margin-left:auto;display:flex;align-items:center;gap:22px;font-size:.8rem;color:var(--dim);
+    letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+  .topbar .meta a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+  @media(max-width:820px){.topbar .meta span{display:none}}
+  /* shell: rail + main */
+  .shell{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:236px minmax(0,1fr);gap:0}
+  @media(max-width:940px){.shell{grid-template-columns:1fr}}
+  .rail{position:sticky;top:104px;align-self:start;padding:40px 22px 40px 20px;border-right:1px solid var(--line)}
+  .rail h2{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);margin-bottom:18px}
+  .rail ol{list-style:none;margin:0;padding:0}
+  .rail li{border-bottom:1px solid var(--line)}
+  .rail a{display:flex;gap:12px;align-items:center;min-height:48px;text-decoration:none;color:#cfd7de;
+    font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+  .rail a i{font-style:normal;color:var(--copper);font-weight:800;font-size:.72rem;letter-spacing:.1em}
+  .rail a:hover{color:#fff}
+  .rail .stamp{margin-top:26px;border:1px solid var(--line);padding:18px;background:var(--panel)}
+  .rail .stamp b{display:block;font-size:1.6rem;color:#fff;letter-spacing:.02em}
+  .rail .stamp small{display:block;color:var(--dim);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;
+    font-weight:700;margin-top:4px}
+  @media(max-width:940px){.rail{position:static;border-right:0;border-bottom:1px solid var(--line);padding:26px 20px}
+    .rail ol{display:flex;flex-wrap:wrap;gap:8px}.rail li{border:1px solid var(--line);flex:1 1 auto}
+    .rail a{justify-content:center;padding:0 12px}.rail .stamp{margin-top:18px}}
+  /* main column */
+  .main{padding:0 0 62px;min-width:0}
+  .block{padding:52px 34px;border-bottom:1px solid var(--line)}
+  @media(max-width:640px){.block{padding:40px 20px}}
+  .tag{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800;color:var(--copper);margin:0 0 14px}
+  .hero-block{background:
+      linear-gradient(150deg,rgba(79,143,189,.16),transparent 55%),
+      linear-gradient(180deg,#131a21,#101418)}
+  .hero-block h1{max-width:24ch}
+  .hero-block p.lede{color:#c3ccd4;max-width:60ch;font-size:1.06rem}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;
+    font-weight:800;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;
+    border:1px solid transparent}
+  .btn-solid{background:var(--steel);color:#06202f}
+  .btn-out{border-color:var(--line);color:#e9edf0}
+  .btn-out:hover{border-color:var(--steel)}
+  /* sectors */
+  .sectors{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+  @media(max-width:760px){.sectors{grid-template-columns:1fr}}
+  .sector{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--copper);padding:26px}
+  .sector h3{letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;color:var(--copper)}
+  .sector p{color:#c3ccd4;margin:0}
+  /* matrix */
+  .matrix{width:100%;border-collapse:collapse;margin-top:22px;background:var(--panel)}
+  .matrix th,.matrix td{text-align:left;padding:16px 18px;border-bottom:1px solid var(--line);vertical-align:top;
+    font-size:.95rem}
+  .matrix thead th{background:var(--panel2);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+  .matrix tbody th{width:34%;font-weight:750;color:#fff;letter-spacing:.04em;text-transform:uppercase;font-size:.8rem}
+  .matrix tbody td{color:#c3ccd4}
+  .matrix tr:last-child th,.matrix tr:last-child td{border-bottom:0}
+  @media(max-width:620px){
+    .matrix thead{display:none}
+    .matrix tbody th,.matrix tbody td{display:block;width:auto}
+    .matrix tbody tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}
+    .matrix tbody th{border-bottom:0;padding-bottom:2px}
+  }
+  /* standards */
+  .standards{background:var(--panel2)}
+  .standards p.big{font-size:1.05rem;color:#dfe6ea;max-width:66ch}
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);margin-top:24px}
+  @media(max-width:700px){.contact-grid{grid-template-columns:1fr}}
+  .cf{padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .cf:nth-child(even){border-right:0}
+  .cf small{display:block;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);
+    font-weight:800;margin-bottom:8px}
+  .cf a,.cf strong{color:#fff;text-decoration:none;font-weight:750;font-size:1.02rem;word-break:break-word}
+  .cf a{display:inline-flex;align-items:center;min-height:44px}
+  .cf a:hover{color:var(--steel)}
+  footer{background:#0a0d10;color:#8d99a4;font-size:.83rem;padding:30px 20px 96px}
+  .foot-in{max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:space-between}
+  footer b{color:#dfe6ea;letter-spacing:.08em}
+  footer a{display:inline-flex;align-items:center;min-height:44px}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(10,13,16,.97);border-top:1px solid var(--line)}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--steel);
+    color:#06202f;font-weight:800;text-decoration:none;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem}
+  @media(max-width:760px){.callbar{display:block} footer{padding-bottom:104px}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for DH&amp;C Mechanical</div>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="#overview"><i></i><b>DH&amp;C Mechanical</b></a>
+    <div class="meta">
+      <span>Plumbing <span class="sep"> | </span> Heating <span class="sep"> | </span> Air conditioning</span>
+      <span>Leamington, ON</span>
+      <a href="tel:5193266054">(519) 326-6054</a>
+    </div>
+  </div>
+</div>
+
+<div class="shell">
+
+  <aside class="rail">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#overview"><i>01</i> Overview</a></li>
+      <li><a href="#sectors"><i>02</i> Sectors served</a></li>
+      <li><a href="#capability"><i>03</i> Capability</a></li>
+      <li><a href="#standards"><i>04</i> Standards</a></li>
+      <li><a href="#contact"><i>05</i> Contact</a></li>
+    </ol>
+    <div class="stamp">
+      <b>1997</b>
+      <small>Comfort control in the Leamington area since</small>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <div class="block hero-block" id="overview">
+      <p class="tag">Leamington, Ontario</p>
+      <h1>Plumbing, air conditioning and heating services</h1>
+      <p class="lede">At DH&amp;C Mechanical our mission is to ensure the comfort of you and your family. We have brought the best in comfort control to the Leamington area since 1997, and excel at providing our customers with highly efficient, reliable heating, air conditioning and plumbing services.</p>
+      <div class="ctas">
+        <a class="btn btn-solid" href="tel:5193266054">Call (519) 326-6054</a>
+        <a class="btn btn-out" href="#capability">View capability list</a>
+      </div>
+    </div>
+
+    <div class="block" id="sectors">
+      <p class="tag">Sectors served</p>
+      <h2>Homes and light commercial buildings</h2>
+      <div class="sectors">
+        <div class="sector">
+          <h3>Residential</h3>
+          <p>Our mission is to ensure the comfort of you and your family, and our HVAC and plumbing experience gives us the knowledge to confidently offer the right product for your home.</p>
+        </div>
+        <div class="sector">
+          <h3>Light commercial</h3>
+          <p>Our extensive residential and light commercial HVAC experience in Leamington covers the products we install in our customers' homes and businesses.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="block" id="capability">
+      <p class="tag">Capability</p>
+      <h2>Scope of work</h2>
+      <table class="matrix">
+        <thead>
+          <tr><th scope="col">Discipline</th><th scope="col">Published scope</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Heating</th><td>Heating services for homes and businesses in the Leamington area.</td></tr>
+          <tr><th scope="row">Air conditioning</th><td>Air conditioning services for the Leamington area from an HVAC and plumbing contractor.</td></tr>
+          <tr><th scope="row">Plumbing</th><td>Plumbing services alongside the heating and air conditioning work.</td></tr>
+          <tr><th scope="row">Equipment</th><td>Trane &amp; Rheem.</td></tr>
+          <tr><th scope="row">Sectors</th><td>Residential and light commercial.</td></tr>
+          <tr><th scope="row">Office hours</th><td>8am&ndash;5pm, Monday through Friday.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="block standards" id="standards">
+      <p class="tag">Standards</p>
+      <h2>Equipment we stand behind</h2>
+      <p class="big">At DH&amp;C Mechanical, we insist that the products we install in our customers' homes and businesses offer the same performance and value we expect ourselves. Our vast experience as HVAC and plumbing contractors has given us the knowledge and experience to confidently offer the right product for your home.</p>
+      <p class="big">Our extensive residential and light commercial HVAC experience in Leamington has allowed us to identify the heating and air conditioning solutions which stand out from the rest.</p>
+    </div>
+
+    <div class="block" id="contact">
+      <p class="tag">Contact</p>
+      <h2>Get in touch</h2>
+      <div class="contact-grid">
+        <div class="cf"><small>Phone</small><a href="tel:5193266054">(519) 326-6054</a></div>
+        <div class="cf"><small>Email</small><a href="mailto:info@dhcmechanical.com">info@dhcmechanical.com</a></div>
+        <div class="cf"><small>Located at</small><strong>1 Iroquois Road Unit 1,<br>Leamington, Ontario</strong></div>
+        <div class="cf"><small>Mailing address</small><strong>P.O. Box 651, Leamington,<br>Ontario N8H 3X4</strong></div>
+        <div class="cf"><small>Office hours</small><strong>8am&ndash;5pm, Monday through Friday</strong></div>
+        <div class="cf"><small>Service area</small><strong>The Leamington area, since 1997</strong></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<section class="hm-offer" aria-label="Harbour &amp; Main website offer" style="background:#10282e;color:#fff;padding:44px 22px;margin-top:36px"><div style="max-width:1100px;margin:0 auto"><p style="font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;margin:0 0 12px;color:#c9e6d8">A note from Harbour &amp; Main</p><h2 style="font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;margin:0 0 14px">Like what you see?</h2><p style="font-size:1.05rem;line-height:1.6;max-width:62ch;margin:0">Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.</p></div></section>\n\n<footer>
+  <div class="foot-in">
+    <span><b>DH&amp;C Mechanical</b> <span class="sep"> | </span> Plumbing, air conditioning &amp; heating services in Leamington, ON</span>
+    <span><a href="tel:5193266054" style="color:#7fb3d8;text-decoration:none">(519) 326-6054</a></span>
+  
+    </div>
+  
+</footer>
+
+<div class="callbar"><a href="tel:5193266054">Call DH&amp;C Mechanical &mdash; (519) 326-6054</a></div>
+
+</body>
+</html>

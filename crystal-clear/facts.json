@@ -1,0 +1,21 @@
+{
+  "slug": "crystal-clear",
+  "business": "Crystal Clear",
+  "source": "NONE",
+  "facts_used": [
+    "Crystal Clear",
+    "cleaning"
+  ],
+  "sections": [
+    "Concept banner",
+    "Hairline top bar",
+    "Hero: wordmark, trade, one-line statement",
+    "'About this concept' statement block",
+    "Three labelled layout slots reserved for services, service area and contact",
+    "Closing panel explaining how the page gets filled with real content",
+    "Footer"
+  ],
+  "structural_device": "Centred single-column holding page with a large CSS gradient orb behind an oversized letterspaced wordmark, no navigation and no phone number",
+  "thin_source": true,
+  "invented": "none"
+}

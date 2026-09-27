@@ -1,0 +1,25 @@
+{
+  "slug": "cals",
+  "business": "Cal's Plumbing",
+  "source": "https://calsplumbing.ca/",
+  "facts_used": [
+    "Cal's Plumbing",
+    "(519) 796-3217",
+    "calsplumb@gmail.com",
+    "PO Box 223 1670 Regent St., Ruthven, ON, N0P 2G0",
+    "Ruthven, Ontario (town)",
+    "Plumbing (trade)"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Slim top line with business name, town and 'Get in touch'",
+    "Split hero: plaque panel with business name and town beside a charcoal dial panel with the phone number as the visual anchor",
+    "Contact details card: telephone, email, mailing address in three columns",
+    "Dark footer",
+    "Sticky mobile call bar"
+  ],
+  "structural_device": "Minimal single-screen contact page: sand-and-charcoal split 'plaque beside dial' hero where the phone number is rendered as oversized tabular numerals inside a dark panel, followed by one three-column contact card. No services section, because the business website publishes none.",
+  "thin_source": false,
+  "invented": "none",
+  "notes": "Their own site publishes only contact details (phone, email, mailing address) - no service list, no hours, no testimonials - so none of those appear on the concept page."
+}

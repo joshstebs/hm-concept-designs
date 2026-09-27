@@ -1,0 +1,22 @@
+{
+  "slug": "power-traxx",
+  "business": "Power Traxx Electric",
+  "source": "NONE — no own website found. Search returned only directory listings (windsordirect.ca, Chamber of Commerce, firmania.ca, msarch.ca, cdncompanies.com, yellowpages) and no page of the business's own.",
+  "facts_used": [
+    "business name: Power Traxx Electric (from the target list)",
+    "trade: electrical contractor (from the target list)"
+  ],
+  "sections": [
+    "concept banner (sticky)",
+    "hazard-stripe rule",
+    "centred poster hero: name, trade, note on sourcing",
+    "01 What we have on file",
+    "02 What your finished page carries",
+    "03 Next step",
+    "footer"
+  ],
+  "structural_device": "Centred broadside / posted notice: diagonal hazard-stripe rules opening and closing the page, oversized all-caps wordmark stacked across one column with an outline-stroke middle word, single centred measure with small-caps section numerals as captions above each heading, hairline list rules. No cards, no grid, no sidebars; the utility strip scrolls away instead of sticking.",
+  "thin_source": true,
+  "invented": "none",
+  "notes": "No phone, email or address is published anywhere that could be confirmed as the business's own, so no tel: link and no mobile call bar are rendered (nothing to dial or mail). Sections 01-03 make no claim about the business beyond name and trade — they describe the concept page itself. Directory-sourced phone numbers, addresses and review counts were deliberately not used."
+}
