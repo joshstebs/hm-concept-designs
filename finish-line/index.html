@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finish Line Auto Service — Car Repair in Windsor, ON</title>
+<meta name="description" content="Finish Line Auto Service in Windsor, Ontario: oil changes, brakes, tires, exhaust, electrical, air conditioning, engine swap and more, at 92 Erie Street East.">
+<style>
+  :root{
+    --ink:#101315; --ink2:#1b2124; --paper:#f5f4f1; --panel:#ffffff; --line:#dcdad4;
+    --accent:#e5b400; --red:#bf3628; --muted:#5b6167; --banner:#0b0d0f;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.62 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+  h1,h2,h3{line-height:1.1;margin:0 0 .5em}
+  h1{font-size:clamp(2rem,6vw,3.5rem);font-weight:800;letter-spacing:-.02em;text-transform:uppercase}
+  h2{font-size:clamp(1.3rem,3.4vw,1.9rem);font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+  h3{font-size:1.05rem;font-weight:750}
+  p{margin:0 0 1em}
+  a{color:var(--red)}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  /* checkered motif */
+  .checker{height:14px;background-image:repeating-conic-gradient(#101315 0 25%, #f0efe9 0 50%);
+    background-size:16px 16px;background-position:0 0}
+  .concept{position:sticky;top:0;z-index:60;background:var(--banner);color:#f4f2ec;text-align:center;
+    font-size:.78rem;padding:9px 14px;font-weight:600}
+  .concept b{color:#fff}
+  /* header */
+  header.site{position:sticky;top:33px;z-index:50;background:#fff;border-bottom:2px solid var(--ink)}
+  .site-in{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:12px 20px;max-width:1140px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-height:44px}
+  .brand b{font-size:.98rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800}
+  .brandspan{width:6px;height:26px;background:var(--accent);display:inline-block}
+  .navlinks{display:flex;gap:24px;margin-left:auto;font-size:.78rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+  .navlinks a{color:var(--ink2);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+  .navlinks a:hover{color:var(--red)}
+  .navcall{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--ink);color:#fff;
+    text-decoration:none;font-weight:800;font-size:.85rem;letter-spacing:.06em;border-radius:2px}
+  @media(max-width:700px){
+    .navlinks{order:3;width:100%;gap:16px;justify-content:space-between;font-size:.7rem}
+    .navcall{margin-left:auto}
+  }
+  /* hero */
+  .hero{background:linear-gradient(160deg,#171c20 0%,#0d1113 60%,#141a1d 100%);color:#eceae5;position:relative;overflow:hidden}
+  .hero:before{content:"";position:absolute;right:-140px;top:-120px;width:520px;height:520px;border-radius:50%;
+    background:radial-gradient(circle,rgba(229,180,0,.22),transparent 68%)}
+  .hero-in{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:44px;padding:56px 0 60px}
+  @media(max-width:920px){.hero-in{grid-template-columns:1fr;gap:30px;padding:40px 0 44px}}
+  .hero h1{color:#fff}
+  .hero p.lede{color:#c8c6c0;max-width:56ch;font-size:1.05rem}
+  .hero .tag{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800;color:var(--accent);
+    margin:0 0 12px;display:flex;align-items:center;gap:12px}
+  .hero .tag:before{content:"";width:30px;height:3px;background:var(--accent)}
+  .hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:2px;
+    font-weight:800;font-size:.83rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+  .btn-a{background:var(--accent);color:#141414}
+  .btn-b{border:2px solid rgba(255,255,255,.5);color:#fff}
+  .pitboard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.2)}
+  .pitboard h3{margin:0;padding:14px 18px;background:var(--accent);color:#141414;font-size:.76rem;
+    letter-spacing:.2em;text-transform:uppercase}
+  .pitboard ul{list-style:none;margin:0;padding:6px 18px 16px}
+  .pitboard li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.16);font-weight:700;font-size:.95rem;color:#f0eee9;display:flex;gap:10px}
+  .pitboard li span{color:var(--accent);font-weight:800}
+  .pitboard li:last-child{border-bottom:0}
+  /* lanes */
+  section{padding:64px 0}
+  .lead{max-width:64ch;color:var(--muted)}
+  .lanes{list-style:none;margin:32px 0 0;padding:0;border-top:2px solid var(--ink)}
+  .lanes li{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:center;min-height:64px;
+    padding:12px 6px 12px 0;border-bottom:1px solid var(--line)}
+  .lanes li:nth-child(odd){background:#fbfaf7}
+  .lanes .n{font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--muted);
+    border-left:4px solid var(--accent);padding-left:14px}
+  .lanes .t{font-weight:750;text-transform:uppercase;letter-spacing:.05em;font-size:.92rem}
+  @media(max-width:640px){
+    .lanes li{grid-template-columns:44px 1fr;gap:12px}
+  }
+  /* shop */
+  .shop{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .shop-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;margin-top:30px}
+  @media(max-width:820px){.shop-grid{grid-template-columns:1fr}}
+  .bay{border-top:5px solid var(--ink);padding:24px 0 0}
+  .bay h3{text-transform:uppercase;letter-spacing:.1em;font-size:.9rem;color:var(--red)}
+  .bay p{color:var(--ink2)}
+  /* hours */
+  .hours-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+  @media(max-width:880px){.hours-in{grid-template-columns:1fr;gap:24px}}
+  table.sessions{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+  table.sessions caption{text-align:left;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
+    font-weight:800;color:var(--muted);padding:0 0 10px}
+  table.sessions th,table.sessions td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);font-size:.95rem}
+  table.sessions thead th{background:var(--ink);color:#fff;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase}
+  table.sessions tbody th{font-weight:750;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem}
+  table.sessions tr:last-child th,table.sessions tr:last-child td{border-bottom:0}
+  /* contact */
+  .contact{background:var(--ink);color:#e9e7e1}
+  .contact h2{color:#fff}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:30px}
+  @media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
+  .contact-card{border:1px solid rgba(255,255,255,.22);padding:24px}
+  .contact-card small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#a9a59d;
+    font-weight:800;margin-bottom:10px}
+  .contact-card a,.contact-card strong{color:#fff;font-weight:750;text-decoration:none;font-size:1.02rem}
+  .contact-card a{display:inline-flex;align-items:center;min-height:44px;word-break:break-word}
+  .contact-card a:hover{color:var(--accent)}
+  footer{background:#0a0c0e;color:#9d9a94;font-size:.85rem;padding:32px 0 96px}
+  .foot-in{display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between;align-items:center}
+  footer b{color:#e9e5de}
+  footer a{color:#e6cfa0;display:inline-flex;align-items:center;min-height:44px}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(10,12,14,.97);border-top:1px solid rgba(255,255,255,.16)}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--accent);
+    color:#141414;font-weight:800;text-decoration:none;border-radius:2px;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+  @media(max-width:760px){.callbar{display:block} footer{padding-bottom:104px}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Finish Line Auto Service</div>
+
+<header class="site">
+  <div class="site-in">
+    <a class="brand" href="#top"><span class="brandspan"></span><b>Finish Line Auto Service</b></a>
+    <nav class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#shop">The Shop</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="navcall" href="tel:5192540002">(519) 254-0002</a>
+  </div>
+  <div class="checker" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="tag">Windsor, Ontario</p>
+        <h1>Everything from basic maintenance to major car repair</h1>
+        <p class="lede">Oil change, brakes, tires, exhaust, electrical, air conditioning, engine swap and more — carried out at 92 Erie Street East in Windsor.</p>
+        <div class="btns">
+          <a class="btn btn-a" href="tel:5192540002">Call (519) 254-0002</a>
+          <a class="btn btn-b" href="#services">See the service lanes</a>
+        </div>
+      </div>
+      <aside class="pitboard">
+        <h3>In the bay</h3>
+        <ul>
+          <li><span>01</span> Basic maintenance</li>
+          <li><span>02</span> Major car repair</li>
+          <li><span>03</span> Diagnostics</li>
+          <li><span>04</span> Air conditioning</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="tag" style="font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--red);margin-bottom:12px">Services</p>
+      <h2>The work we do</h2>
+      <p class="lead">We do everything from basic maintenance to major car repair like oil change, brakes, tires, exhaust, electrical, air conditioning, engine swap and more.</p>
+      <ul class="lanes">
+        <li><span class="n">L1</span><span class="t">Oil change</span></li>
+        <li><span class="n">L2</span><span class="t">Brakes</span></li>
+        <li><span class="n">L3</span><span class="t">Tires</span></li>
+        <li><span class="n">L4</span><span class="t">Exhaust</span></li>
+        <li><span class="n">L5</span><span class="t">Electrical</span></li>
+        <li><span class="n">L6</span><span class="t">Air conditioning</span></li>
+        <li><span class="n">L7</span><span class="t">Engine swap</span></li>
+        <li><span class="n">L8</span><span class="t">Basic maintenance</span></li>
+      </ul>
+      <p class="lead" style="margin-top:22px">Also published by the shop: major car repair, and the diagnosis that comes with it — our equipment is regularly updated so we can quickly and accurately diagnose your vehicle.</p>
+    </div>
+  </section>
+
+  <section id="shop" class="shop">
+    <div class="wrap">
+      <h2>Inside the shop</h2>
+      <div class="shop-grid">
+        <div class="bay">
+          <h3>Mechanics</h3>
+          <p>The owner is a master mechanic with over 30 years of experience. Your vehicle will be in capable hands. We also have a female mechanic apprentice.</p>
+        </div>
+        <div class="bay">
+          <h3>Technology</h3>
+          <p>Our shop has the latest tools, equipment, and technology which is regularly updated so we can quickly and accurately diagnose your vehicle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hours">
+    <div class="wrap hours-in">
+      <div>
+        <h2>Hours of operation</h2>
+        <p class="lead">Call ahead, or stop in at the shop on Erie Street East. Saturday time is booked by appointment only.</p>
+      </div>
+      <table class="sessions">
+        <caption>Published shop hours</caption>
+        <thead>
+          <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Monday</th><td>8am &ndash; 6pm</td></tr>
+          <tr><th scope="row">Tuesday</th><td>8am &ndash; 6pm</td></tr>
+          <tr><th scope="row">Wednesday</th><td>8am &ndash; 6pm</td></tr>
+          <tr><th scope="row">Thursday</th><td>8am &ndash; 6pm</td></tr>
+          <tr><th scope="row">Friday</th><td>8am &ndash; 6pm</td></tr>
+          <tr><th scope="row">Saturday</th><td>8am &ndash; 3pm &middot; by appointment only</td></tr>
+          <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact the shop</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <small>Call us</small>
+          <a href="tel:5192540002">(519) 254-0002</a>
+        </div>
+        <div class="contact-card">
+          <small>Email us</small>
+          <a href="mailto:finishlinewindsor@gmail.com">finishlinewindsor@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <small>Visit us</small>
+          <strong>92 Erie Street East,<br>Windsor, ON</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><b>Finish Line Auto Service</b> &middot; 92 Erie Street East, Windsor, ON</span>
+    <span><a href="tel:5192540002">(519) 254-0002</a></span>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:5192540002">Call Finish Line Auto Service &mdash; (519) 254-0002</a></div>
+
+</body>
+</html>

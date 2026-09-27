@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woodham's Combustion Inc. &mdash; Heating Contractor, Kingsville, Ontario</title>
+<meta name="description" content="A concept page for Woodham's Combustion Inc., a heating contractor in Kingsville, Ontario.">
+<style>
+  :root{
+    --ink:#131812; --paper:#f6f5f0; --panel:#ffffff; --line:#dcdcd2;
+    --green:#20503a; --green-2:#33775a; --muted:#6a6f65; --wrap:880px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.72 Georgia,"Times New Roman",serif}
+  h1,h2,h3{margin:0 0 .55em;line-height:1.16}
+  h1{font-size:clamp(2rem,6vw,3.5rem);font-weight:400;letter-spacing:-.02em}
+  h2{font-size:clamp(1.2rem,2.6vw,1.55rem);font-weight:400;letter-spacing:-.01em}
+  h3{font-size:1rem;font-weight:700;font-family:"Segoe UI",system-ui,sans-serif}
+  p{margin:0 0 1em}
+  a{color:var(--green)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 26px}
+  .sans{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+  .kicker{font-family:"Segoe UI",system-ui,sans-serif;font-size:.68rem;letter-spacing:.26em;
+    text-transform:uppercase;font-weight:800;color:var(--green)}
+  .concept{position:sticky;top:0;z-index:80;background:#131812;color:#e6e8e0;
+    font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;text-align:center;
+    padding:9px 16px;font-weight:600}
+  .concept b{color:#fff}
+  /* single-column framing */
+  .frame{border-left:1px solid var(--line);border-right:1px solid var(--line);
+    max-width:var(--wrap);margin:0 auto;background:var(--paper)}
+  header.opening{padding:74px 0 40px;text-align:center;border-bottom:1px solid var(--line)}
+  header.opening .divider{width:64px;height:1px;background:var(--green);margin:0 auto 26px}
+  header.opening h1{margin-bottom:.35em}
+  header.opening .meta{font-family:"Segoe UI",system-ui,sans-serif;font-size:.8rem;
+    letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--muted)}
+  header.opening .meta em{font-style:normal;color:var(--green)}
+  /* record */
+  .record{padding:56px 0;border-bottom:1px solid var(--line)}
+  .record dl{display:grid;grid-template-columns:170px 1fr;gap:0 26px;margin:0}
+  @media(max-width:620px){.record dl{grid-template-columns:1fr}}
+  .record dt{font-family:"Segoe UI",system-ui,sans-serif;font-size:.72rem;letter-spacing:.16em;
+    text-transform:uppercase;font-weight:800;color:var(--muted);padding:16px 0;
+    border-top:1px solid var(--line)}
+  .record dd{margin:0;padding:16px 0;border-top:1px solid var(--line);font-size:1.06rem}
+  .record dd span{display:block;font-size:.86rem;color:var(--muted);font-family:"Segoe UI",system-ui,sans-serif;
+    margin-top:4px}
+  .record .closing dt,.record .closing dd{border-bottom:1px solid var(--line)}
+  /* honesty panel */
+  .honesty{background:var(--panel);border:1px solid var(--line);padding:38px 34px;margin:52px 0 0}
+  @media(max-width:560px){.honesty{padding:28px 22px}}
+  .honesty h2{margin-bottom:.5em}
+  .honesty .split{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:26px}
+  @media(max-width:700px){.honesty .split{grid-template-columns:1fr;gap:22px}}
+  .honesty ul{list-style:none;margin:0;padding:0;font-family:"Segoe UI",system-ui,sans-serif;
+    font-size:.94rem}
+  .honesty li{padding:9px 0 9px 26px;position:relative;border-bottom:1px solid var(--line)}
+  .honesty li:last-child{border-bottom:0}
+  .list-y li:before{content:"";position:absolute;left:0;top:17px;width:12px;height:2px;background:var(--green-2)}
+  .list-n li{color:var(--muted)}
+  .list-n li:before{content:"";position:absolute;left:0;top:17px;width:12px;height:2px;
+    background:var(--line)}
+  .honesty .col-h{font-family:"Segoe UI",system-ui,sans-serif;font-size:.68rem;letter-spacing:.2em;
+    text-transform:uppercase;font-weight:800;color:var(--green);margin-bottom:14px;display:block}
+  /* note */
+  .note{padding:52px 0 0}
+  .note blockquote{margin:0;border-left:3px solid var(--green);padding:4px 0 4px 24px;
+    font-size:1.12rem;color:#2f3a30}
+  /* steps */
+  .steps{padding:56px 0;border-top:1px solid var(--line);margin-top:56px}
+  .steps ol{list-style:none;counter-reset:s;margin:30px 0 0;padding:0}
+  .steps li{counter-increment:s;position:relative;padding:0 0 26px 46px}
+  .steps li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;
+    border:1px solid var(--green);color:var(--green);font-family:"Segoe UI",system-ui,sans-serif;
+    font-size:.78rem;font-weight:800;display:flex;align-items:center;justify-content:center;
+    border-radius:50%}
+  .steps li p{margin:0;color:#4a5348;font-size:.98rem}
+  .steps li h3{margin-bottom:.2em}
+  /* contact */
+  .contact{background:#131812;color:#ccd2c6;padding:62px 0}
+  .contact h2{color:#fff}
+  .contact .kicker{color:#8fc0a6}
+  .contact a{color:#a8d6bd}
+  .contact .rules{border-top:1px solid rgba(255,255,255,.18);margin-top:26px;padding-top:20px;
+    font-family:"Segoe UI",system-ui,sans-serif;font-size:.9rem;color:#a9b2a3}
+  footer{background:#0c100b;color:#7c8378;font-family:"Segoe UI",system-ui,sans-serif;
+    font-size:.82rem;padding:26px 0;text-align:center}
+  .noticebar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(12,16,11,.97);
+    border-top:1px solid rgba(255,255,255,.16);text-align:center}
+  .noticebar a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+    padding:0 26px;width:100%;max-width:440px;border:1px solid rgba(255,255,255,.45);
+    color:#eaf2e9;font-family:"Segoe UI",system-ui,sans-serif;font-weight:700;
+    text-decoration:none;font-size:.95rem}
+  @media(max-width:760px){.noticebar{display:block} footer{padding-bottom:112px}}
+
+  /* 44px tap targets for standalone phone/email links on small screens */
+  @media(max-width:900px){
+    a[href^="tel:"],a[href^="mailto:"]{display:inline-flex;align-items:center;
+      min-height:44px;padding:6px 0;line-height:1.35}
+    footer a{display:inline-flex;align-items:center;min-height:44px}
+    .rail a,.subnav a,.mast nav a,.bar nav a,.head nav a,.topbar .links a,
+    .nav-links a,.mast .bigphone a,.wordmark,.brand,a.mark,.mast .name{min-height:44px}
+  }
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Woodham's Combustion Inc.</div>
+
+<div class="frame">
+<header class="opening">
+  <div class="divider" aria-hidden="true"></div>
+  <h1>Woodham's Combustion Inc.</h1>
+  <p class="meta">Heating &middot; <em>Kingsville, Ontario</em></p>
+</header>
+
+<main>
+  <section class="record wrap">
+    <p class="kicker">The record</p>
+    <h2>What is confirmed</h2>
+    <dl>
+      <dt>Business</dt>
+      <dd>Woodham's Combustion Inc.</dd>
+      <dt>Trade</dt>
+      <dd>Heating</dd>
+      <dt>Located in</dt>
+      <dd>Kingsville, Ontario <span>Essex County</span></dd>
+      <dt class="closing">Own website</dt>
+      <dd class="closing" style="border-bottom:1px solid var(--line)">None found</dd>
+    </dl>
+
+    <div class="honesty">
+      <p class="kicker">How this concept was built</p>
+      <h2>This page is deliberately short</h2>
+      <p>Woodham's Combustion Inc. does not have a website of its own online, so there is no published source for services, hours, history or contact details. Rather than fill a page with details that might be wrong, this concept carries only what is publicly confirmed about the business: its name, its trade, and the town it works from.</p>
+      <div class="split">
+        <div>
+          <span class="col-h">Confirmed and used</span>
+          <ul class="list-y">
+            <li>Business name</li>
+            <li>Trade: heating</li>
+            <li>Town: Kingsville, Ontario</li>
+          </ul>
+        </div>
+        <div>
+          <span class="col-h">Not published, so not shown</span>
+          <ul class="list-n">
+            <li>Telephone number</li>
+            <li>Email address</li>
+            <li>Street address</li>
+            <li>Service list</li>
+            <li>Business hours</li>
+            <li>Years in business</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <blockquote>Everything above can be replaced with your own words &mdash; your services, your service area, your hours, your phone number, and the jobs you want more of.</blockquote>
+    </div>
+  </section>
+
+  <section class="steps wrap">
+    <p class="kicker">Next</p>
+    <h2>How this becomes the real site</h2>
+    <ol>
+      <li>
+        <h3>You send the details</h3>
+        <p>Your phone number, email, service area, the work you take on, and anything you want customers to know.</p>
+      </li>
+      <li>
+        <h3>The page is rebuilt around them</h3>
+        <p>Same structure and standard of design as this concept, filled with your own confirmed information in place of the placeholders.</p>
+      </li>
+      <li>
+        <h3>You review it before anything goes live</h3>
+        <p>Nothing is published until you have read it and agreed to it.</p>
+      </li>
+    </ol>
+  </section>
+</main>
+</div>
+
+<section class="contact">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2>Reach us through the email that brought you here</h2>
+    <p style="max-width:60ch">A telephone number and email address are intentionally not displayed on this concept page, because none could be confirmed from a source published by Woodham's Combustion Inc. itself. Reply to the message that linked you to this page and we will use your details directly.</p>
+    <p class="rules">No phone number, email address, street address, service list, hours or history has been invented or copied from a third-party directory for this page.</p>
+  </div>
+</section>
+
+<footer>
+  <span>Woodham's Combustion Inc. &middot; Heating &middot; Kingsville, Ontario</span>
+</footer>
+
+<div class="noticebar"><a href="#contact">Contact details &mdash; reply to the email</a></div>
+
+</body>
+</html>

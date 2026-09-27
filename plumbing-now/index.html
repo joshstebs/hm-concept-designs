@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plumbing Now | Emergency Plumbing in Amherstburg, Windsor &amp; Essex County</title>
+<meta name="description" content="Plumbing Now offers professional plumbing in Amherstburg, Windsor and Essex County — guaranteed same-day service for emergency calls and same or next-day service for service calls.">
+<style>
+  :root{
+    --navy:#0b2545; --navy2:#10375c; --amber:#f0a713; --amber-d:#c9860a;
+    --ink:#16202b; --ink2:#55636f; --paper:#f4f6f8; --white:#fff; --line:#dde3e9; --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.65 "Segoe UI",Roboto,system-ui,-apple-system,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{margin:0 0 .5em;line-height:1.18;letter-spacing:-.015em}
+  h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800}
+  h2{font-size:clamp(1.4rem,3.1vw,2rem);font-weight:750}
+  h3{font-size:1.08rem;font-weight:700}
+  p{margin:0 0 1em}
+  a{color:var(--navy2)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+  .eyebrow{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--amber-d);margin:0 0 14px}
+
+  .concept{position:sticky;top:0;z-index:60;background:var(--navy);color:#dbe6f0;
+    font-size:.78rem;text-align:center;padding:10px 16px;font-weight:600}
+  .concept b{color:#fff}
+
+  /* ---- sticky utility header ---- */
+  header.bar{position:sticky;top:33px;z-index:55;background:rgba(255,255,255,.96);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar-in{display:flex;align-items:center;gap:24px;padding:12px 22px;max-width:var(--wrap);margin:0 auto}
+  .brand{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.98rem;
+    color:var(--navy);text-decoration:none;display:flex;align-items:center;gap:10px}
+  .brand i{width:10px;height:26px;background:var(--amber);display:inline-block;border-radius:2px}
+  .bar nav{margin-left:auto;display:flex;gap:22px;font-size:.86rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+  .bar nav a{color:var(--ink2);text-decoration:none;padding:8px 0}
+  .bar nav a:hover{color:var(--navy)}
+  .bar .call{background:var(--navy);color:#fff;padding:12px 18px;border-radius:4px;
+    text-decoration:none;font-weight:800;font-size:.92rem;white-space:nowrap}
+  @media(max-width:900px){.bar nav{display:none}}
+
+  .voicemail{background:var(--amber);color:#2b1d00;font-size:.85rem;font-weight:700;
+    padding:9px 22px;text-align:center}
+
+  /* ---- hero: split with call card ---- */
+  .hero{background:
+      radial-gradient(900px 420px at 92% 0%, rgba(240,167,19,.22), transparent 60%),
+      linear-gradient(160deg,#0a1f3a,#10375c 62%,#0c2c4c);
+    color:#fff;padding:56px 0 62px}
+  .hero-in{display:grid;grid-template-columns:1.12fr .88fr;gap:46px;align-items:start}
+  @media(max-width:900px){.hero-in{grid-template-columns:1fr;gap:32px}}
+  .hero h1{color:#fff;max-width:19ch}
+  .hero .lede{color:#c9dbec;max-width:52ch;font-size:1.04rem}
+  .hero .btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 24px;
+    border-radius:4px;font-weight:800;text-decoration:none;font-size:.96rem}
+  .btn-amber{background:var(--amber);color:#2b1d00}
+  .btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+  .callcard{background:var(--white);color:var(--ink);border-radius:6px;padding:28px;
+    box-shadow:0 26px 60px rgba(3,12,24,.35)}
+  .callcard .tag{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--amber-d)}
+  .callcard .big{display:block;font-size:clamp(1.6rem,4vw,2.1rem);font-weight:800;color:var(--navy);
+    text-decoration:none;margin:8px 0 2px;letter-spacing:-.01em}
+  .callcard p{font-size:.9rem;color:var(--ink2);margin:0}
+  .callcard ul{list-style:none;margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--line);
+    font-size:.9rem;font-weight:600}
+  .callcard ul li{padding:5px 0}
+
+  /* ---- five service tiles ---- */
+  section{padding:66px 0}
+  .lead{max-width:66ch;color:var(--ink2)}
+  .tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:34px}
+  @media(max-width:1000px){.tiles{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.tiles{grid-template-columns:1fr}}
+  .tiles article{background:var(--white);border:1px solid var(--line);border-radius:6px;
+    padding:26px 20px 24px;position:relative;overflow:hidden}
+  .tiles article:before{content:attr(data-n);position:absolute;top:-14px;right:8px;font-size:3.4rem;
+    font-weight:800;color:#eef2f6;line-height:1;z-index:0}
+  .tiles article > *{position:relative;z-index:1}
+  .tiles h3{margin-bottom:.35em}
+  .tiles p{font-size:.88rem;color:var(--ink2);margin:0}
+
+  /* ---- dark promises ---- */
+  .promises{background:var(--navy);color:#dbe6f0;padding:64px 0}
+  .promises h2{color:#fff}
+  .promises .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:34px}
+  @media(max-width:900px){.promises .grid{grid-template-columns:1fr}}
+  .promises .grid > div{border-top:3px solid var(--amber);padding-top:20px}
+  .promises h3{color:#fff;font-size:1.2rem}
+  .promises p{color:#b9cde2;font-size:.94rem;margin:0}
+
+  /* ---- owner band ---- */
+  .owner{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .owner-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+  @media(max-width:900px){.owner-in{grid-template-columns:1fr;gap:26px}}
+  .owner .figure{background:linear-gradient(150deg,#10375c,#0a1f3a);color:#fff;border-radius:6px;
+    padding:34px 30px}
+  .owner .figure b{display:block;font-size:2.1rem;font-weight:800;line-height:1.1}
+  .owner .figure span{color:#b9cde2;font-size:.9rem;font-weight:600}
+  .quote-line{border-left:3px solid var(--amber);padding-left:22px;font-size:1.06rem}
+
+  /* ---- service area grid ---- */
+  .areas{background:var(--navy2);color:#fff;padding:64px 0}
+  .areas h2{color:#fff}
+  .areas p{color:#c3d6e8}
+  .towns{list-style:none;margin:32px 0 0;padding:0;display:grid;
+    grid-template-columns:repeat(4,1fr);gap:0}
+  .towns li{padding:14px 18px 14px 0;border-bottom:1px solid rgba(255,255,255,.16);
+    font-weight:600;font-size:.94rem}
+  @media(max-width:900px){.towns{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:460px){.towns{grid-template-columns:1fr}}
+
+  /* ---- contact ---- */
+  .contact{background:var(--paper)}
+  .contact-in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:30px}
+  .contact-in a, .contact-in p{overflow-wrap:anywhere}
+  @media(max-width:820px){.contact-in{grid-template-columns:1fr}}
+  .contact-in div{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:26px}
+  .contact-in h3{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
+  .contact-in a{font-weight:700;text-decoration:none;color:var(--navy)}
+
+  footer{background:#07182e;color:#9fb4c9;font-size:.86rem;padding:28px 0 100px}
+  footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+  footer a{color:var(--amber);text-decoration:none}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(7,24,46,.97);
+    border-top:1px solid rgba(255,255,255,.14)}
+  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;
+    background:var(--amber);color:#2b1d00;font-weight:800;text-decoration:none;border-radius:4px;font-size:1.02rem}
+  @media(max-width:760px){.callbar{display:block} footer{padding-bottom:112px}}
+  /* comfortable tap targets for standalone links */
+  .callcard .big{padding:9px 0}
+  .bar nav a{padding:12px 0}
+  .brand{padding:9px 0}
+  @media(max-width:420px){.bar-in{flex-wrap:wrap}
+    .bar .call{width:100%;text-align:center;margin-left:0;margin-top:4px}}
+  .contact-in a{display:inline-block;padding:12px 0}
+  footer a{display:inline-block;padding:12px 0}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Plumbing Now</div>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top"><i></i>Plumbing Now</a>
+    <nav aria-label="Sections">
+      <a href="#services">Plumbing Services</a>
+      <a href="#area">Service Area</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+    <a class="call" href="tel:5199729876">519-972-9876</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="voicemail">Plumbing Now does not believe in voice mail — all phone calls are answered by a real person.</div>
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">Emergency plumbing in Windsor and Essex County</p>
+        <h1>We service all your plumbing needs.</h1>
+        <p class="lede">Plumbing Now offers professional plumbing in Amherstburg, Windsor and Essex County. Our professional plumbers offer guaranteed, same-day service for all emergency calls and same or next-day service for all service calls.</p>
+        <div class="btnrow">
+          <a class="btn btn-amber" href="tel:5199729876">Call 519-972-9876</a>
+          <a class="btn btn-ghost" href="#services">Plumbing services</a>
+        </div>
+      </div>
+      <aside class="callcard">
+        <span class="tag">Call us</span>
+        <a class="big" href="tel:5199729876">519-972-9876</a>
+        <p>Every call is answered by a real person.</p>
+        <ul>
+          <li>Same-day emergency service</li>
+          <li>Same or next-day service calls</li>
+          <li>Serving all of Amherstburg, Windsor &amp; Essex County</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services" class="wrap">
+    <p class="eyebrow">Plumbing services</p>
+    <h2>Around the home, and under it</h2>
+    <p class="lead">From the bathroom and kitchen to the laundry room, basement and drains — Plumbing Now handles plumbing work in homes and businesses across Amherstburg, Windsor and Essex County.</p>
+    <div class="tiles">
+      <article data-n="01">
+        <h3>Bathroom</h3>
+        <p>Plumbing work for the busiest room in the house.</p>
+      </article>
+      <article data-n="02">
+        <h3>Kitchen</h3>
+        <p>Kitchen plumbing handled by professional plumbers.</p>
+      </article>
+      <article data-n="03">
+        <h3>Laundry Room</h3>
+        <p>Laundry room plumbing, from supply to drain.</p>
+      </article>
+      <article data-n="04">
+        <h3>Basement</h3>
+        <p>Basement plumbing work, including fixtures and drains.</p>
+      </article>
+      <article data-n="05">
+        <h3>Drain Cleaning</h3>
+        <p>Drain cleaning for clogged and slow-moving drains.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="promises">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--amber)">How we work</p>
+      <h2>Straight answers, straight work</h2>
+      <div class="grid">
+        <div>
+          <h3>No hidden costs</h3>
+          <p>You will always have the price in writing before the work begins, and every technician carries a straight-forward price guide so you are charged the same price for the same job.</p>
+        </div>
+        <div>
+          <h3>100% satisfaction guaranteed</h3>
+          <p>If you are not satisfied with our workmanship or service, we will fix it again or it&rsquo;s free. Customer service is our No. 1 focus.</p>
+        </div>
+        <div>
+          <h3>Answered by a real person</h3>
+          <p>Plumbing Now does not believe in voice mail. Our professional plumbers offer guaranteed, same-day service for all emergency calls.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="owner">
+    <div class="wrap" style="padding-top:66px;padding-bottom:66px">
+      <div class="owner-in">
+        <div class="figure">
+          <b>Nearly 80%</b>
+          <span>of our business is from repeat clients and referrals</span>
+        </div>
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2>Trained by a master plumber</h2>
+          <p class="lead">All of our Windsor and Essex County plumbers are specially trained by a master plumber, Mark Beaudoin, the owner and operator of Plumbing Now.</p>
+          <p class="quote-line">At Plumbing Now we also believe in giving back to the community by sponsoring children&rsquo;s sports teams and community events. We are an active member of Amherstburg chambers of commerce.</p>
+          <p class="lead">As a customer-focused business, we enjoy saving you money and invite you to learn more about our Diamond Club.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="area" class="areas">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--amber)">Service area</p>
+      <h2>Plumbing Now serves all of Amherstburg, Windsor &amp; Essex County</h2>
+      <ul class="towns">
+        <li>Amherstburg</li>
+        <li>Belle River</li>
+        <li>Comber</li>
+        <li>Cottam</li>
+        <li>Emeryville</li>
+        <li>Essex</li>
+        <li>Lakeshore</li>
+        <li>LaSalle</li>
+        <li>River Canard</li>
+        <li>St. Clair Beach</li>
+        <li>Tecumseh</li>
+        <li>Windsor</li>
+        <li>Woodslee</li>
+        <li>Kingsville</li>
+        <li>Leamington</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact us</p>
+      <h2>Need your plumbing issue resolved now?</h2>
+      <p class="lead">Contact Plumbing Now and get your daily routine back to normal.</p>
+      <div class="contact-in">
+        <div>
+          <h3>Phone</h3>
+          <p><a href="tel:5199729876">519-972-9876</a></p>
+          <p style="margin:0;color:var(--ink2);font-size:.9rem">All phone calls are answered by a real person.</p>
+        </div>
+        <div>
+          <h3>Email</h3>
+          <p><a href="mailto:service@plumbingnow.com">service@plumbingnow.com</a></p>
+        </div>
+        <div>
+          <h3>Address</h3>
+          <p style="margin:0;color:var(--ink);font-weight:600">441 Lowes Side Rd,<br>Amherstburg, ON N9V 2Y8</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Plumbing Now — Professional plumbing in Amherstburg, Windsor &amp; Essex County</span>
+    <a href="tel:5199729876">519-972-9876</a>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:5199729876">Call Plumbing Now — 519-972-9876</a></div>
+
+</body>
+</html>

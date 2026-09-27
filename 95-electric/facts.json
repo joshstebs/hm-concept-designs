@@ -1,0 +1,51 @@
+{
+  "slug": "95-electric",
+  "business": "95 Electric Inc.",
+  "source": "http://www.95electric.com/",
+  "facts_used": [
+    "Name: 95 Electric Inc. (TITLE: 95 Electric Inc. | Residential Electrician in Windsor and Essex County)",
+    "Trade: residential electrician; 'Residential and commercial'",
+    "Service area: 'Windsor and Essex County' / 'Local Windsor and Essex County'",
+    "Phone (published, tel: link in source): 519-350-7907",
+    "Email (published): caleb@95electric.com",
+    "Licence as published: '95 Electric Inc. ECRA/ESA Licence 7016463'",
+    "Tagline as published: 'Do it right. Explain it clearly. Leave it clean.'",
+    "Positioning: 'Friendly, reliable electrical service for homeowners across Windsor and Essex County.'",
+    "Trust line as published: 'Licensed and insured'",
+    "Standard block: 'Quality first Work that prioritizes safety and doing the job properly.' / 'Straight answers Clear explanations so you understand the work and your options.' / 'Respectful service Professional, approachable and careful in your home or business.' / 'Local expertise We understand the electrical challenges commonly found in Windsor and Essex County homes, including everything from modern electrical systems to the unique wiring found in older homes.'",
+    "Standard intro: 'Our customers repeatedly mention the same things: professionalism, punctuality, transparency, thoughtful explanations and confidence that the work was done properly.'",
+    "Services heading: 'Windsor and Essex County Electrical Services' / 'Quality Electrical Work From Start to Finish' / 'From a flickering light to a full home rewire, our electricians bring the same care and attention to every job.'",
+    "Service 01 Panel Upgrades: 'Safe panel replacements, 200A service upgrades and electrical system improvements.'",
+    "Service 02 Residential Wiring: 'Residential electrician services for repairs, renovations, additions and full home rewiring throughout Windsor and Essex County.'",
+    "Service 03 Commercial Installations: 'Dependable lighting, repairs and electrical installations for local businesses and offices.'",
+    "Service 04 Lighting and Fixtures: 'Pot lights, kitchen lighting, ceiling fans, switches, receptacles and fixtures.'",
+    "Service 05 EV Charger Installations: 'Professional installation with the correct electrical setup for your home and vehicle.'",
+    "Service 06 Troubleshooting: 'Clear answers and safe solutions for flickering lights, breakers, faulty wiring and other concerns in Windsor and Essex County homes.'",
+    "Process step 1: 'Call or Submit - Tell us what is going on. A quick call or the quote form below gets things started.'",
+    "Process step 2 (fee amount deliberately omitted): 'We first review the details and photos you submit. Digital quotes are free.' / 'If an on-site assessment is needed, we will confirm ... with you before scheduling.'",
+    "Process step 3: 'Your electrician arrives on time, treats your space with care and keeps you informed throughout the project.'",
+    "Process step 4: 'We test everything with you and answer your questions before we call the job complete.'",
+    "Reputation line as published by the business on its own site: '100+ 5 star reviews on Google'",
+    "Safety line as published: 'If something is smoking, sizzling, hot or smells like it is burning, call us directly instead of waiting for an online reply. Call 519-350-7907'",
+    "Photo guidance as published: 'Show us what you are seeing ... Wide shots help us understand the whole area, and close photos help us see the electrical panel, fixture or issue.'"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Masthead nav (wordmark, section links, tap-to-call number)",
+    "Hero: three-statement manifesto (Do it right / Explain it clearly / Leave it clean) with call and email CTAs",
+    "The 95 Electric Inc. standard: four-column promise grid",
+    "Services: numbered editorial index rows 01-06",
+    "What to Expect: four-step process band",
+    "Reputation strip citing their own published Google review line",
+    "Contact: phone, email, service area, ECRA/ESA licence, published safety warning",
+    "Footer + sticky mobile call bar"
+  ],
+  "structural_device": "Editorial manifesto: oversized three-line stacked headline divided by hairline rules, then services presented as a numbered index list (01-06) with number / service name / description in three columns, and the process as a dotted four-node timeline on a dark band.",
+  "thin_source": false,
+  "invented": "none",
+  "omitted": [
+    "On-site assessment fee of 95 dollars plus HST - removed because the concept pages carry no pricing",
+    "Testimonial section - their site shows no review text in the scrape, only the aggregate Google line, so no quotes were written",
+    "Team page, Instagram and Facebook links and the quote form - not reproducible in a single static page"
+  ]
+}

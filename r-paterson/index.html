@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R. Paterson Electric — Electrical Contractor | Concept Page</title>
+<meta name="description" content="A concept single-page website for R. Paterson Electric, electrical contractor.">
+<style>
+  :root{
+    --ink:#111417; --slate:#1b2026; --slate2:#232a31; --paper:#eef0f2;
+    --copper:#b9762f; --copper2:#e0a463; --line:#d3d7db; --muted:#636a72;
+    --rail:296px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16.5px/1.68 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3{line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
+  p{margin:0 0 1em}
+  a{color:var(--copper)}
+
+  .concept{position:sticky;top:0;z-index:90;background:#000;color:#e6c9a5;
+    font-size:.78rem;font-weight:600;text-align:center;padding:10px 16px}
+  .concept b{color:#fff}
+
+  /* split shell: fixed left rail + scrolling right column */
+  .shell{display:grid;grid-template-columns:var(--rail) 1fr;min-height:100vh}
+  .rail{background:var(--slate);color:#dfe4e8;position:sticky;top:33px;align-self:start;
+    height:calc(100vh - 33px);display:flex;align-items:center;gap:26px;padding:34px 22px;
+    border-right:1px solid #0a0d10;overflow:hidden}
+  .rail:after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;
+    background:linear-gradient(90deg,var(--copper),transparent 78%)}
+  .rail .vname{margin:0;writing-mode:vertical-rl;transform:rotate(180deg);
+    font-size:clamp(1.5rem,2.4vw,2.15rem);font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+  .rail .vmeta{margin:0;writing-mode:vertical-rl;transform:rotate(180deg);
+    font-size:.7rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--copper2)}
+  .col{padding:64px 46px 72px;max-width:840px}
+
+  .lede-top{font-size:.72rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--copper)}
+  h1{font-size:clamp(2rem,5.4vw,3.3rem);font-weight:850;margin-top:14px;max-width:22ch}
+  .sub{font-size:1.06rem;color:var(--muted);max-width:52ch}
+
+  /* numbered blocks with rule lines */
+  .block{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:30px 0;
+    border-top:1px solid var(--line)}
+  .block:last-of-type{border-bottom:1px solid var(--line)}
+  .num{font-size:.92rem;font-weight:900;color:var(--copper);letter-spacing:.04em;padding-top:4px}
+  .block h2{font-size:clamp(1.25rem,2.6vw,1.6rem);font-weight:800}
+  .block p{color:var(--slate2);max-width:62ch}
+  .block ul{list-style:none;margin:6px 0 0;padding:0;max-width:60ch}
+  .block ul li{padding:11px 0 11px 24px;border-bottom:1px dashed var(--line);position:relative;font-size:.97rem}
+  .block ul li:before{content:"—";position:absolute;left:0;color:var(--copper)}
+  .block ul li:last-child{border-bottom:0}
+  .flag{border-left:3px solid var(--copper);background:#fff;padding:16px 18px;
+    font-size:.95rem;color:var(--slate);max-width:64ch}
+
+  footer{background:var(--slate);color:#a7aeb5;font-size:.82rem;padding:0}
+  .shell-end{grid-column:1 / -1}
+  .foot-in{max-width:840px;padding:26px 46px;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+  .foot-in b{color:#e6c9a5;letter-spacing:.12em;text-transform:uppercase;font-size:.74rem}
+
+  @media(max-width:860px){
+    .shell{grid-template-columns:1fr}
+    .rail{position:static;height:auto;align-items:flex-start;padding:30px 22px;
+      border-right:0;border-bottom:5px solid var(--copper)}
+    .rail .vname,.rail .vmeta{writing-mode:horizontal-tb;transform:none}
+    .rail{flex-direction:column;gap:8px}
+    .col{padding:44px 22px 56px}
+    .block{grid-template-columns:1fr;gap:6px}
+    .num{padding-top:0}
+    .foot-in{padding:24px 22px}
+  }
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for R. Paterson Electric</div>
+
+<div class="shell">
+  <aside class="rail">
+    <p class="vname">R. Paterson Electric</p>
+    <p class="vmeta">Electrical contractor</p>
+  </aside>
+
+  <main class="col" id="top">
+    <p class="lede-top">Concept page</p>
+    <h1>A page built from your name and your trade — nothing else.</h1>
+    <p class="sub">This design starts where the confirmed facts stop. What follows is what we could verify about R. Paterson Electric, and what we are deliberately leaving blank until you fill it in.</p>
+
+    <div class="block" id="onfile">
+      <div class="num">01</div>
+      <div>
+        <h2>On file</h2>
+        <p><strong>R. Paterson Electric</strong> — electrical contractor.</p>
+        <p>No phone number, no email address, no street address, no service list and no company history appear anywhere on this page, because none of them could be confirmed from your own business. Anything we could not confirm was left out rather than filled in.</p>
+      </div>
+    </div>
+
+    <div class="block" id="page">
+      <div class="num">02</div>
+      <div>
+        <h2>Blank on purpose</h2>
+        <div class="flag">Every claim a customer reads here should be your claim — your services, your area, your words.</div>
+      </div>
+    </div>
+
+    <div class="block" id="build">
+      <div class="num">03</div>
+      <div>
+        <h2>What goes in</h2>
+        <ul>
+          <li>The services you take on, described in your own words</li>
+          <li>The towns and neighbourhoods you cover</li>
+          <li>Your phone number, wired as tap-to-call</li>
+          <li>Your email, wired as tap-to-email</li>
+          <li>Photos from jobs you have finished</li>
+          <li>The story of the business and how you work on site</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="block" id="next">
+      <div class="num">04</div>
+      <div>
+        <h2>Next step</h2>
+        <p>Reply to the email that brought you to this link with the details you want shown. They go into this layout and the page comes back to you, ready to put in front of customers.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="shell-end">
+    <div class="foot-in">
+      <b>R. Paterson Electric</b>
+      <span>Electrical contractor — concept page</span>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>

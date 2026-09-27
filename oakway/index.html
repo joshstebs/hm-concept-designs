@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oakway Automotive — Automotive Mechanical Services in Leamington, ON</title>
+<meta name="description" content="Oakway Automotive is an automotive repair shop in Leamington, Ontario, providing vehicle maintenance and repair services for all makes and models, with 40 years of excellence and quality.">
+<style>
+  :root{
+    --cream:#faf6ef; --paper:#fffdf8; --ink:#16202f; --navy:#1b2b44; --oak:#a3733f;
+    --rule:#e0d7c6; --muted:#61646b; --banner:#141c29;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font:17px/1.72 Georgia,"Iowan Old Style","Times New Roman",serif}
+  h1,h2,h3{margin:0 0 .6em;font-weight:400;line-height:1.16}
+  h1{font-size:clamp(2.1rem,6vw,3.6rem);letter-spacing:-.015em}
+  h2{font-size:clamp(1.5rem,3.8vw,2.3rem)}
+  h3{font-size:1.14rem;font-weight:700;font-family:"Segoe UI",system-ui,sans-serif;letter-spacing:.02em}
+  p{margin:0 0 1.1em}
+  a{color:var(--oak)}
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px;text-align:center}
+  .orn{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 26px;color:var(--oak)}
+  .orn:before,.orn:after{content:"";height:1px;width:64px;background:var(--rule)}
+  .orn span{width:9px;height:9px;background:var(--oak);transform:rotate(45deg);display:inline-block}
+  .label{font-family:"Segoe UI",system-ui,sans-serif;font-size:.71rem;letter-spacing:.28em;
+    text-transform:uppercase;font-weight:800;color:var(--oak);margin:0 0 16px}
+  .concept{position:sticky;top:0;z-index:60;background:var(--banner);color:#efe7d8;text-align:center;
+    font-family:"Segoe UI",system-ui,sans-serif;font-size:.78rem;padding:9px 14px;font-weight:600}
+  .concept b{color:#fff}
+  /* masthead */
+  header.mast{position:sticky;top:33px;z-index:50;background:rgba(250,246,239,.96);
+    border-bottom:1px solid var(--rule);backdrop-filter:blur(6px)}
+  .mast-in{padding:18px 22px 0;max-width:920px;margin:0 auto;text-align:center}
+  .mast a.brand{display:inline-block;text-decoration:none;color:var(--ink);min-height:44px}
+  .mast .brand b{display:block;font-size:1.32rem;letter-spacing:.22em;text-transform:uppercase;
+    font-family:"Segoe UI",system-ui,sans-serif;font-weight:700}
+  .mast .brand em{display:block;font-style:normal;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--muted);font-family:"Segoe UI",system-ui,sans-serif;font-weight:700;margin-top:6px}
+  nav.mast-nav{display:flex;justify-content:center;gap:26px;padding:12px 0 12px;
+    font-family:"Segoe UI",system-ui,sans-serif;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+  nav.mast-nav a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+  nav.mast-nav a:hover{color:var(--oak)}
+  @media(max-width:560px){nav.mast-nav{gap:14px;font-size:.66rem;letter-spacing:.14em}}
+  /* hero */
+  .hero{padding:74px 0 68px;background:
+      radial-gradient(720px 240px at 50% -60px,rgba(163,115,63,.14),transparent 70%),
+      var(--cream)}
+  .hero .lede{font-size:1.16rem;color:#3c4149;max-width:56ch;margin:0 auto 1.4em}
+  .rule-wide{display:block;width:100%;height:1px;background:var(--rule);margin:0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;
+    font-family:"Segoe UI",system-ui,sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.18em;
+    text-transform:uppercase;text-decoration:none;background:var(--navy);color:#fff;border:1px solid var(--navy)}
+  .btn:hover{background:#22395a}
+  /* principle */
+  .principle{background:var(--navy);color:#eee6d7}
+  .principle .wrap{padding-top:70px;padding-bottom:70px}
+  .principle h2{color:#fff}
+  .principle .orn{color:#d8ab74}
+  .principle .orn:before,.principle .orn:after{background:rgba(255,255,255,.28)}
+  .principle .orn span{background:#d8ab74}
+  .principle p.big{font-size:clamp(1.1rem,2.6vw,1.42rem);line-height:1.68;color:#f3ecdf;max-width:60ch;margin:0 auto}
+  /* services */
+  section{padding:68px 0}
+  .list-2{list-style:none;margin:36px auto 0;padding:0;display:grid;grid-template-columns:1fr 1fr;
+    gap:0 48px;border-top:1px solid var(--rule);max-width:820px;text-align:left}
+  @media(max-width:680px){.list-2{grid-template-columns:1fr;gap:0}}
+  .list-2 li{display:flex;gap:16px;align-items:baseline;padding:18px 4px;border-bottom:1px solid var(--rule);
+    min-height:56px}
+  .list-2 b{font-family:"Segoe UI",system-ui,sans-serif;font-size:.72rem;letter-spacing:.16em;color:var(--oak)}
+  .list-2 span{font-size:1.05rem}
+  .after{max-width:62ch;margin:30px auto 0;color:#3c4149}
+  /* booking */
+  .booking{background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  /* appointment */
+  .appointment{background:linear-gradient(180deg,#faf6ef,#f2ebdd)}
+  .appointment .facts{list-style:none;margin:34px auto 0;padding:0;max-width:640px;border-top:1px solid var(--rule);
+    text-align:left}
+  .appointment .facts li{padding:16px 2px;border-bottom:1px solid var(--rule)}
+  .appointment .facts small{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-size:.68rem;
+    letter-spacing:.2em;text-transform:uppercase;color:var(--oak);font-weight:800;margin-bottom:4px}
+  footer{background:var(--banner);color:#b9b2a5;font-family:"Segoe UI",system-ui,sans-serif;font-size:.84rem;
+    padding:34px 0 96px;text-align:center}
+  footer .wrap{max-width:760px}
+  footer b{display:block;color:#f0e9dc;letter-spacing:.2em;text-transform:uppercase;font-size:.76rem;margin-bottom:10px}
+  .actionbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(20,28,41,.97);border-top:1px solid rgba(255,255,255,.16)}
+  .actionbar a{display:flex;align-items:center;justify-content:center;min-height:48px;background:#d8ab74;color:#16202f;
+    font-family:"Segoe UI",system-ui,sans-serif;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    font-size:.8rem;text-decoration:none}
+  @media(max-width:760px){.actionbar{display:block} footer{padding-bottom:104px}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Oakway Automotive</div>
+
+<header class="mast">
+  <div class="mast-in">
+    <a class="brand" href="#top">
+      <b>Oakway Automotive</b>
+      <em>Leamington, Ontario</em>
+    </a>
+  </div>
+  <nav class="mast-nav">
+    <a href="#principle">The Oakway Principle</a>
+    <a href="#services">Services</a>
+    <a href="#booking">Booking</a>
+    <a href="#appointment">Appointment</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="label">40 years of excellence and quality</p>
+      <h1>Automotive mechanical services for all makes and models</h1>
+      <p class="lede">We're an automotive repair shop located in Leamington, Ontario, Canada, which provides vehicle maintenance and repair services for all makes and models.</p>
+      <a class="btn" href="#appointment">Request appointment</a>
+    </div>
+  </section>
+  <span class="rule-wide"></span>
+
+  <section class="principle" id="principle">
+    <div class="wrap">
+      <div class="orn" aria-hidden="true"><span></span></div>
+      <p class="label" style="color:#d8ab74">The Oakway Principle</p>
+      <h2>Peace of mind, not stress</h2>
+      <p class="big">Oakway is committed to giving you peace of mind, by taking the stress and fear out of proper auto repair services to give you the safest, most dependable transportation.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="label">What we do</p>
+      <h2>So good, your car will want more</h2>
+      <p class="after" style="margin-top:0">From regular inspections, tune ups, and manufacturer recommended maintenance, we will keep your car running as it was intended to. Our in depth inspections detect and prevent most catastrophic failures.</p>
+      <ul class="list-2">
+        <li><b>I</b><span>Vehicle maintenance</span></li>
+        <li><b>II</b><span>Repairs for all makes and models</span></li>
+        <li><b>III</b><span>Regular inspections</span></li>
+        <li><b>IV</b><span>Tune ups</span></li>
+        <li><b>V</b><span>Manufacturer recommended maintenance</span></li>
+        <li><b>VI</b><span>In depth inspections</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="booking" id="booking">
+    <div class="wrap">
+      <div class="orn" aria-hidden="true"><span></span></div>
+      <p class="label">Scheduling</p>
+      <h2>We'll make scheduling easy</h2>
+      <p class="after" style="margin-top:0">We've made booking an appointment easier than ever. With our online booking service, you'll be in for service in no time.</p>
+    </div>
+  </section>
+
+  <section class="appointment" id="appointment">
+    <div class="wrap">
+      <p class="label">Ready for service?</p>
+      <h2>Request appointment</h2>
+      <ul class="facts">
+        <li><small>Business</small>Oakway Automotive</li>
+        <li><small>Trade</small>Automotive repair &mdash; maintenance and repair for all makes and models</li>
+        <li><small>Location</small>Leamington, Ontario, Canada</li>
+        <li><small>Contact</small>The shop publishes no phone number or email address on its current website, so no contact link is shown here. A finished build would carry the shop's own contact details and online booking.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Oakway Automotive</b>
+    40 years of excellence and quality &middot; Leamington, Ontario, Canada
+  </div>
+</footer>
+
+<div class="actionbar"><a href="#appointment">Request an appointment</a></div>
+
+</body>
+</html>

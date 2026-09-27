@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Royal Cleaning Systems — Commercial &amp; Industrial Cleaning | Windsor &amp; Essex County</title>
+<meta name="description" content="Royal Cleaning Systems: owner-operated commercial and industrial cleaning serving Windsor, Essex County and all of Ontario since 1998. Office, industrial, janitorial, carpet, hard floor, construction clean-up and window cleaning.">
+<style>
+  :root{
+    --black:#07080a; --coal:#0d0f12; --coal-2:#121519; --line:#25282e;
+    --gold:#c9a349; --gold-lt:#e3c98a; --bone:#eae7e0; --grey:#928d83;
+    --wrap:1120px; --banner:#0a0b0d;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--black);color:var(--bone);
+    font:16px/1.72 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;font-weight:400;
+    line-height:1.16;margin:0 0 .55em;letter-spacing:.005em}
+  h1{font-size:clamp(2.2rem,5.4vw,4rem)}
+  h2{font-size:clamp(1.6rem,3.2vw,2.4rem)}
+  h3{font-size:1.16rem}
+  p{margin:0 0 1.05em;color:#c3bfb6}
+  a{color:var(--gold-lt)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 26px}
+  .eyebrow{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;font-weight:800;
+    color:var(--gold);margin:0 0 16px}
+  .center{text-align:center}
+  .hairline{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);
+    border:0;margin:0}
+
+  /* banner */
+  .concept{position:sticky;top:0;z-index:60;background:var(--banner);color:#e6d9b6;
+    font-size:.78rem;text-align:center;padding:10px 16px;font-weight:600;letter-spacing:.01em;
+    border-bottom:1px solid rgba(201,163,73,.35)}
+  .concept b{color:#fff}
+
+  /* centred masthead nav */
+  .mast{position:sticky;top:35px;z-index:50;background:rgba(7,8,10,.94);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .mast-in{max-width:var(--wrap);margin:0 auto;padding:16px 26px;text-align:center}
+  .wordmark{display:inline-flex;flex-direction:column;justify-content:center;
+    min-height:44px;text-decoration:none;color:var(--bone)}
+  .wordmark b{display:block;font-family:Georgia,serif;font-size:1.3rem;letter-spacing:.16em;
+    text-transform:uppercase;font-weight:400;color:#fff}
+  .wordmark span{display:block;font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;
+    color:var(--gold);font-weight:700;margin-top:6px}
+  .mast nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+  .mast nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 15px;
+    color:#bdb8ae;text-decoration:none;font-size:.83rem;font-weight:600;letter-spacing:.05em;
+    text-transform:uppercase;border-radius:2px}
+  .mast nav a:hover{color:#fff;background:rgba(201,163,73,.12)}
+  .mast nav a.tel{color:#0a0b0d;background:var(--gold);padding:0 20px}
+  .mast nav a.tel:hover{background:var(--gold-lt);color:#0a0b0d}
+  .mast nav a.plain{color:var(--bone)}
+
+  /* centred hero */
+  .hero{padding:86px 0 70px;position:relative;overflow:hidden;
+    background:radial-gradient(900px 420px at 50% -8%,rgba(201,163,73,.16),transparent 66%)}
+  .hero .crest{width:52px;height:52px;margin:0 auto 26px;border:1px solid var(--gold);
+    transform:rotate(45deg);position:relative}
+  .hero .crest:after{content:"";position:absolute;inset:9px;border:1px solid rgba(201,163,73,.5)}
+  .hero h1{color:#fff;max-width:20ch;margin-left:auto;margin-right:auto}
+  .hero h1 em{font-style:italic;color:var(--gold-lt)}
+  .hero .est{font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;color:var(--grey);
+    font-weight:800;margin:22px 0 0}
+  .hero p.lede{max-width:62ch;margin:18px auto 0;font-size:1.06rem}
+  .btnrow{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;
+    padding:0 30px;font-weight:700;text-decoration:none;letter-spacing:.06em;
+    text-transform:uppercase;font-size:.82rem;border:1px solid var(--gold)}
+  .btn-fill{background:var(--gold);color:#0a0b0d}
+  .btn-ghost{color:var(--gold-lt);background:transparent}
+
+  /* stat rail */
+  .rail{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--coal)}
+  .rail-in{max-width:var(--wrap);margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+  .rail-in div{padding:30px 22px;text-align:center;border-right:1px solid var(--line)}
+  .rail-in div:last-child{border-right:0}
+  .rail-in b{display:block;font-family:Georgia,serif;font-size:2rem;color:#fff;line-height:1}
+  .rail-in small{display:block;margin-top:10px;font-size:.66rem;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--grey);font-weight:800}
+
+  /* 3x3 service matrix */
+  .matrix{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;
+    border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .matrix article{padding:32px 28px;border-right:1px solid var(--line);
+    border-bottom:1px solid var(--line);background:var(--coal);position:relative;
+    transition:background .2s ease}
+  .matrix article:hover{background:var(--coal-2)}
+  .matrix .n{font-family:Georgia,serif;font-size:1.5rem;color:var(--gold);display:block;margin-bottom:14px}
+  .matrix h3{color:#fff;margin-bottom:10px}
+  .matrix p{margin:0;font-size:.92rem}
+
+  /* story */
+  .story{background:var(--coal);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:start}
+  .pull{font-family:Georgia,serif;font-style:italic;font-size:1.28rem;line-height:1.5;
+    color:var(--gold-lt);border-left:2px solid var(--gold);padding-left:22px;margin:30px 0 0}
+  .say{margin:0;padding:0;list-style:none}
+  .say li{padding:15px 0;border-bottom:1px solid var(--line);font-size:.94rem;color:#c3bfb6;
+    display:grid;grid-template-columns:26px 1fr;gap:12px}
+  .say li:before{content:"+";color:var(--gold);font-weight:700}
+  .kit{margin-top:34px;padding:20px 22px;border:1px solid var(--line);background:var(--black)}
+  .kit h4{color:#fff;font-size:.98rem;margin:0 0 8px}
+  .kit p{margin:0;font-size:.9rem}
+
+  /* timeline */
+  .timeline{position:relative;margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .timeline:before{content:"";position:absolute;left:0;right:0;top:15px;height:1px;background:var(--line)}
+  .timeline article{position:relative;padding:56px 26px 0 0}
+  .timeline article:before{content:"";position:absolute;top:9px;left:0;width:13px;height:13px;
+    border:1px solid var(--gold);background:var(--black);transform:rotate(45deg)}
+  .timeline .n{position:absolute;top:34px;left:0;font-size:.68rem;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--gold);font-weight:800}
+  .timeline h3{color:#fff}
+  .timeline p{font-size:.92rem}
+
+  /* contact */
+  .contact{background:var(--coal);border-top:1px solid var(--line)}
+  .contact-in{max-width:760px;margin:0 auto;text-align:center}
+  .contact .items{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:46px;
+    border:1px solid var(--line);text-align:center}
+  .contact .items div{padding:26px 18px;border-right:1px solid var(--line)}
+  .contact .items div:last-child{border-right:0}
+  .contact .items small{display:block;font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--grey);font-weight:800;margin-bottom:10px}
+  .contact .items b{font-weight:600;font-size:.98rem;color:#fff;overflow-wrap:anywhere;display:block}
+  .contact .items b a{display:inline-flex;align-items:center;justify-content:center;
+    min-height:44px;text-decoration:none;overflow-wrap:anywhere;text-align:center}
+  .fineprint{font-size:.82rem;color:var(--grey);margin-top:26px}
+  footer{background:var(--black);border-top:1px solid var(--line);padding:30px 0 112px}
+  footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;
+    font-size:.8rem;color:var(--grey)}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(7,8,10,.97);
+    border-top:1px solid rgba(201,163,73,.4)}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:48px;width:100%;
+    background:var(--gold);color:#0a0b0d;font-weight:800;text-decoration:none;border-radius:2px;
+    letter-spacing:.04em}
+
+  @media(max-width:960px){
+    .matrix{grid-template-columns:1fr 1fr}
+    .story-grid{grid-template-columns:1fr;gap:34px}
+    .timeline{grid-template-columns:1fr 1fr;row-gap:22px}
+    .timeline:before{display:none}
+    .rail-in{grid-template-columns:1fr 1fr}
+    .rail-in div:nth-child(2){border-right:0}
+    .rail-in div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  }
+  @media(max-width:700px){
+    .matrix{grid-template-columns:1fr}
+    .contact .items{grid-template-columns:1fr}
+    .contact .items div{border-right:0;border-bottom:1px solid var(--line)}
+    .contact .items div:last-child{border-bottom:0}
+    .mast{position:static}
+    .timeline{grid-template-columns:1fr}
+  }
+  @media(max-width:760px){.callbar{display:block}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Royal Cleaning Systems</div>
+
+<header class="mast">
+  <div class="mast-in">
+    <a class="wordmark" href="#top">
+      <b>Royal Cleaning Systems</b>
+      <span>Windsor &amp; Essex County</span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#story">About</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:5199823940">519.982.3940</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap center">
+      <div class="crest" aria-hidden="true"></div>
+      <p class="est">Est. 1998 &middot; Serving all of Ontario</p>
+      <h1>Cleaning done with <em>Royal Precision</em></h1>
+      <p class="lede">Ontario&rsquo;s premier commercial and industrial cleaning partner. Serving Windsor, London, Sarnia, Toronto and all of Ontario. Owner-operated, locally rooted, uncompromising in every detail.</p>
+      <div class="btnrow">
+        <a class="btn btn-fill" href="tel:5199823940">Call 519.982.3940</a>
+        <a class="btn btn-ghost" href="#services">More than you expect</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="rail">
+    <div class="rail-in">
+      <div><b>1998</b><small>Established</small></div>
+      <div><b>25+</b><small>Years serving Ontario</small></div>
+      <div><b>09</b><small>Service types</small></div>
+      <div><b>100%</b><small>Owner-operated</small></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we offer</p>
+      <h2>A complete suite of cleaning services</h2>
+      <p style="max-width:66ch">From daily office upkeep to heavy industrial floor scrubbing &mdash; every service delivered to the highest standard.</p>
+      <div class="matrix">
+        <article>
+          <span class="n">01</span>
+          <h3>Office Cleaning</h3>
+          <p>Pristine workspaces tailored to your schedule &mdash; daily, weekly or a custom frequency &mdash; so your team arrives to spotless surroundings every time.</p>
+        </article>
+        <article>
+          <span class="n">02</span>
+          <h3>Commercial Cleaning</h3>
+          <p>Retail, hospitality, medical and more. We work around your hours so your business is always guest-ready.</p>
+        </article>
+        <article>
+          <span class="n">03</span>
+          <h3>Industrial Cleaning</h3>
+          <p>Warehouses, manufacturing plants and facilities, cleaned with commercial-grade scrubbers and specialised equipment built for demanding environments.</p>
+        </article>
+        <article>
+          <span class="n">04</span>
+          <h3>Janitorial Services</h3>
+          <p>Ongoing maintenance programs that keep your facility hygienic, presentable and health-code compliant day after day.</p>
+        </article>
+        <article>
+          <span class="n">05</span>
+          <h3>Carpet &amp; Upholstery</h3>
+          <p>Hot-water extraction and professional-grade treatment that restores fibres, eliminates odours and extends the life of your investment.</p>
+        </article>
+        <article>
+          <span class="n">06</span>
+          <h3>Hard Floor Cleaning</h3>
+          <p>Scrubbing, stripping and polishing for tile, concrete, vinyl and hardwood &mdash; surfaces that shine and impress.</p>
+        </article>
+        <article>
+          <span class="n">07</span>
+          <h3>Construction Clean-up</h3>
+          <p>Post-build and renovation clean-up that gets your space move-in ready &mdash; safely, quickly and completely.</p>
+        </article>
+        <article>
+          <span class="n">08</span>
+          <h3>Window Cleaning</h3>
+          <p>Streak-free results inside and out, so your business projects the polished, professional image it deserves.</p>
+        </article>
+        <article>
+          <span class="n">09</span>
+          <h3>Landscaping</h3>
+          <p>Listed among our service types &mdash; ask about it when you request your quote.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="story">
+    <div class="wrap story-grid">
+      <div>
+        <p class="eyebrow">Our story</p>
+        <h2>Ontario&rsquo;s trusted cleaning partner</h2>
+        <p>Founded in 1998 by Kris Laskowski, Royal Cleaning Systems has grown from a small local operation into one of Ontario&rsquo;s most respected names in commercial cleaning &mdash; serving Windsor, London, Sarnia, Toronto and everywhere in between. Over 25 years later, the business remains proudly owner-operated.</p>
+        <p>As a local company, we care deeply about the businesses and facilities we serve. We bring commercial-grade expertise and equipment &mdash; but we show up like a neighbour.</p>
+        <p class="pull">Owner-operated, locally rooted, uncompromising in every detail.</p>
+      </div>
+      <div>
+        <p class="eyebrow">What you get</p>
+        <h3 style="color:#fff">Standards that hold up, job after job</h3>
+        <ul class="say">
+          <li>Fully insured &amp; bonded &mdash; peace of mind for every job, large or small.</li>
+          <li>Commercial-grade equipment on every site.</li>
+          <li>Flexible scheduling &mdash; days, evenings and weekends. We work around your operation, not the other way around.</li>
+          <li>Satisfaction guaranteed &mdash; if it is not right, we make it right.</li>
+          <li>Free, no-obligation quotes.</li>
+        </ul>
+        <div class="kit">
+          <h4>Commercial &amp; industrial equipment</h4>
+          <p>Windsor Saber Compact 17, Tennant 7200 rider scrubber and professional carpet systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Simple from start to finish</h2>
+      <div class="timeline">
+        <article>
+          <span class="n">Step 01</span>
+          <h3>Request a Quote</h3>
+          <p>Call us directly, or fill out the form. Tell us about your space, your schedule and what you need.</p>
+        </article>
+        <article>
+          <span class="n">Step 02</span>
+          <h3>Receive Your Plan</h3>
+          <p>We assess your facility and provide a tailored cleaning plan.</p>
+        </article>
+        <article>
+          <span class="n">Step 03</span>
+          <h3>We Get to Work</h3>
+          <p>Our trained team arrives on time, fully equipped, and delivers results that exceed expectations.</p>
+        </article>
+        <article>
+          <span class="n">Step 04</span>
+          <h3>Ongoing Excellence</h3>
+          <p>Recurring service, quality checks and direct communication &mdash; no middlemen, no headaches.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-in">
+      <p class="eyebrow">Get started today</p>
+      <h2>Let&rsquo;s talk about your space</h2>
+      <p>No obligation, no pressure &mdash; just a prompt, professional quote from a team that takes pride in every detail.</p>
+      <div class="items">
+        <div>
+          <small>Phone</small>
+          <b><a href="tel:5199823940">519.982.3940</a></b>
+        </div>
+        <div>
+          <small>Email</small>
+          <b><a href="mailto:rcssystems247@gmail.com">rcssystems247@gmail.com</a></b>
+        </div>
+        <div>
+          <small>Service area</small>
+          <b>All of Ontario &mdash; Windsor, London, Sarnia, Toronto &amp; more</b>
+        </div>
+      </div>
+      <p class="fineprint">We typically respond within one business day.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span>RCS Royal Cleaning Systems &middot; Serving all of Ontario</span>
+      <span><a href="tel:5199823940">519.982.3940</a></span>
+    </div>
+  </footer>
+
+</main>
+
+<div class="callbar"><a href="tel:5199823940">Call Royal Cleaning Systems &mdash; 519.982.3940</a></div>
+
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plumb Doc Inc | Plumbing, Heating &amp; Cooling — Windsor, Ontario</title>
+<meta name="description" content="Plumb Doc Inc provides plumbing and HVAC services — repairs, installations and maintenance — for homes and businesses in Windsor, Ontario and surrounding areas.">
+<style>
+  :root{
+    --ink:#141a1f; --ink2:#4c5762; --paper:#fbf8f2; --line:#e3dcce;
+    --accent:#28567c; --copper:#8a5322; --dark:#131c24; --wrap:1060px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.7 -apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{margin:0 0 .5em;line-height:1.2;letter-spacing:-.012em}
+  h1{font-size:clamp(1.85rem,4.8vw,3.05rem);font-weight:700}
+  h2{font-size:clamp(1.35rem,3vw,1.85rem);font-weight:650}
+  h3{font-size:1.06rem;font-weight:700}
+  p{margin:0 0 1em}
+  a{color:var(--accent)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+
+  .concept{position:sticky;top:0;z-index:60;background:var(--dark);color:#e9e3d8;
+    font-size:.78rem;text-align:center;padding:10px 16px;font-weight:600;letter-spacing:.01em}
+  .concept b{color:#fff}
+
+  /* ---- masthead ---- */
+  .masthead{padding:28px 0 0}
+  .masthead-in{display:flex;align-items:flex-end;gap:26px;flex-wrap:wrap;padding-bottom:18px}
+  .wordmark{text-decoration:none;color:var(--ink);font-weight:800;font-size:1.05rem;
+    letter-spacing:.32em;text-transform:uppercase;line-height:1.3}
+  .wordmark em{display:block;font-style:normal;font-size:.6rem;letter-spacing:.28em;
+    color:var(--copper);font-weight:700;margin-top:7px;text-transform:uppercase}
+  .mast-right{margin-left:auto;text-align:right;font-size:.86rem;color:var(--ink2)}
+  .mast-right a{display:block;font-size:1.18rem;font-weight:800;color:var(--accent);
+    text-decoration:none;letter-spacing:.01em;padding:2px 0}
+  .contents{border-top:3px double var(--line);border-bottom:1px solid var(--line);padding:11px 0;
+    font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--ink2)}
+  .contents ul{list-style:none;display:flex;flex-wrap:wrap;gap:22px;margin:0;padding:0}
+  .contents a{color:var(--ink2);text-decoration:none;padding:6px 0;display:inline-block}
+  .contents a:hover{color:var(--accent)}
+  @media(max-width:620px){.mast-right{margin-left:0;text-align:left}}
+
+  /* ---- hero ---- */
+  .hero{padding:64px 0 58px;text-align:center}
+  .kicker{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;font-weight:800;
+    color:var(--copper);margin:0 0 18px}
+  .hero h1{max-width:22ch;margin:0 auto .55em}
+  .hero p.lede{max-width:60ch;margin:0 auto 1.5em;color:var(--ink2);font-size:1.06rem}
+  .btnrow{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+    padding:13px 26px;text-decoration:none;font-weight:700;font-size:.95rem;border-radius:2px}
+  .btn-solid{background:var(--accent);color:#fff;border:1px solid var(--accent)}
+  .btn-line{border:1px solid var(--ink);color:var(--ink)}
+  .hero .sign{max-width:74ch;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);
+    color:var(--ink2);font-size:.94rem}
+  @media(max-width:620px){.hero{padding:44px 0 40px}}
+
+  /* ---- dark band ---- */
+  .band{background:var(--dark);color:#e6e1d7;padding:40px 0}
+  .band-in{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+  .band-in > div{padding:4px 30px;border-left:1px solid rgba(255,255,255,.16)}
+  .band-in > div:first-child{border-left:0;padding-left:0}
+  .band h3{color:#fff;font-size:.94rem;letter-spacing:.03em;margin-bottom:.35em}
+  .band p{margin:0;font-size:.9rem;color:#bdc8d1}
+  .band .fig{display:block;font-size:1.5rem;font-weight:800;color:#e0b075;line-height:1.2;margin-bottom:.35em}
+  @media(max-width:820px){.band-in{grid-template-columns:1fr;gap:22px}
+    .band-in > div{padding:0;border-left:0}}
+
+  /* ---- editorial sections ---- */
+  .sec{display:grid;grid-template-columns:196px 1fr;gap:40px;padding:60px 0;border-top:1px solid var(--line)}
+  .sec-label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--copper)}
+  .sec-label:after{content:"";display:block;width:38px;height:2px;background:var(--copper);margin-top:12px}
+  .sec-body p.lead{color:var(--ink2);max-width:66ch}
+  @media(max-width:820px){.sec{grid-template-columns:1fr;gap:16px;padding:44px 0}}
+
+  /* ---- numbered service index ---- */
+  .svc-list{list-style:none;margin:26px 0 0;padding:0}
+  .svc-list li{display:grid;grid-template-columns:60px 1fr;gap:20px;padding:22px 0;
+    border-top:1px solid var(--line)}
+  .svc-list li:last-child{border-bottom:1px solid var(--line)}
+  .svc-list .n{font-size:.9rem;font-weight:800;color:var(--copper);letter-spacing:.1em;padding-top:3px}
+  .svc-list strong{display:block;font-size:1.08rem}
+  .svc-list p{margin:.3em 0 0;color:var(--ink2);font-size:.94rem;max-width:62ch}
+  @media(max-width:520px){.svc-list li{grid-template-columns:44px 1fr;gap:14px}}
+
+  blockquote{margin:28px 0 0;padding:2px 0 2px 26px;border-left:3px solid var(--copper);
+    font-size:1.12rem;color:var(--ink);max-width:54ch;font-style:italic}
+
+  /* ---- contact ---- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  @media(max-width:820px){.contact-grid{grid-template-columns:1fr;gap:30px}}
+  dl.facts{margin:0}
+  dl.facts dt{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;
+    color:var(--copper);margin-top:20px}
+  dl.facts dd{margin:5px 0 0;font-size:1.02rem;font-weight:600}
+  dl.facts dd a{text-decoration:none}
+  .hours{list-style:none;margin:0;padding:0}
+  .hours li{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dotted var(--line)}
+  .hours li span:first-child{font-weight:700;min-width:78px}
+  .hours li span:last-child{margin-left:auto;color:var(--ink2);text-align:right}
+  .note{background:#f3eee4;border-left:3px solid var(--accent);padding:20px 22px;margin-top:26px;font-size:.94rem}
+  .note p:last-child{margin:0}
+
+  footer{background:var(--dark);color:#a9b5bd;font-size:.85rem;padding:26px 0 100px;margin-top:0}
+  footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+  footer a{color:#e0b075;text-decoration:none}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(19,28,36,.97);
+    border-top:1px solid rgba(255,255,255,.14)}
+  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;
+    background:#c98b46;color:#1a1206;font-weight:800;text-decoration:none;border-radius:3px;font-size:1.02rem}
+  @media(max-width:760px){.callbar{display:block} footer{padding-bottom:110px}}
+  /* comfortable tap targets for standalone links */
+  .mast-right a{padding:11px 0}
+  .wordmark{padding:4px 0}
+  .contents a{padding:15px 0}
+  dl.facts dd a{display:inline-block;padding:12px 0}
+  footer a{display:inline-block;padding:12px 0}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Plumb Doc Inc</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="masthead-in">
+      <a class="wordmark" href="#top">Plumb Doc Inc<em>Plumbing · Heating · Cooling</em></a>
+      <div class="mast-right">
+        Windsor, Ontario
+        <a href="tel:5199964381">(519) 996-4381</a>
+      </div>
+    </div>
+    <nav class="contents" aria-label="Page contents">
+      <ul>
+        <li><a href="#about">About Plumb Doc Inc</a></li>
+        <li><a href="#services">Our Services</a></li>
+        <li><a href="#contact">Contact &amp; Hours</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Plumbing, Heating &amp; Cooling — Windsor, Ontario</p>
+      <h1>Fast &amp; reliable plumbing and HVAC solutions for your home or business.</h1>
+      <p class="lede">At Plumb Doc Inc, we pride ourselves on delivering exceptional plumbing and HVAC services to our clients in Windsor, Ontario and surrounding areas.</p>
+      <div class="btnrow">
+        <a class="btn btn-solid" href="tel:5199964381">Call (519) 996-4381</a>
+        <a class="btn btn-line" href="#contact">Request a free quote</a>
+      </div>
+      <p class="sign">Our team offers around the clock 24/7 emergency and after hour service.</p>
+    </div>
+  </section>
+
+  <section class="band" aria-label="At a glance">
+    <div class="wrap band-in">
+      <div>
+        <span class="fig">24/7</span>
+        <h3>Emergency &amp; after hours</h3>
+        <p>Around the clock 24/7 emergency and after hour service for plumbing, heating and cooling.</p>
+      </div>
+      <div>
+        <span class="fig">Big or small</span>
+        <h3>Trained for any issue</h3>
+        <p>Our team is trained to handle any plumbing and HVAC issue, big or small.</p>
+      </div>
+      <div>
+        <span class="fig">Free quote</span>
+        <h3>Request one any time</h3>
+        <p>To get a free quote, or if you have questions or special requests, just drop us a line.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap sec">
+      <p class="sec-label">About Plumb Doc Inc</p>
+      <div class="sec-body">
+        <h2>Our commitment to quality</h2>
+        <p class="lead">Our team is dedicated to quality workmanship and customer satisfaction, and we use only the highest quality materials and equipment to ensure the job is done right. We stay in constant communication with our customers until the job is done.</p>
+        <blockquote>“At Plumb Doc Inc, we offer a wide range of plumbing and HVAC services, including repairs, installations, and maintenance.”</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap sec">
+      <p class="sec-label">Our Services</p>
+      <div class="sec-body">
+        <h2>Plumbing and HVAC work, start to finish</h2>
+        <p class="lead">For all your plumbing, heating and cooling needs, our team is ready to help — for homes and businesses in Windsor and surrounding areas.</p>
+        <ol class="svc-list">
+          <li>
+            <span class="n">01</span>
+            <div>
+              <strong>Repairs</strong>
+              <p>Plumbing and HVAC repairs, big or small, handled by a trained team.</p>
+            </div>
+          </li>
+          <li>
+            <span class="n">02</span>
+            <div>
+              <strong>Installations</strong>
+              <p>Plumbing and HVAC installations using high quality materials and equipment.</p>
+            </div>
+          </li>
+          <li>
+            <span class="n">03</span>
+            <div>
+              <strong>Maintenance</strong>
+              <p>Ongoing plumbing and HVAC maintenance to keep your home or business running.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap sec">
+      <p class="sec-label">Contact &amp; Hours</p>
+      <div class="sec-body">
+        <h2>Better yet, see us in person</h2>
+        <div class="contact-grid">
+          <div>
+            <dl class="facts">
+              <dt>Address</dt>
+              <dd>Plumb Doc Inc<br>2703 Norman Rd<br>Windsor, ON N8T 1T2</dd>
+              <dt>Phone</dt>
+              <dd><a href="tel:5199964381">(519) 996-4381</a></dd>
+              <dt>Email</dt>
+              <dd><a href="mailto:Info@plumbdoc.ca">Info@plumbdoc.ca</a></dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Hours</h3>
+            <ul class="hours">
+              <li><span>Mon</span><span>08:00 a.m. – 04:30 p.m.</span></li>
+              <li><span>Tue</span><span>08:00 a.m. – 04:30 p.m.</span></li>
+              <li><span>Wed</span><span>08:00 a.m. – 04:30 p.m.</span></li>
+              <li><span>Thu</span><span>08:00 a.m. – 04:30 p.m.</span></li>
+              <li><span>Fri</span><span>08:00 a.m. – 04:30 p.m.</span></li>
+              <li><span>Sat</span><span>Closed</span></li>
+              <li><span>Sun</span><span>Closed</span></li>
+            </ul>
+            <div class="note">
+              <p>Around the clock 24/7 emergency and after hour service. To request a free quote, or if you have questions or special requests, just drop us a line.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Plumb Doc Inc — Plumbing, Heating &amp; Cooling · 2703 Norman Rd, Windsor, ON N8T 1T2</span>
+    <a href="tel:5199964381">(519) 996-4381</a>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:5199964381">Call Plumb Doc Inc — (519) 996-4381</a></div>
+
+</body>
+</html>

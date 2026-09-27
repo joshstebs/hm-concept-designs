@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surya Cleaning — Residential, Commercial &amp; Specialty Cleaning | Windsor, Chatham &amp; Amherstburg</title>
+<meta name="description" content="Surya Cleaning provides residential, commercial, floor and specialty cleaning across Windsor, Chatham, Amherstburg and surrounding areas — locally owned, fully insured, with eco-friendly products.">
+<style>
+  :root{
+    --ink:#2b1d17; --ink-soft:#5c4a41; --cream:#fff8f2; --cream-2:#fdeee2;
+    --line:#efdfd2; --sun:#df5628; --sun-2:#f0a03a; --leaf:#3f6b4f;
+    --muted:#7c675c; --banner:#2b1d17; --wrap:1140px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font:16px/1.7 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3{line-height:1.14;margin:0 0 .55em;letter-spacing:-.015em}
+  h1{font-size:clamp(2.1rem,5.2vw,3.6rem);font-weight:800;
+    font-family:Georgia,"Times New Roman",serif;letter-spacing:-.01em}
+  h2{font-size:clamp(1.5rem,3.1vw,2.2rem);font-weight:780}
+  h3{font-size:1.1rem;font-weight:750}
+  p{margin:0 0 1.05em;color:var(--ink-soft)}
+  a{color:var(--sun)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;
+    color:var(--sun);margin:0 0 14px}
+  section{padding:76px 0}
+
+  .concept{position:sticky;top:0;z-index:60;background:var(--banner);color:#ffe9d8;
+    font-size:.78rem;text-align:center;padding:10px 16px;font-weight:600;letter-spacing:.01em}
+  .concept b{color:#fff}
+
+  /* floating capsule nav */
+  .capsule{position:sticky;top:40px;z-index:55;padding:14px 24px 0;pointer-events:none}
+  .capsule-in{pointer-events:auto;max-width:var(--wrap);margin:0 auto;display:flex;
+    align-items:center;gap:16px;background:rgba(255,248,242,.94);backdrop-filter:blur(10px);
+    border:1px solid var(--line);border-radius:999px;padding:8px 10px 8px 22px;
+    box-shadow:0 12px 34px rgba(43,29,23,.08)}
+  .capsule .brand{font-weight:800;letter-spacing:.02em;text-decoration:none;color:var(--ink);
+    font-size:1.02rem;display:flex;align-items:center;gap:10px;white-space:nowrap;min-height:44px}
+  .capsule .dotmark{width:16px;height:16px;border-radius:50%;
+    background:conic-gradient(from 210deg,var(--sun),var(--sun-2),var(--sun));display:inline-block}
+  .capsule nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+  .capsule nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;
+    text-decoration:none;color:var(--ink-soft);font-size:.88rem;font-weight:650;border-radius:999px}
+  .capsule nav a:hover{background:var(--cream-2);color:var(--ink)}
+  .capsule nav a.tel{background:var(--sun);color:#fff;padding:0 20px;font-weight:750}
+
+  /* asymmetric hero */
+  .hero{padding:64px 0 70px;position:relative;overflow:hidden}
+  .hero:before{content:"";position:absolute;left:-160px;bottom:-200px;width:520px;height:520px;
+    border-radius:50%;background:radial-gradient(circle,rgba(240,160,58,.22),transparent 70%)}
+  .hero-in{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:54px;align-items:center}
+  .hero h1{max-width:17ch}
+  .hero h1 em{font-style:italic;color:var(--sun)}
+  .hero p.lede{font-size:1.08rem;max-width:50ch}
+  .btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;
+    border-radius:999px;font-weight:750;text-decoration:none;border:1px solid var(--sun)}
+  .btn-fill{background:var(--sun);color:#fff}
+  .btn-line{color:var(--sun)}
+  .glance{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;
+    box-shadow:16px 16px 0 var(--cream-2)}
+  .glance h3{margin-bottom:4px;font-size:1rem}
+  .glance .tagline{font-size:.78rem;color:var(--muted);margin:0 0 18px}
+  .glance dl{margin:0;display:grid;gap:14px}
+  .glance dt{font-size:.66rem;letter-spacing:.19em;text-transform:uppercase;color:var(--sun);font-weight:800}
+  .glance dd{margin:3px 0 0;font-size:.95rem;font-weight:650;color:var(--ink);overflow-wrap:anywhere}
+  .glance dd a{color:var(--ink)}
+  .glance .pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px;padding-top:18px;
+    border-top:1px solid var(--line)}
+  .glance .pills span{font-size:.74rem;font-weight:700;color:var(--leaf);
+    border:1px solid rgba(63,107,79,.35);border-radius:999px;padding:5px 12px}
+
+  /* bento service mosaic */
+  .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:44px}
+  .bento article{border:1px solid var(--line);border-radius:18px;padding:28px;
+    background:#fff;display:flex;flex-direction:column}
+  .bento article.wide{grid-column:span 3}
+  .bento article.third{grid-column:span 2}
+  .bento article.full{grid-column:span 6;background:linear-gradient(105deg,#fff,var(--cream-2) 78%);
+    border-color:#f4d9c4}
+  .bento .ico{width:34px;height:5px;border-radius:3px;
+    background:linear-gradient(90deg,var(--sun),var(--sun-2));margin-bottom:20px}
+  .bento h3{margin-bottom:8px}
+  .bento p{font-size:.93rem;margin-bottom:14px}
+  .bento ul{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .bento ul li{font-size:.8rem;font-weight:650;color:var(--muted);background:var(--cream-2);
+    border-radius:999px;padding:5px 12px}
+
+  /* work band: CSS before/after panels */
+  .work{background:var(--ink);color:#f6ece5}
+  .work h2{color:#fff}
+  .work p{color:#cbb8ac}
+  .work .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .work figure{margin:0;border-radius:16px;overflow:hidden;background:#3a2a23;
+    border:1px solid rgba(255,255,255,.12)}
+  .work .plate{height:132px;position:relative;
+    background:linear-gradient(135deg,#6b5348 0%,#8a6c5c 45%,#a8897a 100%);
+    transition:background .5s ease}
+  .work figure:hover .plate{background:linear-gradient(135deg,#ffe6c9 0%,#fff4e6 46%,#ffd7ad 100%)}
+  .work .plate:after{content:"";position:absolute;inset:0;
+    background:repeating-linear-gradient(115deg,rgba(0,0,0,.16) 0 2px,transparent 2px 11px);
+    opacity:.7;transition:opacity .5s ease}
+  .work figure:hover .plate:after{opacity:0}
+  .work figcaption{padding:16px 18px 18px}
+  .work figcaption b{display:block;color:#fff;font-size:.95rem;font-weight:700;line-height:1.4}
+  .work figcaption span{display:inline-block;margin-top:9px;font-size:.7rem;letter-spacing:.16em;
+    text-transform:uppercase;font-weight:800;color:var(--sun-2)}
+  .work .note{font-size:.84rem;margin-top:22px;color:#b9a498}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .about-grid h3{margin-top:8px}
+  .tip{grid-column:span 2;border-left:3px solid var(--sun-2);background:var(--cream-2);
+    border-radius:0 14px 14px 0;padding:20px 24px}
+  .tip b{display:block;font-size:.7rem;letter-spacing:.19em;text-transform:uppercase;
+    color:var(--sun);margin-bottom:6px}
+  .tip p{margin:0;color:var(--ink)}
+
+  /* testimonials */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+  blockquote{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;
+    padding:30px 26px 24px;position:relative}
+  blockquote:before{content:"\201C";position:absolute;top:6px;left:20px;font-family:Georgia,serif;
+    font-size:3.4rem;line-height:1;color:var(--cream-2)}
+  blockquote p{position:relative;font-size:.95rem;color:var(--ink);margin:14px 0 16px}
+  blockquote cite{font-style:normal;font-weight:800;font-size:.86rem;color:var(--muted);
+    display:block;padding-top:14px;border-top:1px solid var(--line)}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+  .card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px}
+  .card dl{margin:0;display:grid;gap:18px}
+  .card dt{font-size:.66rem;letter-spacing:.19em;text-transform:uppercase;color:var(--sun);font-weight:800}
+  .card dd{margin:4px 0 0;font-size:1rem;font-weight:650;overflow-wrap:anywhere}
+  .card dd a{color:var(--ink)}
+  .hours{list-style:none;margin:0;padding:0}
+  .hours li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;
+    border-bottom:1px solid var(--line);font-size:.94rem}
+  .hours li:last-child{border-bottom:0}
+  .hours li b{font-weight:750}
+  .hours li span{color:var(--muted);text-align:right}
+
+  footer{background:var(--ink);color:#c6b2a6;padding:54px 0 118px;font-size:.88rem}
+  .footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+  footer h4{color:#fff;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
+    margin:0 0 14px;font-weight:800}
+  footer ul{list-style:none;margin:0;padding:0}
+  footer li{padding:5px 0}
+  footer a{color:#e8d8cc;text-decoration:none}
+  footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);padding-top:20px;
+    margin-top:8px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(43,29,23,.97);
+    border-top:1px solid rgba(255,255,255,.14)}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:48px;width:100%;
+    background:var(--sun);color:#fff;font-weight:800;text-decoration:none;border-radius:999px}
+
+  @media(max-width:1000px){
+    .hero-in{grid-template-columns:1fr;gap:38px}
+    .glance{box-shadow:10px 10px 0 var(--cream-2)}
+    .bento article.wide,.bento article.third{grid-column:span 3}
+    .work .grid{grid-template-columns:1fr 1fr}
+    .about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
+    .tip{grid-column:span 1}
+    .footgrid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:700px){
+    .capsule{position:static;padding:10px 16px 0}
+    .capsule-in{border-radius:18px;flex-wrap:wrap;padding:12px 14px}
+    .capsule nav{margin-left:0;width:100%;justify-content:flex-start}
+    .bento article.wide,.bento article.third,.bento article.full{grid-column:span 6}
+    .work .grid,.quotes{grid-template-columns:1fr}
+    section{padding:56px 0}
+  }
+  @media(max-width:760px){.callbar{display:block}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Surya Cleaning</div>
+
+<div class="capsule">
+  <div class="capsule-in">
+    <a class="brand" href="#top"><span class="dotmark" aria-hidden="true"></span>Surya Cleaning</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#work">Recent work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:5197917325">(519) 791-7325</a>
+    </nav>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">Windsor &middot; Chatham &middot; Amherstburg</p>
+        <h1>Professional cleaning services <em>you can trust</em></h1>
+        <p class="lede">Residential, commercial and specialty cleaning for homes and businesses across Windsor, Chatham, Amherstburg and the surrounding area &mdash; delivered with professional-grade equipment and environmentally responsible products.</p>
+        <div class="btnrow">
+          <a class="btn btn-fill" href="tel:5197917325">Call (519) 791-7325</a>
+          <a class="btn btn-line" href="#services">Get a free quote</a>
+        </div>
+      </div>
+      <aside class="glance">
+        <h3>SuryaCleaningLTD</h3>
+        <p class="tagline">Locally owned &amp; operated</p>
+        <dl>
+          <div>
+            <dt>Phone</dt>
+            <dd><a href="tel:5197917325">(519) 791-7325</a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:suryacleaningltd@gmail.com">suryacleaningltd@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Business hours</dt>
+            <dd>Monday &ndash; Sunday: 24/7</dd>
+          </div>
+          <div>
+            <dt>Areas we serve</dt>
+            <dd>Windsor, Chatham, Amherstburg &amp; surrounding communities in Southwestern Ontario</dd>
+          </div>
+        </dl>
+        <div class="pills">
+          <span>Locally owned &amp; operated</span>
+          <span>Fully insured</span>
+          <span>Professional team</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">Comprehensive cleaning solutions</p>
+      <h2>From offices to homes, tailored to your needs</h2>
+      <p style="max-width:62ch">Whether you need routine janitorial service or a detailed deep clean, we hold to consistency, attention to detail and complete customer satisfaction.</p>
+
+      <div class="bento">
+        <article class="wide">
+          <div class="ico" aria-hidden="true"></div>
+          <h3>Office &amp; Commercial</h3>
+          <p>Professional commercial cleaning for businesses of all sizes, keeping your workplace pristine and productive, tailored to your schedule.</p>
+          <ul>
+            <li>Daily / weekly maintenance</li>
+            <li>Restroom sanitization</li>
+            <li>Breakroom &amp; kitchen cleaning</li>
+          </ul>
+        </article>
+        <article class="wide">
+          <div class="ico" aria-hidden="true"></div>
+          <h3>Residential Cleaning</h3>
+          <p>Comprehensive home cleaning that lets you focus on what matters most. We treat your home with the utmost care.</p>
+          <ul>
+            <li>Kitchen &amp; bath deep clean</li>
+            <li>Dusting &amp; vacuuming</li>
+            <li>Linen changing</li>
+          </ul>
+        </article>
+        <article class="third">
+          <div class="ico" aria-hidden="true"></div>
+          <h3>Floor &amp; Carpet Care</h3>
+          <p>We clean carpets, tile, grout and hardwood with professional equipment.</p>
+          <ul>
+            <li>Carpet extraction</li>
+            <li>Tile &amp; grout scrubbing</li>
+            <li>Hardwood polishing</li>
+          </ul>
+        </article>
+        <article class="third">
+          <div class="ico" aria-hidden="true"></div>
+          <h3>Deep / Move-In-Out</h3>
+          <p>A top-to-bottom clean, perfect for spring cleaning, moving or preparing a listing.</p>
+          <ul>
+            <li>Inside cabinets &amp; appliances</li>
+            <li>Baseboards &amp; trim</li>
+            <li>Window sills &amp; tracks</li>
+          </ul>
+        </article>
+        <article class="third">
+          <div class="ico" aria-hidden="true"></div>
+          <h3>Specialty Services</h3>
+          <p>Advanced solutions for unique needs, including medical facilities and post-construction sites.</p>
+          <ul>
+            <li>Hospital-grade disinfection</li>
+            <li>Post-construction debris</li>
+            <li>High-touch sanitization</li>
+          </ul>
+        </article>
+        <article class="full">
+          <div class="ico" aria-hidden="true"></div>
+          <h3>Eco-Friendly Cleaning</h3>
+          <p style="max-width:70ch">Safe, effective cleaning using environmentally responsible products, for a healthier space. Non-toxic products, pet and child safe, with allergen reduction throughout.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <div class="wrap">
+      <p class="eyebrow" style="color:#f5b263">Before &amp; after</p>
+      <h2>Our work speaks for itself</h2>
+      <p style="max-width:60ch">A sample of the transformations we have documented across the region.</p>
+      <div class="grid">
+        <figure>
+          <div class="plate" aria-hidden="true"></div>
+          <figcaption><b>Commercial Kitchen Deep Clean</b><span>Windsor, ON</span></figcaption>
+        </figure>
+        <figure>
+          <div class="plate" aria-hidden="true"></div>
+          <figcaption><b>Office Floor Restoration</b><span>Windsor, ON</span></figcaption>
+        </figure>
+        <figure>
+          <div class="plate" aria-hidden="true"></div>
+          <figcaption><b>Waiting Area Transformation</b><span>Chatham, ON</span></figcaption>
+        </figure>
+        <figure>
+          <div class="plate" aria-hidden="true"></div>
+          <figcaption><b>Bathroom Sink Restoration</b><span>Amherstburg, ON</span></figcaption>
+        </figure>
+        <figure>
+          <div class="plate" aria-hidden="true"></div>
+          <figcaption><b>Window &amp; Frame Deep Clean</b><span>Windsor, ON</span></figcaption>
+        </figure>
+        <figure>
+          <div class="plate" aria-hidden="true"></div>
+          <figcaption><b>Showroom Floor Polishing</b><span>Windsor, ON</span></figcaption>
+        </figure>
+      </div>
+      <p class="note">Job types and locations as documented by Surya Cleaning.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow">About Surya Cleaning</p>
+        <h2>A trusted cleaning company</h2>
+        <p>SuryaCleaningLTD is a trusted commercial cleaning company proudly serving businesses across Ontario with reliable, high-quality and eco-friendly janitorial services. We provide customized cleaning solutions designed to meet each client&rsquo;s operational needs while maintaining the highest standards of cleanliness and professionalism.</p>
+      </div>
+      <div>
+        <h3>Professional standards</h3>
+        <p>Our experienced cleaning professionals are fully insured and trained in the latest health, safety and sanitation protocols. Using professional-grade equipment and environmentally responsible products, we maintain safe, hygienic environments for employees, customers and visitors.</p>
+        <h3>Tailored solutions</h3>
+        <p>No two businesses are the same. That is why we offer flexible scheduling and dependable service &mdash; whether you require routine janitorial services or detailed deep cleaning.</p>
+      </div>
+      <div class="tip">
+        <b>Cleaning tip from our team</b>
+        <p>Use microfiber cloths for streak-free cleaning on glass and mirrors.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">What our clients say</p>
+      <h2>Real reviews from real customers</h2>
+      <div class="quotes">
+        <blockquote>
+          <p>Surya Cleaning did an amazing job. The cleaners were friendly, efficient, and very detail-oriented. My place has never looked this clean, the kitchen and bathrooms were spotless.</p>
+          <cite>Mirna Ohan</cite>
+        </blockquote>
+        <blockquote>
+          <p>I am very impressed with the service from Surya Cleaning. The team was punctual, polite, and went above and beyond to make sure everything was perfectly clean.</p>
+          <cite>Taileen Ohan</cite>
+        </blockquote>
+        <blockquote>
+          <p>Highly recommend Surya Cleaning Ltd. I recently hired them and could not be more impressed with their service. The team was punctual and professional.</p>
+          <cite>Aidn Tariq</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Get a free quote</p>
+      <h2>Ready to experience the Surya Cleaning difference?</h2>
+      <p style="max-width:62ch">Contact us today for a free, no-obligation quote. Send us the details of the space and we will follow up with the right service for the job.</p>
+      <div class="contact-grid" style="margin-top:30px">
+        <div class="card">
+          <h3>Contact information</h3>
+          <dl>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:5197917325">(519) 791-7325</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:suryacleaningltd@gmail.com">suryacleaningltd@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Areas we serve</dt>
+              <dd>Windsor, Chatham, Amherstburg and surrounding communities in Southwestern Ontario</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="card">
+          <h3>Hours</h3>
+          <ul class="hours">
+            <li><b>Business hours</b><span>Monday &ndash; Sunday: 24/7</span></li>
+            <li><b>Contact hours</b><span>Monday &ndash; Saturday: 9:00 AM &ndash; 5:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap footgrid">
+      <div>
+        <h4>Surya Cleaning</h4>
+        <ul>
+          <li>Professional cleaning services you can trust</li>
+          <li>Serving Windsor, Chatham, Amherstburg &amp; surrounding areas</li>
+          <li><a href="tel:5197917325">(519) 791-7325</a></li>
+          <li><a href="mailto:suryacleaningltd@gmail.com">suryacleaningltd@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li>Office &amp; commercial cleaning</li>
+          <li>Residential cleaning</li>
+          <li>Floor &amp; carpet care</li>
+          <li>Deep / move-in-out cleaning</li>
+          <li>Specialty &amp; disinfection services</li>
+          <li>Eco-friendly cleaning</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="legal">
+        <span>&copy; Surya Cleaning. All rights reserved.</span>
+        <span>Windsor &middot; Chatham &middot; Amherstburg &middot; Southwestern Ontario</span>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<div class="callbar"><a href="tel:5197917325">Call Surya Cleaning &mdash; (519) 791-7325</a></div>
+
+</body>
+</html>

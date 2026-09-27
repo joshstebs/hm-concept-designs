@@ -1,0 +1,38 @@
+{
+ "slug": "piskeys-mobile",
+ "business": "Piskey's Mobile Auto Detailing",
+ "source": "https://www.detailingwindsor.ca/",
+ "facts_used": [
+  "Piskey's Mobile Auto Detailing",
+  "Setting Windsor's Highest Standard for Ceramic Coatings, Paint Correction & Vehicle Protection",
+  "Raising the Standard for Auto Detailing in Windsor, Ontario",
+  "We Bring the Shop to You",
+  "519-819-7713",
+  "info@detailingwindsor.com",
+  "13165 Tecumseh Road East, Windsor, Ontario. Unit K",
+  "OPENING HOURS: Mon - Fri: 8am - 5pm; Saturday: 8am - 3pm; Sunday: Closed",
+  "services: Ceramic Coatings, Paint Correction, Mobile Auto Detailing, Paint Protection Film (PPF), Window Tint",
+  "products named by the business: C.Quartz Finest Reserve, Opti-Coat Pro",
+  "service area: South Windsor, Riverside, Walkerville, East Windsor, Tecumseh, LaSalle, Lakeshore, Amherstburg, Oldcastle, Essex County",
+  "story: born and raised in Windsor; at 16 worked as a car wash attendant after school; 2010 launched one of Windsor Essex County's first dedicated mobile auto detailing units; went door-to-door to demonstrate quality; 2014 Windsor Chamber of Commerce 'New Business of the Year' Award",
+  "review published by the business: Dr. David Mady, customer since day 1 for Piskey's (short excerpt quoted verbatim)",
+  "FAQ answers on mobile coverage, mobile and shop-based service, specialities and booking",
+  "ghost of a pitch note: 'Please include your vehicle year, make, model, a brief description of condition, and which services you are interested in'"
+ ],
+ "sections": [
+  "static header",
+  "hero + route-line panel",
+  "services spec sheet (5 rows)",
+  "products used",
+  "coverage two-column list",
+  "timeline (4 entries)",
+  "full-width pull quote",
+  "FAQ (4)",
+  "contact",
+  "footer",
+  "sticky mobile call bar"
+ ],
+ "structural_device": "Spine-and-route layout: a vertical rail motif carries the hero facts, the two-column neighbourhood coverage list, and a chronological timeline of the owner's story; services are presented as a label/value spec sheet with monospace annotations.",
+ "thin_source": false,
+ "invented": "none"
+}

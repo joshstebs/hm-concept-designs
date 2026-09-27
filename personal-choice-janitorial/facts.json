@@ -1,0 +1,34 @@
+{
+  "slug": "personal-choice-janitorial",
+  "business": "Personal Choice Janitorial Services",
+  "source": "https://www.personalchoicejanitorial.ca/",
+  "facts_used": [
+    "Business name: Personal Choice Janitorial Services",
+    "Trade: commercial janitorial / cleaning",
+    "Service area: Windsor and Essex County",
+    "Phone: 519-979-0705 (published tel: link)",
+    "Email: choicejanitorial24@yahoo.com",
+    "Over 25 years in business",
+    "24-hour support and 24/7 emergency janitorial services",
+    "Services commercial, retail, institutional and industrial properties",
+    "Sterilizes and maintains bathrooms, strips floors, washes windows, all according to the client's own standards",
+    "Services available to offices, commercial spaces, shops and industrial locations throughout Windsor and Essex County",
+    "Specialties: Commercial Cleaning",
+    "In-home / residential cleaning; book an appointment for office or home cleaning in Windsor",
+    "Tagline: A Spotless Reputation and Service that Shines",
+    "Positioning: numerous janitorial options exist within Windsor and Essex County; praised for service quality, dependability and dedication to the craft"
+  ],
+  "sections": [
+    "hero (typographic, no image)",
+    "why we are different (two-column run-in)",
+    "commercial cleaning service ledger (hairline rows)",
+    "properties we clean (4-sector ruled band)",
+    "24-hour emergency band",
+    "in-home cleaning panel",
+    "contact (definition list)",
+    "footer + sticky mobile call bar"
+  ],
+  "structural_device": "Dark left vertical rail (sticky desktop sidebar carrying nav, phone, email) beside a document column; hero is pure typography over a copper radial wash, services rendered as a numbered hairline ledger with no cards.",
+  "thin_source": false,
+  "invented": "none"
+}

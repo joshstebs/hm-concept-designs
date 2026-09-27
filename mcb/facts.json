@@ -1,0 +1,41 @@
+{
+  "slug": "mcb",
+  "business": "MCB Electrical Contractors",
+  "source": "https://www.mcbelectrical.ca/",
+  "facts_used": [
+    "Name: MCB Electrical Contractors (TITLE: Electrical Contractors in Windsor, ON | MCB Electric)",
+    "City: 'Windsor, ON' / 'Electrical Contractors in Windsor, ON You Can Rely On'",
+    "Phone (published, tel: link in source): (519) 962-5855",
+    "Email (published): chris@mcbelectrical.ca",
+    "Address as published in their footer: 'Windsor, ON N8Y 2N6, Canada'",
+    "Positioning as published: 'electrical work isn't just about wiring and panels, it's about keeping people safe, businesses running, and homes comfortable' / 'serves homeowners, business owners, property managers, and industrial facilities throughout Windsor'",
+    "'Our team of licensed electricians'",
+    "Positioning as published: 'From new home wiring to industrial motor controls, MCB Electrical Contractors brings the same level of precision and code knowledge to every job, regardless of size.'",
+    "Positioning as published: 'electrical issues rarely wait for a convenient time, which is why our team approaches every call with urgency and every installation with long-term reliability in mind'",
+    "Residential services as published: new home wiring, home rewiring, electrical panel upgrades, outlet and lighting installation, EV charger installation, smart home electrical work, circuit breaker replacement, surge protection, ceiling fan installation, electrical safety inspections",
+    "Commercial services as published: office and retail electrical systems, commercial lighting installation, tenant improvements, power distribution design, emergency lighting, parking lot lighting, data and low-voltage wiring, electrical maintenance, code compliance inspections",
+    "Industrial services as published: industrial power distribution, machinery and equipment wiring, motor controls, control panel installation, PLC and automation systems, conveyor system wiring, high-voltage installations, preventive maintenance, plant shutdown maintenance support to minimize downtime",
+    "Generator services as published: generator installation, replacement, and repair, standby generator systems, automatic transfer switch installation, portable generator connections, generator load testing, fuel system inspections, monitoring and diagnostics, emergency generator service",
+    "Category handling as published: 'Each service area is handled by electricians familiar with the specific codes, equipment, and safety standards that apply to that type of property.'",
+    "Why-choose copy as published: 'attention to code compliance, safety, and long-term system reliability' / 'Our electricians take time to understand the specific challenges of each property before recommending a solution.' / 'A century-old Windsor home has different electrical needs than a growing retail space, and a manufacturing plant running multiple shifts has different priorities than a homeowner adding an EV charger.' / 'a single, trusted point of contact' / 'A tripped breaker, a failed generator during a storm, or a malfunctioning control panel on a production line can all bring daily life or business operations to a stop.' / 'Our team prioritizes fast response and clear communication so property owners always know what's happening and what to expect next.'",
+    "Process as published: 'Reach out to describe your project or issue, and our team will schedule an assessment or provide a quote based on your specific needs.' / 'we handle the details, including permits, code compliance, and coordination with builders or property managers when needed, so you can focus on your home, business, or facility rather than the electrical logistics behind it.'",
+    "Requests as published: 'request a free quote' / 'Contact MCB Electrical Contractors now to schedule service or request your free quote.'"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Sticky light nav: wordmark, page links, squared tap-to-call button",
+    "Hero: company story copy with a four-item numbered Service index card (Residential, Commercial, Industrial, Generator)",
+    "Services: four alternating full-width chapters, each with a large outlined numeral column and a two-column 'included' list divided by hairlines",
+    "Why Windsor property owners choose MCB: editorial two-column band with a numbered fact rail",
+    "Getting started: three numbered process steps on rule-topped columns",
+    "Contact: definition list for phone, email, published address and service area, plus a free-quote request panel",
+    "Footer + sticky mobile call bar"
+  ],
+  "structural_device": "Light corporate chapter flow: hero with a numbered service index card, then four alternating service chapters whose identifier is a large outlined numeral in a narrow left column with two-column hairline 'included' lists, an inverted editorial why-us band, and a numbered three-step process.",
+  "thin_source": false,
+  "invented": "none",
+  "omitted": [
+    "Testimonials - the source has a 'See What Our Customers Are Saying' heading but no review text, so no quotes were written",
+    "Any price, rate or offer - the concept pages carry no pricing"
+  ]
+}

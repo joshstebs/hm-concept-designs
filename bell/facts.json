@@ -1,0 +1,41 @@
+{
+  "slug": "bell",
+  "business": "Bell Electric",
+  "source": "http://www.bellelectric.ca/about-us (home page scrape: http://www.bellelectric.ca/)",
+  "facts_used": [
+    "Name: Bell Electric (TITLE: About Us - Bell Electric)",
+    "City/location as published: 'Windsor, Ontario, Canada'",
+    "Service area: 'Servicing Windsor /Essex Residential-commercial-industrial'",
+    "Phone (published, tel: link in source): 519-796-0701 / 519.796.0701",
+    "Email (published): bellelectric.ltd21@gmail.com",
+    "Credentials as published: 'locally owned fully licensed and insured Electrical Contractor'",
+    "Experience as published, home page: 'Over 20 Years of Experience'; about page: 'servicing Windsor/Essex County with 24 years in the industry'",
+    "About text as published: 'We Offer Top Quality Services in Residential, Commercial, and Industrial applications.'",
+    "Master Electrician: 'Bell Electric offers a practice that is certified by a Master Electrician which ensures the safety and quality for both your business and home that your family deserves.'",
+    "Mission as published: 'Our Mission is to strive to maximize internal and external customer loyalty. We take tremendous pride in communication with our customers needs in accessing every situation.'",
+    "Job-site care as published: 'we take great pride in leaving every job site as clean as it was upon arrival'",
+    "Workmanship as published: 'With Bell Electric you will receive honest, reliable workmanship from our experts in the field who always adhere to the strict Ontario Electrical Safety Codes Standards.'",
+    "Licence as published: 'ESA/ECRA #7014742'",
+    "Calls to action as published: 'Get a free quote.' / 'CALL US TODAY FOR YOUR FREE QUOTE'",
+    "Home-page CTAs as published: 'Get a Quote View our Work'"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Masthead with boxed wordmark and squared tap-to-call button, plus numbered section index bar",
+    "Hero on diagonal stripe field: 'Over 20 years of experience.' with contact slab (phone, email, location, markets)",
+    "Markets: Roman numeral I / II / III band for residential, commercial, industrial",
+    "About: side label column plus body copy with a pull quote on Ontario Electrical Safety Code standards",
+    "What you can expect: six-item CSS tick checklist",
+    "Certificate band: ESA/ECRA #7014742",
+    "Contact: phone, email and free-quote note box",
+    "Footer + sticky mobile call bar"
+  ],
+  "structural_device": "Industrial signage: yellow signal bar, striped diagonal hero background, boxed wordmark, numbered index bar under the masthead, Roman numeral three-market band, tick-mark checklist and a full-width certificate band.",
+  "thin_source": false,
+  "invented": "none",
+  "omitted": [
+    "Any service list beyond the three published market categories - the site publishes no service detail, so no services were invented",
+    "'View our Work' gallery - no portfolio content exists in the scrape",
+    "Home-page footer credit line for the theme developer - not business content"
+  ]
+}

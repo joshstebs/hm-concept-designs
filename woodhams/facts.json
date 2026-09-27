@@ -1,0 +1,24 @@
+{
+  "slug": "woodhams",
+  "business": "Woodham's Combustion Inc.",
+  "source": "NONE",
+  "facts_used": [
+    "Business name: Woodham's Combustion Inc. (as supplied with the prospect and used as the page name)",
+    "Trade: heating",
+    "Known city: Kingsville, Ontario"
+  ],
+  "sections": [
+    "Concept banner",
+    "Centred opening wordmark block with rule divider",
+    "The record: definition-list table of confirmed facts",
+    "How this concept was built (confirmed vs not published panels)",
+    "Pull quote on the rebuild",
+    "How this becomes the real site (3 numbered steps)",
+    "Contact section stating that no phone or email is displayed",
+    "Footer + sticky bottom bar linking to the contact section"
+  ],
+  "structural_device": "Thin-source single-column editorial: a hairline-framed centre column, a definition-list 'record' of confirmed facts, and a paired 'confirmed / not published' panel that makes the sourcing explicit. No hero imagery, no phone, no service cards.",
+  "thin_source": true,
+  "invented": "none",
+  "contact_policy": "Rule 6 fallback could not be applied: the business publishes no phone number and no email address of its own, and third-party directory numbers are excluded by the thin-source rule. The page therefore renders no tel: and no mailto: link at all. The sticky bottom bar links to the on-page contact section instead of a tel: link."
+}

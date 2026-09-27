@@ -1,0 +1,38 @@
+{
+ "slug": "ryco",
+ "business": "RYCO Solutions",
+ "source": "https://rycosolutions.ca/",
+ "facts_used": [
+  "RYCO Solutions",
+  "Windsor-Essex",
+  "window washing, eavestrough cleaning, and pressure washing",
+  "519-209-3528",
+  "contactrycosolutions@gmail.com",
+  "1778 Erie Ave, Amherstburg, ON",
+  "Available 24/7",
+  "Windsor, LaSalle, Amherstburg, Kingsville, Leamington, Tecumseh, Tilbury, Chatham-Kent",
+  "220 F hot water solution",
+  "eco-friendly products",
+  "Receive Service Quotes within 24-Hours",
+  "D Renaud",
+  "T Noble",
+  "B Raheb (review attributions as published on their site)"
+ ],
+ "sections": [
+  "concept banner",
+  "nav",
+  "hero + 220F card",
+  "trust strip",
+  "three services",
+  "service area",
+  "process",
+  "testimonials",
+  "FAQ",
+  "contact",
+  "footer"
+ ],
+ "structural_device": "Reference build: teal/slate split hero, quad trust strip, three service cards, dark area band",
+ "thin_source": false,
+ "invented": "none",
+ "note": "Reference page for the set; written by Herb."
+}

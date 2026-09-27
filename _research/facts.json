@@ -295,7 +295,7 @@
  },
  "cardude": {
   "source": "https://cardudedetailing.com/",
-  "title": "cardudedetailing.com \u2013 \u201cProfessional Car Detailing Services in Ontario, Canada.\u201d",
+  "title": "cardudedetailing.com – “Professional Car Detailing Services in Ontario, Canada.”",
   "tel_links": [
    "tel:+12269611796"
   ],
@@ -407,7 +407,7 @@
  },
  "bell": {
   "source": "http://www.bellelectric.ca/about-us",
-  "title": "About Us \u2013 Bell Electric",
+  "title": "About Us – Bell Electric",
   "tel_links": [
    "tel:5197960701"
   ],
@@ -450,5 +450,15 @@
    "519.982.3940"
   ],
   "chars": 4355
+ },
+ "extreme-car-cleaning": {
+  "source": "https://www.extremecarcleaning.com/",
+  "title": "HOME | Extreme Car Cleaning",
+  "tel_links": [],
+  "phones": [
+   "519-965-5990"
+  ],
+  "chars": 973,
+  "note": "Added during the concept build: the Wix own-site was live and matched the Tecumseh directory address/phone. Extra pages scraped as extreme-car-cleaning_extra0..2.md"
  }
 }

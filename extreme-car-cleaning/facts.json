@@ -1,0 +1,37 @@
+{
+ "slug": "extreme-car-cleaning",
+ "business": "Extreme Car Cleaning",
+ "source": "https://www.extremecarcleaning.com/ (home, /about-us, /services, /contact)",
+ "facts_used": [
+  "Extreme Car Cleaning",
+  "Tecumseh, ON",
+  "12049 Cranbrook Crescent, Tecumseh, ON N8N 2M1",
+  "(519) 965-5990 / 519-965-5990",
+  "extremecarcleaning2@gmail.com",
+  "Hours Of Operation Mon - Sun 10:00am - 5:00pm",
+  "Our service was built on the ideal that everyone deserves to get the very most from our Detailing Service",
+  "In the last 33 years we have Won the Consumer Choice Award for Detailing in Canada",
+  "Trained with Legendary Detailing Instructor Yvan Lacroix",
+  "Certified by the International Detailing Association",
+  "certified Professional Ceramic Coating Installers",
+  "state of the art equipment and professional grade products",
+  "Interior Detailing: Our Interiors made us Famous; Interiors Won us the Consumer Choice Award for 2020; interior experts using the newest methods and the safest products; odour elimination not included and may require an Ozone and Enzyme Treatment which is also offered",
+  "Exterior Detailing: thorough wash of all exterior plastics and surfaces; tires, trim, paint, clay-bar and wax if applicable",
+  "Paint Correction: Paint Inspection and Report to document paint thickness and condition; reduce paint defects (dirt, orange peel, visible scratches); level the painted surface; increase reflective properties and depth of the colour",
+  "Ceramic Coating: remove contamination of the paint, one-step polish, premium paint prep solution, professional-grade Ceramic Coating; 1 Year & 5 Year Ceramic Coatings currently offered"
+ ],
+ "sections": [
+  "letterhead masthead",
+  "centred hero plaque with CSS medallion",
+  "credentials band (4)",
+  "service bands (4, ruled full-width rows)",
+  "award plaque",
+  "contact",
+  "footer",
+  "sticky mobile call bar"
+ ],
+ "structural_device": "Symmetrical letterhead/plaque layout: cream and cream-dark bands, a centred medallion hero, four full-width service bands split index/description, and an award plaque box; no navigation chrome beyond a centred masthead.",
+ "thin_source": false,
+ "thin_source_note": "Research had no scrape for this slug; a live own-site was found and verified during the build (same address and phone as the directory listings), so the page was built from that site instead of a thin name/trade/city page. No directory-only data (ratings, review counts) was used.",
+ "invented": "none"
+}

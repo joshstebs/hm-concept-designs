@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LARMIK PlumbRight | Plumbing — concept website</title>
+<meta name="description" content="A concept website for LARMIK PlumbRight, a plumbing business.">
+<style>
+  :root{
+    --night:#0d1116; --night2:#151c24; --steel:#8e9caa; --sheen:#c9d5e0; --white:#f2f5f8;
+    --wrap:880px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;min-height:100vh;color:var(--white);
+    background:
+      radial-gradient(900px 520px at 80% -10%, rgba(142,156,170,.22), transparent 62%),
+      linear-gradient(165deg,#0d1116 0%, #151c24 58%, #0b1116 100%);
+    font:16px/1.7 -apple-system,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.015em}
+  p{margin:0 0 1em}
+  a{color:var(--sheen)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+
+  .concept{position:sticky;top:0;z-index:60;background:#05080b;color:#d8dee5;text-align:center;
+    padding:10px 16px;font-size:.78rem;font-weight:600;letter-spacing:.01em}
+  .concept b{color:#fff}
+
+  main{display:flex;flex-direction:column;justify-content:center;min-height:calc(100vh - 40px)}
+
+  .card{padding:64px 0 72px;text-align:center}
+  .mark{display:inline-flex;align-items:center;gap:12px;margin-bottom:34px}
+  .mark i{display:inline-block;width:34px;height:2px;background:var(--steel)}
+  .mark span{font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;color:var(--steel);
+    font-weight:700}
+  h1{font-size:clamp(1.85rem,6vw,3.1rem);font-weight:800;letter-spacing:.02em;text-transform:uppercase}
+  .trade{margin:22px 0 0;font-size:.78rem;letter-spacing:.4em;text-transform:uppercase;
+    color:var(--sheen);font-weight:700}
+  .hairline{width:96px;height:1px;background:rgba(201,213,224,.4);margin:38px auto}
+  p.note{max-width:52ch;margin:0 auto 1em;color:#aeb9c4;font-size:1.02rem}
+  p.small{max-width:46ch;margin:0 auto 1em;color:#8b97a2;font-size:.9rem}
+
+  #contact{margin-top:44px;padding-top:38px;border-top:1px solid rgba(201,213,224,.18)}
+  #contact h2{font-size:.76rem;letter-spacing:.28em;text-transform:uppercase;color:var(--steel);
+    font-weight:700;margin-bottom:14px}
+  .placeholder{display:inline-block;border:1px dashed rgba(201,213,224,.38);border-radius:3px;
+    padding:16px 26px;color:#c3ced8;font-size:.95rem;min-height:48px}
+  footer{padding:30px 0 104px;text-align:center;font-size:.78rem;color:#7c8792;
+    letter-spacing:.08em}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(5,8,11,.97);
+    border-top:1px solid rgba(201,213,224,.2)}
+  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;
+    background:#c9d5e0;color:#0d1116;font-weight:800;text-decoration:none;border-radius:3px;
+    font-size:1rem;letter-spacing:.03em}
+  @media(max-width:760px){.callbar{display:block}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for LARMIK PlumbRight</div>
+
+<main>
+  <div class="wrap card">
+    <p class="mark"><i aria-hidden="true"></i><span>Plumbing</span><i aria-hidden="true"></i></p>
+    <h1>LARMIK PlumbRight</h1>
+    <p class="trade">Plumbing</p>
+    <div class="hairline" aria-hidden="true"></div>
+    <p class="note">This is a concept homepage, built to show how a simple, modern site for LARMIK PlumbRight could look.</p>
+    <p class="small">No public website content was available when this page was prepared, so nothing here has been invented: no services, service area, hours or phone number appear until they are confirmed by the business.</p>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="placeholder">Your phone number and email will appear here</p>
+    </section>
+  </div>
+</main>
+
+<footer>LARMIK PlumbRight — concept page</footer>
+
+<div class="callbar"><a href="#contact">Get in touch</a></div>
+
+</body>
+</html>

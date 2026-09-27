@@ -1,0 +1,36 @@
+{
+  "slug": "royal",
+  "business": "Royal Cleaning Systems",
+  "source": "https://rcssystems.ca/",
+  "facts_used": [
+    "Business name: Royal Cleaning Systems (RCS)",
+    "Trade: commercial and industrial cleaning / janitorial",
+    "Page title and content confirm Windsor & Essex County cleaning company; also serves all of Ontario",
+    "Cities named: Windsor, London, Sarnia, Toronto",
+    "Established 1998; over 25 years serving Ontario; 100% owner-operated",
+    "Founded by Kris Laskowski",
+    "Phone: 519.982.3940 (published tel: link)",
+    "Email: rcssystems247@gmail.com",
+    "9 service types: Office Cleaning, Commercial Cleaning, Industrial Cleaning, Janitorial Services, Carpet & Upholstery, Hard Floor Cleaning, Construction Clean-up, Window Cleaning, Landscaping",
+    "Fully insured & bonded",
+    "Commercial-grade equipment: Windsor Saber Compact 17, Tennant 7200 rider scrubber, professional carpet systems",
+    "Flexible scheduling: days, evenings, weekends, worked around the client's operation",
+    "Satisfaction guaranteed - if it's not right, we make it right",
+    "Free no-obligation quotes; typical response within one business day",
+    "4-step process: Request a Quote, Receive Your Plan, We Get to Work, Ongoing Excellence",
+    "Taglines: Cleaning done with Royal Precision; More than you expect; we show up like a neighbour"
+  ],
+  "sections": [
+    "sticky banner + centred masthead navigation",
+    "centred hero with geometric crest mark and carets",
+    "4-cell statistics rail (1998 / 25+ / 09 / 100%)",
+    "3x3 numbered service matrix with hairline grid borders",
+    "story and standards split (pull quote + plus-list + equipment callout)",
+    "4-step horizontal timeline",
+    "centred contact with 3-cell info table",
+    "footer + sticky mobile call bar"
+  ],
+  "structural_device": "Gold-on-black luxury treatment: centred serif masthead and hero, everything symmetric and centred, services presented as a bordered 3x3 numbered matrix (no cards, no rounded corners), process as a horizontal timeline on a hairline rule.",
+  "thin_source": false,
+  "invented": "none"
+}

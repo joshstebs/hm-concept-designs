@@ -1,0 +1,35 @@
+{
+  "slug": "jjs",
+  "business": "JJS Electrical Service",
+  "source": "https://www.jjselectricalservice.ca/",
+  "facts_used": [
+    "Name: JJS Electrical Service (TITLE: JJS Electrical Service)",
+    "Trade: electrical contractor; 'Residential / Commercial / Industrial'",
+    "Tagline as published: 'JJS Electrical Service gets the job done right!'",
+    "About as published: 'Our electrical experts are dedicated to completing your project (large or small) with quality results, on time, and within your budget.'",
+    "Services as published: 'Free Estimates', 'Residential', 'Commercial', 'Industrial', 'Fire Alarms', '24/7 Service', 'Plant Services'",
+    "Qualifications as published: 'Over 15 years experience, Master Electrician, Fire Alarm Certification, PLC and robotics.'",
+    "Phone (published in page text): 519-791-0573",
+    "Email (published): jjselectric@bell.net",
+    "Location: Lakeshore, Ontario - from the Harbour & Main prospect record for this business, not stated on their own site"
+  ],
+  "sections": [
+    "Sticky concept banner",
+    "Monospace top bar nav with section links and tap-to-call",
+    "Centred hero: business name, published tagline, published about line",
+    "Service sheet card: phone, email, estimates, availability, qualifications, additional certification",
+    "Capabilities: seven tiles, each with a numbered monospace label and left accent bar",
+    "Full-width 24/7 SERVICE band with tap-to-call",
+    "Qualifications on file: definition table",
+    "Contact: monospace terminal block plus two large tap-to-contact tiles",
+    "Footer + sticky mobile call bar"
+  ],
+  "structural_device": "Work-order spec sheet: centred hero over a bordered 'service sheet' data card, monospace labels throughout, then capabilities as a seven-tile grid with left accent bars and qualifications as a two-column definition table.",
+  "thin_source": false,
+  "invented": "none",
+  "omitted": [
+    "Freestanding service descriptions - the source publishes service names only, so each tile restates the published name plus the published qualification or availability fact rather than inventing detail",
+    "Testimonials, hours, staff names and pricing - none published in the source"
+  ],
+  "notes": "Source page is 510 characters and lists services as bare names. City (Lakeshore, Ontario) is used from the supplied prospect record only; the page claims nothing else beyond what the site publishes."
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power Traxx Electric — Electrical Contractor | Concept Page</title>
+<meta name="description" content="A concept single-page website for Power Traxx Electric, electrical contractor.">
+<style>
+  :root{
+    --ink:#0f1215; --ink2:#1c2126; --paper:#f3f1ec; --paper2:#e8e4da;
+    --amber:#efa007; --line:#d5cfc1; --muted:#63665e;
+    --wrap:960px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.68 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3{line-height:1.1;margin:0 0 .55em;letter-spacing:-.015em}
+  p{margin:0 0 1.05em}
+  a{color:var(--ink)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+
+  /* concept banner — sticky, top of page */
+  .concept{position:sticky;top:0;z-index:80;background:var(--ink);color:#f6e6c2;
+    font-size:.78rem;font-weight:600;text-align:center;padding:10px 16px;letter-spacing:.01em}
+  .concept b{color:#fff}
+
+  /* top strip — deliberately not sticky */
+  .strip{background:var(--paper2);border-bottom:1px solid var(--line)}
+  .strip-in{display:flex;align-items:center;gap:20px;flex-wrap:wrap;
+    max-width:var(--wrap);margin:0 auto;padding:6px 22px}
+  .wordmark{font-weight:900;letter-spacing:.16em;font-size:.82rem;text-transform:uppercase;text-decoration:none;
+    display:inline-flex;align-items:center;min-height:44px}
+  .strip nav{margin-left:auto;display:flex;gap:4px}
+  .strip nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;
+    font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+  .strip nav a:hover{color:var(--ink);background:rgba(15,18,21,.06)}
+
+  .stripe{height:12px;
+    background:repeating-linear-gradient(135deg,var(--ink) 0 12px,var(--amber) 12px 24px)}
+
+  /* broadside poster hero — centred, single column, no panels */
+  .poster{padding:66px 0 52px;text-align:center;position:relative;overflow:hidden}
+  .poster:before{content:"";position:absolute;inset:0;
+    background:radial-gradient(620px 260px at 50% 8%, rgba(239,160,7,.16), transparent 70%)}
+  .poster > *{position:relative}
+  .kicker{font-size:.72rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+  h1{font-size:clamp(2.5rem,11.5vw,6.4rem);font-weight:900;line-height:.94;
+    text-transform:uppercase;letter-spacing:.005em;margin:0 0 10px;word-break:break-word}
+  h1 .ghost{color:var(--ink)}
+  @supports ((-webkit-text-stroke:1px #000) or (text-stroke:1px #000)){
+    h1 .ghost{color:transparent;-webkit-text-stroke:2px var(--ink);text-stroke:2px var(--ink)}
+  }
+  .poster .trade{font-size:clamp(1rem,2.6vw,1.32rem);font-weight:700;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--amber);text-shadow:0 1px 0 rgba(15,18,21,.18)}
+  .poster .hairline{width:110px;height:3px;background:var(--ink);margin:26px auto 0}
+  .poster .note{max-width:56ch;margin:24px auto 0;color:var(--muted);font-size:1.02rem}
+
+  /* notice rows — centred broadside blocks */
+  section{padding:62px 0}
+  .band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .rownum{font-size:.72rem;font-weight:800;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--muted);text-align:center;margin-bottom:14px}
+  h2{font-size:clamp(1.4rem,3.6vw,2rem);font-weight:800;text-align:center;max-width:34ch;margin:0 auto .5em}
+  .body{max-width:62ch;margin:0 auto;text-align:center}
+  .body.left{text-align:left}
+  ul.todo{list-style:none;padding:0;margin:26px auto 0;max-width:60ch}
+  ul.todo li{padding:14px 2px 14px 30px;border-bottom:1px solid var(--line);position:relative;
+    text-align:left;font-size:.99rem;color:var(--ink2)}
+  ul.todo li:before{content:"";position:absolute;left:2px;top:24px;width:12px;height:2px;background:var(--amber)}
+  ul.todo li:last-child{border-bottom:0}
+
+  footer{background:var(--ink);color:#a9aaa2;font-size:.85rem;padding:34px 0}
+  footer .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+  footer .mk{color:#f6e6c2;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+  @media(max-width:560px){
+    .poster{padding:48px 0 40px}
+    section{padding:48px 0}
+    .strip nav a{padding:0 9px;letter-spacing:.06em}
+  }
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Power Traxx Electric</div>
+
+<div class="strip">
+  <div class="strip-in">
+    <a class="wordmark" href="#top">Power Traxx Electric</a>
+    <nav>
+      <a href="#onfile">On file</a>
+      <a href="#page">The page</a>
+      <a href="#next">Next step</a>
+    </nav>
+  </div>
+</div>
+
+<main id="top">
+  <div class="stripe"></div>
+
+  <section class="poster">
+    <div class="wrap">
+      <p class="kicker">Concept page</p>
+      <h1>Power <span class="ghost">Traxx</span> Electric</h1>
+      <p class="trade">Electrical contractor</p>
+      <div class="hairline" role="presentation"></div>
+      <p class="note">This design was built from the two things that could be confirmed for Power Traxx Electric — the business name and the trade. Everything else on the page is left to you, so nothing here is a guess about your business.</p>
+    </div>
+  </section>
+
+  <div class="stripe"></div>
+
+  <section id="onfile" class="band">
+    <div class="wrap">
+      <p class="rownum">Section 01</p>
+      <h2>What we have on file</h2>
+      <p class="body"><strong>Electrical contractor.</strong> That is the full extent of it. No service list, no phone number, no email, no address and no company story are printed on this page, because none of them could be confirmed from your own business. A website should never go to customers carrying details that were guessed at.</p>
+    </div>
+  </section>
+
+  <section id="page">
+    <div class="wrap">
+      <p class="rownum">Section 02</p>
+      <h2>What your finished page carries</h2>
+      <ul class="todo">
+        <li>Your services, written the way you would describe them to a customer</li>
+        <li>The towns and county roads you actually cover</li>
+        <li>Your phone number, set up as tap-to-call on a phone</li>
+        <li>Your email, set up as tap-to-email</li>
+        <li>Photographs of work you have completed</li>
+        <li>Your own description of how you run a job and how you like to work</li>
+        <li>Answers to the questions customers ask before they pick up the phone</li>
+      </ul>
+      <p class="body" style="margin-top:28px">Send any one of these and it goes on the page the same day.</p>
+    </div>
+  </section>
+
+  <section id="next" class="band">
+    <div class="wrap">
+      <p class="rownum">Section 03</p>
+      <h2>Next step</h2>
+      <p class="body">Reply to the email that brought you to this link with your service list, the area you cover and your phone number. We set them into this design and send the updated page straight back to you.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="mk">Power Traxx Electric</span>
+    <span>Electrical contractor — concept page</span>
+  </div>
+</footer>
+
+</body>
+</html>

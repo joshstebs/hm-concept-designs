@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCB Electrical Contractors — Electrical Contractors in Windsor, ON</title>
+<meta name="description" content="MCB Electrical Contractors provides residential, commercial, industrial and generator electrical services for homeowners, businesses, property managers and facilities across Windsor, ON.">
+<style>
+  :root{
+    --paper:#f7f6f3; --paper-2:#ecebe6; --ink:#0f2233; --ink-2:#24384a; --line:#d9d7d0;
+    --teal:#0e6e70; --teal-2:#0a4f52; --muted:#5b6b78; --wrap:1140px;
+    --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);overflow-x:hidden;
+    font:17px/1.68 var(--sans);-webkit-font-smoothing:antialiased}
+  h1,h2,h3{margin:0 0 .55em;line-height:1.1;letter-spacing:-.02em;font-weight:750}
+  h1{font-size:clamp(1.95rem,5.1vw,3.2rem)}
+  h2{font-size:clamp(1.45rem,3.6vw,2.15rem)}
+  h3{font-size:1.12rem}
+  p{margin:0 0 1em}
+  a{color:var(--teal)}
+  a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+  .eyebrow{font-size:.71rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800;color:var(--teal)}
+  /* banner */
+  .concept{position:sticky;top:0;z-index:70;background:#0f2233;color:#e8eef2;font-size:.76rem;
+    text-align:center;padding:10px 14px;font-weight:600}
+  .concept b{color:#fff}
+  /* nav */
+  header.site{position:sticky;top:37px;z-index:60;background:rgba(247,246,243,.96);
+    backdrop-filter:blur(7px);border-bottom:1px solid var(--line)}
+  .nav-in{max-width:var(--wrap);margin:0 auto;padding:13px 22px;display:flex;align-items:center;gap:16px}
+  .wm{text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:9px;min-height:44px}
+  .wm b{font-size:1.16rem;font-weight:800;letter-spacing:.04em}
+  .wm span{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .navlinks{margin-left:auto;display:flex;align-items:center;gap:24px;font-size:.87rem;font-weight:650}
+  .navlinks a{color:var(--ink-2);text-decoration:none;padding:12px 0;display:inline-block}
+  .navlinks a:hover{color:var(--teal)}
+  .navlinks a.call{border:2px solid var(--ink);padding:11px 16px;min-height:46px;
+    display:inline-flex;align-items:center;color:var(--ink);font-weight:750}
+  .navlinks a.call:hover{background:var(--ink);color:#fff}
+  @media(max-width:800px){.navlinks a.pg{display:none}}
+  /* hero */
+  .hero{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff,var(--paper))}
+  .hero-in{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;padding:66px 0 70px;align-items:start}
+  .hero h1{max-width:26ch}
+  .hero p.lead{color:var(--ink-2);font-size:1.06rem;max-width:56ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 24px;
+    text-decoration:none;font-weight:750;font-size:.94rem}
+  .btn.solid{background:var(--teal);color:#fff}
+  .btn.out{border:1px solid var(--ink);color:var(--ink)}
+  .btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .svc-index{border:1px solid var(--line);background:#fff}
+  .svc-index h2{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
+    margin:0;padding:16px 20px;border-bottom:1px solid var(--line);font-weight:800}
+  .svc-index ol{list-style:none;margin:0;padding:0;counter-reset:c}
+  .svc-index li{counter-increment:c;border-bottom:1px solid var(--line)}
+  .svc-index li:last-child{border-bottom:0}
+  .svc-index a{display:grid;grid-template-columns:38px 1fr;gap:10px;align-items:center;
+    padding:16px 20px;text-decoration:none;color:var(--ink);min-height:56px}
+  .svc-index a:hover{background:var(--paper-2)}
+  .svc-index a:before{content:"0" counter(c);font-size:.74rem;font-weight:800;letter-spacing:.14em;color:var(--teal)}
+  .svc-index strong{font-size:.98rem;display:block;font-weight:700}
+  .svc-index small{color:var(--muted);font-size:.82rem;font-weight:600}
+  @media(max-width:900px){.hero-in{grid-template-columns:1fr;gap:34px;padding:48px 0 54px}}
+  /* chapters */
+  .chapters{padding:0 0 10px}
+  .chapter{border-bottom:1px solid var(--line);padding:56px 0}
+  .chapter-grid{display:grid;grid-template-columns:.24fr 1fr;gap:40px;align-items:start}
+  .chapter .fig{font-size:clamp(2.4rem,7vw,4rem);font-weight:800;line-height:.9;color:var(--paper-2);
+    -webkit-text-stroke:1px var(--line);display:block}
+  .chapter h2{max-width:24ch}
+  .chapter p.intro{color:var(--ink-2);max-width:70ch}
+  .inc{list-style:none;margin:26px 0 0;padding:0;columns:2;column-gap:40px}
+  .inc li{break-inside:avoid;border-top:1px solid var(--line);padding:9px 0;font-size:.92rem;color:var(--ink-2);
+    font-weight:600}
+  .inc li:before{content:"";display:inline-block;width:12px;height:12px;border:2px solid var(--teal);
+    margin-right:10px;vertical-align:-1px}
+  @media(max-width:820px){.chapter-grid{grid-template-columns:1fr;gap:18px}.inc{columns:1}}
+  /* why */
+  .why{background:var(--ink);color:#e7edf1;padding:74px 0}
+  .why h2{color:#fff;max-width:28ch}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:14px}
+  .why-grid p{color:#c6d3da;max-width:60ch}
+  .why-facts{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.2)}
+  .why-facts li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:18px 0;
+    border-bottom:1px solid rgba(255,255,255,.14);font-size:.95rem;color:#d8e2e7}
+  .why-facts b{color:#7fc8c9;font-size:.8rem;letter-spacing:.12em}
+  @media(max-width:880px){.why-grid{grid-template-columns:1fr;gap:26px}}
+  /* process */
+  .process{padding:74px 0}
+  .p-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:34px}
+  .p-steps article{border-top:3px solid var(--teal);padding-top:20px}
+  .p-steps .n{display:block;font-size:.74rem;font-weight:800;letter-spacing:.2em;color:var(--muted);
+    margin-bottom:12px}
+  .p-steps p{color:var(--ink-2);font-size:.95rem;margin:0}
+  @media(max-width:820px){.p-steps{grid-template-columns:1fr;gap:24px}}
+  /* contact */
+  .contact{background:var(--paper-2);border-top:1px solid var(--line);padding:70px 0 78px}
+  .c-grid{display:grid;grid-template-columns:1fr .85fr;gap:44px;margin-top:12px}
+  .c-list{border-top:1px solid var(--line)}
+  .c-list div{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:15px 0;
+    border-bottom:1px solid var(--line);align-items:baseline}
+  .c-list dt{font-size:.69rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--muted)}
+  .c-list dd{margin:0;font-size:1.04rem;font-weight:700;word-break:break-word}
+  .c-list dd a{text-decoration:none;color:var(--teal);display:inline-flex;align-items:center;min-height:44px}
+  .ask{border:1px solid var(--line);background:#fff;padding:26px}
+  .ask h3{margin-top:0}
+  .ask p{color:var(--ink-2);font-size:.94rem}
+  .ask a.btn{width:100%;margin-top:6px}
+  @media(max-width:860px){.c-grid{grid-template-columns:1fr}
+    .c-list div{grid-template-columns:1fr;gap:4px}}
+  footer{background:#0b1a26;color:#93a5af;font-size:.83rem;padding:30px 0 100px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  footer a{color:#8fd0d1;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;
+    background:rgba(11,26,38,.97);border-top:1px solid rgba(255,255,255,.16);
+    padding:11px 16px calc(11px + env(safe-area-inset-bottom))}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:50px;background:#12a0a2;
+    color:#04211f;font-weight:800;text-decoration:none;font-size:1rem}
+  @media(max-width:760px){.callbar{display:block} footer{padding-bottom:118px}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for MCB Electrical Contractors</div>
+
+<header class="site">
+  <div class="nav-in">
+    <a class="wm" href="#top"><b>MCB</b><span>Electrical Contractors</span></a>
+    <nav class="navlinks">
+      <a class="pg" href="#services">Services</a>
+      <a class="pg" href="#why">Why MCB</a>
+      <a class="pg" href="#process">Getting Started</a>
+      <a class="pg" href="#contact">Contact</a>
+      <a class="call" href="tel:5199625855">(519) 962-5855</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">Electrical contractors in Windsor, ON</p>
+        <h1>Electrical work that keeps people safe, businesses running, and homes comfortable</h1>
+        <p class="lead">MCB Electrical Contractors was built around a simple reality: electrical work is not just about wiring and panels. The team of licensed electricians serves homeowners, business owners, property managers and industrial facilities throughout Windsor with solutions tailored to the specific demands of each property type.</p>
+        <p class="lead">From new home wiring to industrial motor controls, the same level of precision and code knowledge is brought to every job, regardless of size.</p>
+        <div class="hero-actions">
+          <a class="btn solid" href="tel:5199625855">Call (519) 962-5855</a>
+          <a class="btn out" href="#contact">Request a free quote</a>
+        </div>
+      </div>
+      <nav class="svc-index" aria-label="Service index">
+        <h2>Service index</h2>
+        <ol>
+          <li><a href="#residential"><span><strong>Residential</strong><small>Homes in Windsor</small></span></a></li>
+          <li><a href="#commercial"><span><strong>Commercial</strong><small>Offices, retail, tenants</small></span></a></li>
+          <li><a href="#industrial"><span><strong>Industrial</strong><small>Plants and production</small></span></a></li>
+          <li><a href="#generator"><span><strong>Generator</strong><small>Standby and backup power</small></span></a></li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <section id="services" class="chapters">
+    <div class="wrap">
+      <p class="eyebrow" style="padding-top:56px">Our electrical services in Windsor, ON</p>
+      <h2>A full range across four categories</h2>
+      <p style="color:var(--muted);max-width:72ch">Each service area is handled by electricians familiar with the specific codes, equipment and safety standards that apply to that type of property.</p>
+    </div>
+
+    <article class="chapter" id="residential">
+      <div class="wrap chapter-grid">
+        <span class="fig" aria-hidden="true">01</span>
+        <div>
+          <p class="eyebrow">Residential electrical services</p>
+          <h2>Everything a Windsor home needs</h2>
+          <p class="intro">From new home wiring and home rewiring to panel upgrades, outlet and lighting installation, EV charger installation and smart home electrical work. The residential team also handles circuit breaker replacement, surge protection, ceiling fan installation and electrical safety inspections to keep homes running safely for years to come.</p>
+          <ul class="inc">
+            <li>New home wiring</li>
+            <li>Home rewiring</li>
+            <li>Electrical panel upgrades</li>
+            <li>Outlet and lighting installation</li>
+            <li>EV charger installation</li>
+            <li>Smart home electrical work</li>
+            <li>Circuit breaker replacement</li>
+            <li>Surge protection</li>
+            <li>Ceiling fan installation</li>
+            <li>Electrical safety inspections</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="commercial">
+      <div class="wrap chapter-grid">
+        <span class="fig" aria-hidden="true">02</span>
+        <div>
+          <p class="eyebrow">Commercial electrical services</p>
+          <h2>Support for Windsor businesses</h2>
+          <p class="intro">Office and retail electrical systems, commercial lighting installation, tenant improvements and power distribution design. MCB also provides emergency lighting, parking lot lighting, data and low-voltage wiring, electrical maintenance and code compliance inspections to keep commercial properties operating safely and efficiently.</p>
+          <ul class="inc">
+            <li>Office and retail electrical systems</li>
+            <li>Commercial lighting installation</li>
+            <li>Tenant improvements</li>
+            <li>Power distribution design</li>
+            <li>Emergency lighting</li>
+            <li>Parking lot lighting</li>
+            <li>Data and low-voltage wiring</li>
+            <li>Electrical maintenance</li>
+            <li>Code compliance inspections</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="industrial">
+      <div class="wrap chapter-grid">
+        <span class="fig" aria-hidden="true">03</span>
+        <div>
+          <p class="eyebrow">Industrial electrical services</p>
+          <h2>Built for manufacturing and production</h2>
+          <p class="intro">Industrial power distribution, machinery and equipment wiring, motor controls and control panel installation. The team also supports PLC and automation systems, conveyor system wiring, high-voltage installations, preventive maintenance and plant shutdown maintenance support to minimize downtime.</p>
+          <ul class="inc">
+            <li>Industrial power distribution</li>
+            <li>Machinery and equipment wiring</li>
+            <li>Motor controls</li>
+            <li>Control panel installation</li>
+            <li>PLC and automation systems</li>
+            <li>Conveyor system wiring</li>
+            <li>High-voltage installations</li>
+            <li>Preventive maintenance</li>
+            <li>Plant shutdown maintenance support</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="chapter" id="generator">
+      <div class="wrap chapter-grid">
+        <span class="fig" aria-hidden="true">04</span>
+        <div>
+          <p class="eyebrow">Generator services</p>
+          <h2>Power through an outage</h2>
+          <p class="intro">Generator installation, replacement and repair, along with standby generator systems and automatic transfer switch installation. MCB also handles portable generator connections, generator load testing, fuel system inspections, monitoring and diagnostics, and emergency generator service when power loss cannot wait.</p>
+          <ul class="inc">
+            <li>Generator installation, replacement and repair</li>
+            <li>Standby generator systems</li>
+            <li>Automatic transfer switch installation</li>
+            <li>Portable generator connections</li>
+            <li>Generator load testing</li>
+            <li>Fuel system inspections</li>
+            <li>Monitoring and diagnostics</li>
+            <li>Emergency generator service</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <p class="eyebrow" style="color:#8fd0d1">Why Windsor property owners choose MCB</p>
+      <h2>Code compliance, safety and long-term reliability, on every project</h2>
+      <div class="why-grid">
+        <div>
+          <p>A century-old Windsor home has different electrical needs than a growing retail space, and a manufacturing plant running multiple shifts has different priorities than a homeowner adding an EV charger. That range of experience allows MCB Electrical Contractors to serve as a single, trusted point of contact for electrical work across residential, commercial and industrial properties throughout Windsor.</p>
+          <p>Electricians take the time to understand the specific challenges of each property before recommending a solution.</p>
+        </div>
+        <ul class="why-facts">
+          <li><b>01</b><span>Every project approached with attention to code compliance, safety and long-term system reliability.</span></li>
+          <li><b>02</b><span>Licensed electricians serving homeowners, business owners, property managers and industrial facilities.</span></li>
+          <li><b>03</b><span>A tripped breaker, a failed generator during a storm or a control panel down on a production line can stop daily life &mdash; fast response and clear communication are the priority.</span></li>
+          <li><b>04</b><span>Property owners always know what is happening and what to expect next.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="wrap">
+      <p class="eyebrow">Get started</p>
+      <h2>Getting started is simple</h2>
+      <p style="color:var(--muted);max-width:66ch">Reach out to describe your project or issue and the team will schedule an assessment or provide a quote based on your specific needs.</p>
+      <div class="p-steps">
+        <article>
+          <span class="n">STEP 01</span>
+          <h3>Describe the work</h3>
+          <p>A new home build, an aging electrical panel, a standby generator to install, or urgent troubleshooting for a commercial or industrial system.</p>
+        </article>
+        <article>
+          <span class="n">STEP 02</span>
+          <h3>Assessment or quote</h3>
+          <p>MCB schedules an assessment or provides a quote based on your specific needs.</p>
+        </article>
+        <article>
+          <span class="n">STEP 03</span>
+          <h3>Details handled</h3>
+          <p>Permits, code compliance and coordination with builders or property managers when needed, so you can focus on your home, business or facility.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2>MCB Electrical Contractors</h2>
+      <div class="c-grid">
+        <div class="c-list">
+          <div><dt>Phone</dt><dd><a href="tel:5199625855">(519) 962-5855</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:chris@mcbelectrical.ca">chris@mcbelectrical.ca</a></dd></div>
+          <div><dt>Address</dt><dd>Windsor, ON N8Y 2N6, Canada</dd></div>
+          <div><dt>Service area</dt><dd>Windsor, ON &mdash; residential, commercial, industrial and generator work</dd></div>
+        </div>
+        <div class="ask">
+          <h3>Request your free quote</h3>
+          <p>Call or email with a description of the project or issue. MCB will schedule an assessment or provide a quote based on what the property needs.</p>
+          <a class="btn solid" href="tel:5199625855">Call (519) 962-5855</a>
+          <a class="btn out" href="mailto:chris@mcbelectrical.ca" style="margin-top:10px">Email MCB Electrical Contractors</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>MCB Electrical Contractors &mdash; Residential, commercial, industrial and generator electrical services &middot; Windsor, ON</span>
+    <span><a href="tel:5199625855">(519) 962-5855</a> &middot; <a href="mailto:chris@mcbelectrical.ca">chris@mcbelectrical.ca</a></span>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:5199625855">Call MCB Electrical Contractors &mdash; (519) 962-5855</a></div>
+
+</body>
+</html>

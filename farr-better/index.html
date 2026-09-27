@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farr Better Plumbing — Plumbing Service in Windsor &amp; Essex County</title>
+<meta name="description" content="Farr Better Plumbing — drain cleaning, plumbing repairs, maintenance and appliance installation for homes and businesses across Windsor and Essex County.">
+<style>
+  :root{
+    --ink:#08090b; --ink-2:#14161a; --panel:#12141a; --lime:#cdf24a; --lime-2:#e2ff7a;
+    --white:#f6f7f4; --muted:#9aa0a6; --line:rgba(255,255,255,.14); --wrap:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ink);color:var(--white);
+    font:16px/1.65 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+  h1,h2,h3{line-height:1.1;margin:0 0 .5em;letter-spacing:-.025em}
+  h1{font-size:clamp(2.1rem,6vw,3.7rem);font-weight:800}
+  h2{font-size:clamp(1.4rem,3.4vw,2.15rem);font-weight:800}
+  h3{font-size:1.1rem;font-weight:750}
+  p{margin:0 0 1em}
+  a{color:var(--lime)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+  .tag{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;font-weight:800;color:var(--lime);margin:0 0 16px}
+  /* concept banner + sticky nav in one sticky block */
+  .stickytop{position:sticky;top:0;z-index:90}
+  .concept{background:var(--lime);color:#12160a;font-size:.76rem;text-align:center;padding:10px 16px;font-weight:700}
+  .concept b{color:#000}
+  header.bar{background:rgba(8,9,11,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  .bar-in{max-width:var(--wrap);margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:22px}
+  .bar-in .brandmark{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem;text-decoration:none;color:var(--white);display:inline-flex;align-items:center;min-height:44px}
+  .bar-in .brandmark em{font-style:normal;color:var(--lime)}
+  nav.barlinks{margin-left:auto;display:flex;align-items:center;gap:22px}
+  nav.barlinks a{color:var(--white);text-decoration:none;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;
+    font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+  nav.barlinks a:hover{color:var(--lime)}
+  nav.barlinks a.cta{background:var(--lime);color:#111508;padding:0 18px;border-radius:2px}
+  @media(max-width:820px){nav.barlinks a:not(.cta){display:none}}
+  /* oversized wordmark band */
+  .slab{padding:52px 0 22px;border-bottom:1px solid var(--line);
+    background:linear-gradient(200deg,#0b0d11,#141821)}
+  .slab h1{font-size:clamp(2.4rem,11vw,7.4rem);font-weight:900;letter-spacing:-.05em;line-height:.86;text-transform:uppercase;
+    margin:0;overflow-wrap:anywhere}
+  .slab h1 span{display:block;color:var(--lime)}
+  .slab .sub{display:flex;gap:20px;flex-wrap:wrap;align-items:center;margin-top:22px;color:var(--muted);font-size:.86rem;
+    letter-spacing:.06em}
+  .slab .sub b{color:var(--white);letter-spacing:.14em;text-transform:uppercase;font-size:.74rem}
+  section{padding:80px 0}
+  /* hero */
+  .hero{background:
+      radial-gradient(760px 380px at 92% 6%, rgba(205,242,74,.16), transparent 66%),
+      linear-gradient(180deg,#0b0d11,#08090b)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:0;align-items:stretch}
+  @media(max-width:920px){.hero-grid{grid-template-columns:1fr}}
+  .hero-copy{padding-right:54px;border-right:1px solid var(--line)}
+  @media(max-width:920px){.hero-copy{padding-right:0;border-right:0;border-bottom:1px solid var(--line);padding-bottom:36px}}
+  .hero-copy h2{font-size:clamp(1.7rem,4.4vw,2.8rem);max-width:20ch}
+  .hero-copy .lede{font-size:1.08rem;color:#c9cdd2;max-width:54ch}
+  .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:2px;
+    text-decoration:none;font-weight:800;letter-spacing:.02em}
+  .btn-lime{background:var(--lime);color:#111508}
+  .btn-ghost{border:1px solid var(--line);color:var(--white)}
+  .hero-side{padding-left:44px;display:flex;flex-direction:column;justify-content:center;gap:20px}
+  @media(max-width:920px){.hero-side{padding-left:0;padding-top:36px}}
+  a.bigcall{display:block;text-decoration:none;color:var(--white)}
+  a.bigcall:hover .num{color:var(--lime)}
+  a.bigcall .num{display:block;font-size:clamp(1.5rem,4.6vw,2.2rem);font-weight:800;letter-spacing:-.02em;transition:color .16s}
+  a.bigcall .lab{font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--lime);font-weight:800}
+  .hero-side .note{color:var(--muted);font-size:.9rem;margin:0;padding-top:18px;border-top:1px solid var(--line)}
+  /* four-up grid, no cards - tall rules */
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+  @media(max-width:900px){.grid4{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.grid4{grid-template-columns:1fr}}
+  .grid4 article{padding:34px 26px 34px 0;border-right:1px solid var(--line)}
+  .grid4 article:last-child{border-right:0}
+  @media(max-width:900px){.grid4 article:nth-child(2){border-right:0}}
+  @media(max-width:560px){.grid4 article{border-right:0;border-bottom:1px solid var(--line);padding-right:0}
+    .grid4 article:last-child{border-bottom:0}}
+  .grid4 .idx{font-size:.72rem;font-weight:800;letter-spacing:.24em;color:var(--lime);display:block;margin-bottom:14px}
+  .grid4 p{color:var(--muted);font-size:.94rem;margin:0}
+  /* services as ruled rows */
+  .rows{margin-top:34px;border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:280px 1fr;gap:30px;padding:28px 0;border-bottom:1px solid var(--line);
+    align-items:baseline}
+  @media(max-width:780px){.row{grid-template-columns:1fr;gap:8px}}
+  .row h3{margin:0;font-size:1.22rem}
+  .row h3 span{color:var(--lime);font-size:.78rem;font-weight:800;letter-spacing:.2em;display:block;margin-bottom:6px}
+  .row p{margin:0;color:var(--muted)}
+  /* lime quote band */
+  .quote{background:var(--lime);color:#101408;padding:74px 0}
+  .quote blockquote{margin:0;font-size:clamp(1.5rem,4.6vw,2.9rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;
+    max-width:26ch}
+  .quote p{margin:22px 0 0;font-weight:700;max-width:56ch;color:#25290f}
+  /* about two column */
+  .about{display:grid;grid-template-columns:repeat(2,1fr);gap:52px}
+  @media(max-width:880px){.about{grid-template-columns:1fr;gap:30px}}
+  .about p{color:#c2c7cc}
+  /* contact strip */
+  .contact{background:var(--ink-2);border-top:1px solid var(--line)}
+  .contact-in{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border-top:1px solid var(--line);margin-top:30px}
+  @media(max-width:860px){.contact-in{grid-template-columns:1fr}}
+  .contact-in div{padding:30px 28px 30px 0;border-right:1px solid var(--line)}
+  .contact-in div:last-child{border-right:0}
+  @media(max-width:860px){.contact-in div{border-right:0;border-bottom:1px solid var(--line);padding-right:0}
+    .contact-in div:last-child{border-bottom:0}}
+  .contact-in dt{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:10px}
+  .contact-in dd{margin:0;font-size:1.05rem;font-weight:700;overflow-wrap:anywhere;line-height:1.5}
+  .contact-in dd a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+  address{font-style:normal}
+  footer{background:#040507;color:#7e848a;font-size:.82rem;padding:28px 0 96px}
+  footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+  footer a{color:var(--lime);display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+  /* sticky mobile call */
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:none;
+    padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(4,5,7,.97);
+    border-top:1px solid rgba(255,255,255,.16)}
+  .callbar a{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;
+    background:var(--lime);color:#111508;font-weight:800;text-decoration:none;font-size:1rem}
+  @media(max-width:760px){.callbar{display:block}footer{padding-bottom:110px}}
+</style>
+</head>
+<body>
+
+<div class="stickytop">
+  <div class="concept">Concept website — designed by <b>Harbour &amp; Main</b> for Farr Better Plumbing</div>
+  <header class="bar">
+    <div class="bar-in">
+      <a class="brandmark" href="#top">Farr <em>Better</em> Plumbing</a>
+      <nav class="barlinks" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#why">Why us</a>
+        <a href="#about">About</a>
+        <a class="cta" href="tel:2267591809">226-759-1809</a>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+  <div class="slab">
+    <div class="wrap">
+      <h1>Farr Better<span>Plumbing</span></h1>
+      <div class="sub">
+        <b>Windsor &amp; Essex County</b>
+        <span>Drain Cleaning &middot; Plumbing Repairs &middot; Maintenance &amp; More</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="tag">Residential plumbing service</p>
+        <h2>Plumbers that Make it Farr Better!</h2>
+        <p class="lede">Your residential plumbing service in Windsor &amp; Essex County: drain cleaning, plumbing repairs, maintenance, and more. From dripping taps to full pipe replacements, we&rsquo;ve got the tools, the know-how, and the dedication to make it Farr Better.</p>
+        <div class="btns">
+          <a class="btn btn-lime" href="tel:2267591809">Call 226-759-1809</a>
+          <a class="btn btn-ghost" href="#services">What we fix</a>
+        </div>
+      </div>
+      <aside class="hero-side">
+        <a class="bigcall" href="tel:2267591809">
+          <span class="lab">Call us today</span>
+          <span class="num">226-759-1809</span>
+        </a>
+        <a class="bigcall" href="mailto:fb.plumbing87@gmail.com">
+          <span class="lab">Email</span>
+          <span class="num" style="font-size:1.15rem">fb.plumbing87@gmail.com</span>
+        </a>
+        <p class="note">1827 Norman Rd.<br>Windsor, ON<br>N8T 1R9</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="why" class="wrap" style="padding-top:0">
+    <p class="tag">What makes us Farr Better?</p>
+    <h2>Four reasons homeowners call us</h2>
+    <div class="grid4">
+      <article>
+        <span class="idx">01</span>
+        <h3>Fully Licensed Plumbers</h3>
+        <p>We only use Licensed Plumbers who already have the knowledge to get the job done right; unlike other companies who send learning apprentices to figure out the problem.</p>
+      </article>
+      <article>
+        <span class="idx">02</span>
+        <h3>Reliable 24/7 Service</h3>
+        <p>Emergencies don&rsquo;t wait, and neither do we &ndash; we&rsquo;re here round-the-clock.</p>
+      </article>
+      <article>
+        <span class="idx">03</span>
+        <h3>No Surprises</h3>
+        <p>No surprises or hidden fees, just honest quotes you can rely on and trust.</p>
+      </article>
+      <article>
+        <span class="idx">04</span>
+        <h3>Putting YOU First</h3>
+        <p>We are not satisfied until you are &ndash; that is our number one priority!</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="services" class="wrap" style="padding-top:0">
+    <p class="tag">Plumbing solutions throughout your home</p>
+    <h2>Common problems we solve</h2>
+    <div class="rows">
+      <div class="row">
+        <h3><span>01</span>Leaky Faucets</h3>
+        <p>Don&rsquo;t wait, every hour is money and resources waisted with hydro and sewage costs. Best to get it resolved as soon as possible. We can help.</p>
+      </div>
+      <div class="row">
+        <h3><span>02</span>Drains and Sewage</h3>
+        <p>If your drains are backing up, this can result in sewage eventually backing up with it. Don&rsquo;t wait for things to get worse. Call or contact us today for a free estimate on your plumbing services!</p>
+      </div>
+      <div class="row">
+        <h3><span>03</span>Toilet Issues</h3>
+        <p>Is your toilet constantly making sounds? If water is constantly being drained, there is an issue. Toilets can lead to major hydro costs if left unresolved. Don&rsquo;t flush your hard earned money away, call us now.</p>
+      </div>
+      <div class="row">
+        <h3><span>04</span>Appliance Installation</h3>
+        <p>We can help install appliances like dishwashers, fridges with ice cube makers, washing machines, shower heads and more.</p>
+      </div>
+    </div>
+    <p style="margin-top:26px;color:var(--muted)">We put great care and effort into our service utalizing quality parts that are reliable and dependable. Why settle for anything less than service that will stand the test of time.</p>
+  </section>
+
+  <div class="quote">
+    <div class="wrap">
+      <blockquote>Fixing Pipes, Saving Days &ndash; We&rsquo;re a Cut Above the Rest!</blockquote>
+      <p>At Farr Better Plumbing, we know that a plumbing issue can turn your day upside down faster than a leaky faucet. That&rsquo;s why we&rsquo;re here &ndash; to provide fast, reliable, and top-notch plumbing services in the Windsor and Essex County area that get your home or business back to normal in no time.</p>
+    </div>
+  </div>
+
+  <section id="about" class="wrap">
+    <p class="tag">Fully licensed plumbers of Windsor and Essex County</p>
+    <h2>Combining licensed plumbers with the right tools</h2>
+    <div class="about">
+      <div>
+        <p>At Farr Better Plumbing, we only use Licensed Plumbers who already have the knowledge to get the job done right &ndash; unlike some other companies who send learning apprentices to figure out the problem, which does not always end with quality and correctly.</p>
+      </div>
+      <div>
+        <p>Combining Licenced Plumbers with optimal, quality tools and applications for the job ensures that your plumbing is done right the first time. We care about you and your home, so we don&rsquo;t mind going the extra mile to ensure a job well done!</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="tag">Get a free plumbing estimate</p>
+      <h2>Call or contact us today</h2>
+      <dl class="contact-in">
+        <div>
+          <dt>Phone</dt>
+          <dd><a href="tel:2267591809">226-759-1809</a></dd>
+        </div>
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:fb.plumbing87@gmail.com">fb.plumbing87@gmail.com</a></dd>
+        </div>
+        <div>
+          <dt>Address</dt>
+          <dd><address>1827 Norman Rd.<br>Windsor, ON<br>N8T 1R9</address></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Farr Better Plumbing &middot; Plumbing Service across Windsor and Essex County, Ontario</span>
+    <span><a href="tel:2267591809">226-759-1809</a></span>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:2267591809">Call Farr Better Plumbing — 226-759-1809</a></div>
+
+</body>
+</html>
