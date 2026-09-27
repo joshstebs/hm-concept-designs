@@ -1,364 +1,250 @@
-# Harbour & Main Website Templates
+# Operation Sweat Equity — $299 Website Templates
 
-Professional, modern website templates built for real businesses. Clean code, mobile-first design, accessible, and ready to customize.
-
-## Brand Identity
-
-All templates use the Harbour & Main brand palette:
-
-- **Navy:** `#0B1F3A` — primary color, trust, authority
-- **Teal:** `#2A9D8F` — accent color, CTAs, active states
-- **Cream:** `#F4F1DE` — surfaces, warmth, highlights
+Niche-specific website templates for local businesses. Each template is personalized via URL parameters for outreach emails.
 
 ## Templates
 
-### 1. [Local Service Business](./local-service/)
+### 1. [Auto Repair & Mechanic](./auto-repair/)
 
-**Perfect for:** Plumbers, electricians, contractors, HVAC, landscaping, salons, repair services
+**Perfect for:** Auto repair shops, mechanics, collision centers, brake specialists
+
+**Preview:** `auto-repair/index.html?biz=Joe's Auto Repair&city=Windsor&phone=519-555-1234`
 
 **Features:**
-- Mobile-first with sticky call button
-- Trust indicators (years in business, customer count)
-- Service grid layout
-- Reviews section placeholder
-- Tap-to-call throughout
-- Contact form ready
-
-**Best for:** Building trust and driving phone calls
-
-[Preview](./local-service/index.html) | [Customize Guide](./local-service/README.md)
+- Service grid (repairs, oil changes, brakes, tires, AC, inspections)
+- Hours of operation
+- Example reviews (clearly labeled)
+- Tap-to-call CTAs
+- Contact form stub
 
 ---
 
-### 2. [Restaurant & Café](./restaurant/)
+### 2. [HVAC Services](./hvac/)
 
-**Perfect for:** Restaurants, cafés, bistros, bakeries, catering, food trucks
+**Perfect for:** Heating & cooling, furnace repair, AC installation, HVAC contractors
+
+**Preview:** `hvac/index.html?biz=Windsor HVAC&city=Windsor&phone=519-555-1234`
 
 **Features:**
-- Elegant serif typography
-- Menu highlights showcase
-- Hours and location prominent
-- Reservation CTAs
-- Fixed header navigation
-- Mobile-optimized
-
-**Best for:** Showcasing atmosphere and enticing diners
-
-[Preview](./restaurant/index.html) | [Customize Guide](./restaurant/README.md)
+- Service cards (AC, heating, maintenance, repairs, installations, duct cleaning)
+- Emergency service callout
+- Example reviews
+- Quote request form
+- Mobile-first design
 
 ---
 
-### 3. [Professional Services](./professional-services/)
+### 3. [Cleaning & Janitorial](./cleaning/)
 
-**Perfect for:** Lawyers, accountants, consultants, financial advisors, therapists
+**Perfect for:** House cleaning, commercial cleaning, janitorial services, office cleaning
+
+**Preview:** `cleaning/index.html?biz=Sparkle Clean&city=Windsor&phone=519-555-1234`
 
 **Features:**
-- Calm, credible design
-- Services with detail
-- FAQ section (critical for professional services)
-- Credentials display
-- Multiple consultation CTAs
-- Footer with office info
-
-**Best for:** Building credibility and reducing client friction
-
-[Preview](./professional-services/index.html) | [Customize Guide](./professional-services/README.md)
+- Residential & commercial services
+- "Why Choose Us" trust section
+- Example reviews
+- Free quote form
+- Recurring service options
 
 ---
 
-### 4. [SaaS Landing Page](./saas-landing/)
+### 4. [Auto Detailing](./auto-detailing/)
 
-**Perfect for:** Web apps, software products, digital tools, subscription services
+**Perfect for:** Auto detailing, car wash, mobile detailing, paint correction
+
+**Preview:** `auto-detailing/index.html?biz=Premium Detail&city=Windsor&phone=519-555-1234`
 
 **Features:**
-- Conversion-optimized layout
-- Feature grid with benefits
-- 3-tier pricing display
-- Demo section with placeholder
-- Social proof integration
-- Multiple sign-up CTAs
-
-**Best for:** Converting visitors to trial users or waitlist signups
-
-[Preview](./saas-landing/index.html) | [Customize Guide](./saas-landing/README.md)
+- Three-tier package pricing (Express, Complete, Premium)
+- Additional services grid
+- Example reviews
+- Booking form
+- Package comparison
 
 ---
 
-### 5. [Agency Portfolio](./agency-portfolio/)
+### 5. [Dental & Medical](./dental/)
 
-**Perfect for:** Design studios, development agencies, creative teams, freelancers
+**Perfect for:** Dentists, family dentistry, medical clinics, healthcare practices
+
+**Preview:** `dental/index.html?biz=Windsor Dental&city=Windsor&phone=519-555-1234`
 
 **Features:**
-- Studio/agency homepage
-- Template gallery showcase
-- Services overview
-- Process explanation
-- Work showcase grid
-- Multiple contact CTAs
-
-**Best for:** Showcasing work and attracting clients
-
-[Preview](./agency-portfolio/index.html) | [Customize Guide](./agency-portfolio/README.md)
+- Calm, trust-focused design
+- Service categories (general, cosmetic, restorative, emergency, pediatric, orthodontics)
+- "Why Choose Us" section
+- Office hours
+- Example patient reviews
+- Appointment request form
 
 ---
 
-### 6. [Event Landing Page](./event-landing/)
+## How URL Personalization Works
 
-**Perfect for:** Conferences, workshops, launches, meetups, webinars, seminars
+Each template reads URL parameters and updates the page content dynamically:
 
-**Features:**
-- High-impact hero
-- Live countdown timer
-- Event details grid (when/where/cost)
-- Schedule/agenda section
-- Speaker showcase
-- Embedded registration form
+### Parameters
 
-**Best for:** Driving event registrations with urgency
+- `biz` — Business name (e.g., "Joe's Auto Repair")
+- `city` — City name (e.g., "Windsor")
+- `phone` — Phone number (e.g., "519-555-1234" or "(519) 555-1234")
+- `niche` — Optional niche identifier (not currently used in display, reserved for tracking)
 
-[Preview](./event-landing/index.html) | [Customize Guide](./event-landing/README.md)
+### Example
 
----
+```
+auto-repair/index.html?biz=Joe's Auto Repair&city=Windsor&phone=519-555-1234
+```
 
-## Quick Start
+This updates:
+- Page title: "Joe's Auto Repair | Auto Repair in Windsor"
+- Hero headline: "Your Trusted Auto Repair Shop in Windsor"
+- All phone CTAs: "Call 519-555-1234"
+- Footer: "© 2026 Joe's Auto Repair"
 
-### Preview Locally
+### JavaScript Implementation
 
-1. Clone or download this repository
-2. Open any `index.html` file in a browser
-3. No build step, no dependencies — just works
+Each template includes a script that:
 
-### Deploy a Template
+1. Reads URL params on page load
+2. Updates all personalized elements
+3. Converts phone to `tel:` links
+4. Falls back to placeholders if params missing
 
-**Option 1: Netlify (Recommended)**
+## Brand Identity
 
-1. Sign up at [netlify.com](https://netlify.com) (free)
-2. Drag and drop your template folder
-3. Custom domain in settings
-4. Done — live in 30 seconds
+All templates use Harbour & Main brand colors:
 
-**Option 2: Vercel**
+- **Navy:** `#0B1F3A` (primary, headers, trust)
+- **Teal:** `#2A9D8F` (CTAs, accents, active states)
+- **Cream:** `#F4F1DE` (surfaces, alternating sections)
 
-1. Sign up at [vercel.com](https://vercel.com) (free)
-2. Import your template folder
-3. Auto-deploy on every change
-4. Custom domain supported
+## Quality Standards
 
-**Option 3: Traditional Hosting**
+Every template includes:
 
-1. Upload via FTP or file manager
-2. Point to `index.html`
-3. Works with any host (cPanel, etc.)
+✓ **Sticky mobile nav** with call CTA
+✓ **Hero** with business name + city
+✓ **Services grid** (4-6 services)
+✓ **Hours placeholder** (where applicable)
+✓ **Example reviews** clearly labeled as examples
+✓ **Tap-to-call primary CTA**
+✓ **Contact form stub** (ready for integration)
+✓ **Subtle H&M footer credit**
+✓ **Mobile-first responsive design**
+✓ **Self-contained** (works offline, no build step)
 
-### Customize a Template
+## Content Guidelines
 
-1. Read the template's README for detailed instructions
-2. Update placeholders (business name, contact info, etc.)
-3. Replace content sections with your info
-4. Add real images/photos (optional)
-5. Test on mobile and desktop
-6. Deploy
+### What's Included
 
-## Design Principles
+- Generic service descriptions applicable to the niche
+- Placeholder hours
+- Example reviews labeled as "Example reviews for demonstration purposes"
+- Generic trust indicators ("Reliable," "Professional," etc.)
 
-Every template follows these rules:
+### What's NOT Included
 
-### 1. Mobile-First
-- Responsive on all screen sizes
-- Touch-friendly tap targets (44px minimum)
-- Readable text without zooming
-- Fast loading on slow connections
-
-### 2. Accessible
-- Semantic HTML5 (header, nav, section, footer)
-- Proper heading hierarchy (h1 → h2 → h3)
-- WCAG AA color contrast
-- Keyboard navigation support
-- Form labels and ARIA where needed
-
-### 3. Performance
-- No frameworks, minimal dependencies
-- Inline CSS for instant render
-- No external JS unless necessary
-- Optimized for Core Web Vitals
-
-### 4. Conversion-Focused
-- Clear calls to action
-- Multiple contact points
-- Reduced friction to contact
-- Trust signals throughout
-
-### 5. Self-Contained
-- Single HTML file per template
-- Inline CSS (or linked to shared tokens)
-- No build process required
-- Works offline as static file
-
-## Customization Best Practices
-
-### DO
-
-✓ Replace ALL placeholder text with real content
-✓ Use your actual contact info (phone, email, address)
-✓ Add authentic testimonials (with permission)
-✓ Use your own photography or remove images
-✓ Test on real mobile devices
-✓ Check all links work
-✓ Proofread carefully
-
-### DON'T
-
-✗ Use fake testimonials or reviews
-✗ Invent statistics or customer counts
-✗ Use stock photos of random people as "your team"
-✗ Copy competitor content
-✗ Leave placeholder text ("Your Business Name")
-✗ Skip mobile testing
-✗ Forget to update page title and meta description
-
-## Brand Tokens
-
-Shared design variables are in [`brand/tokens.css`](./brand/tokens.css). Import this file to use consistent:
-
-- Colors (primary, accent, backgrounds)
-- Typography scale (text sizes, font families)
-- Spacing scale (margins, padding)
-- Border radius (small, medium, large)
-- Shadows (subtle to prominent)
-- Transitions (fast, base, slow)
-
-## Browser Support
-
-All templates work in:
-
-- Chrome/Edge 90+
-- Firefox 88+
-- Safari 14+
-- Mobile Safari (iOS 13+)
-- Chrome Mobile (Android)
-
-Graceful degradation for older browsers.
+- No fake statistics or unverified claims
+- No invented customer counts
+- No fake certifications or awards
+- No pricing (except honest placeholders like "$XX" in detailing packages)
 
 ## File Structure
 
 ```
 templates/
 ├── brand/
-│   └── tokens.css              # Shared design variables
-├── local-service/
-│   ├── index.html
-│   └── README.md
-├── restaurant/
-│   ├── index.html
-│   └── README.md
-├── professional-services/
-│   ├── index.html
-│   └── README.md
-├── saas-landing/
-│   ├── index.html
-│   └── README.md
-├── agency-portfolio/
-│   ├── index.html
-│   └── README.md
-├── event-landing/
-│   ├── index.html
-│   └── README.md
-└── README.md                   # This file
+│   └── tokens.css              # Shared design system
+├── auto-repair/
+│   └── index.html              # Auto repair template
+├── hvac/
+│   └── index.html              # HVAC services template
+├── cleaning/
+│   └── index.html              # Cleaning services template
+├── auto-detailing/
+│   └── index.html              # Auto detailing template
+├── dental/
+│   └── index.html              # Dental/medical template
+├── README.md                   # This file
+└── OUTREACH.md                 # Outreach email guide
 ```
 
-## FAQ
+## Testing Templates
 
-**Q: Can I use these templates for client projects?**
+### Local Testing
 
-A: Yes, if you're a Harbour & Main client or have permission. Do not redistribute these as products.
+Open any template with params:
 
-**Q: Do I need to credit Harbour & Main?**
+```
+file:///path/to/templates/auto-repair/index.html?biz=Test Shop&city=TestCity&phone=555-1234
+```
 
-A: A small footer credit is appreciated but not required. Remove if you prefer.
+### Preview Without Params
 
-**Q: Can I modify the design?**
+Templates work without params — placeholders like "Your Auto Repair" and "(555) 123-4567" appear.
 
-A: Absolutely. Customize colors, fonts, layout — make it your own.
+### Mobile Testing
 
-**Q: What if I need help customizing?**
+Use browser dev tools or test on real device. All templates are mobile-first with sticky call CTAs.
 
-A: Each template has a detailed README with instructions. Still stuck? Contact josh@harbourandmain.com
+## Deployment
 
-**Q: Can I use these with WordPress/Webflow/etc?**
+### For Outreach
 
-A: Yes. Copy the HTML structure into your platform's custom code sections.
+Templates are hosted at:
 
-**Q: Are these SEO-friendly?**
+```
+https://hm-concept-designs.vercel.app/templates/[niche]/index.html?params
+```
 
-A: Yes — semantic HTML, proper headings, meta tags. Update page titles and descriptions for best results.
+Or similar deployment URL.
 
-**Q: How do I add a contact form that actually works?**
+### For Production
 
-A: Use a form service like Formspree, Netlify Forms, or Google Forms. Replace the form `action` attribute with their endpoint.
+After client signs up:
 
-**Q: Where should I host images?**
+1. Clone template
+2. Replace URL params with hardcoded content
+3. Add real contact form endpoint
+4. Add real reviews (with permission)
+5. Update hours
+6. Deploy to client's domain
 
-A: 
-1. Same folder as HTML (for small sites)
-2. Cloudinary/Imgix (for optimization)
-3. Your server's images folder
+## Browser Support
 
-Always optimize images before uploading (under 200KB each).
+- Chrome/Edge 90+
+- Firefox 88+
+- Safari 14+
+- Mobile Safari & Chrome (primary target)
 
-**Q: Can I combine elements from different templates?**
+## Technical Notes
 
-A: Yes! Copy sections between templates. Keep the shared `brand/tokens.css` linked for consistency.
-
-## Adding Your Own Template
-
-Contributing a new template? Follow this structure:
-
-1. Create folder: `templates/your-template-name/`
-2. Add `index.html` with inline CSS
-3. Add `README.md` with customization guide
-4. Use brand tokens from `brand/tokens.css`
-5. Follow accessibility and mobile-first principles
-6. Test on multiple devices
-7. Update this main README with link
-
-## License
-
-These templates are provided for use by Harbour & Main clients and authorized users. Do not redistribute, resell, or package these templates as a product without permission.
+- No external dependencies
+- Inline CSS for instant render
+- Vanilla JavaScript for params
+- Works offline as static files
+- Accessible (semantic HTML, WCAG AA contrast)
 
 ## Support
 
-Built by **Harbour & Main**
+Built by **Harbour & Main** for Operation Sweat Equity.
 
-Questions, customization help, or need a custom design?
-
-**Contact:** josh@harbourandmain.com
+Questions? Contact josh@harbourandmain.com
 
 ---
 
-## Template Selection Guide
+## Quick Reference
 
-**Not sure which template to use?** Here's a quick guide:
-
-| Your Business | Best Template | Why |
-|---------------|---------------|-----|
-| Plumber, electrician, HVAC | Local Service | Trust-focused, clear CTAs, mobile-first |
-| Restaurant, café, bakery | Restaurant | Menu showcase, elegant, atmosphere |
-| Lawyer, accountant, consultant | Professional Services | Credible, FAQ, consultation-focused |
-| Web app, SaaS product | SaaS Landing | Conversion-optimized, pricing, features |
-| Design studio, agency | Agency Portfolio | Work showcase, process, services |
-| Conference, workshop, launch | Event Landing | Registration-focused, countdown, agenda |
-
-**Still not sure?** The **Local Service** template is the most versatile and can be adapted for almost any small business.
-
-## What's Next?
-
-1. **Browse the templates** — click through to see which fits
-2. **Read the specific README** — detailed customization guide
-3. **Customize with your content** — replace placeholders
-4. **Test thoroughly** — mobile, desktop, all browsers
-5. **Deploy** — Netlify, Vercel, or your host
-6. **Launch** — share your new site!
+| Niche | Template Path | Key Features |
+|-------|--------------|--------------|
+| Auto Repair | `auto-repair/` | Services grid, hours, reviews |
+| HVAC | `hvac/` | Emergency callout, installation focus |
+| Cleaning | `cleaning/` | Residential + commercial, trust section |
+| Auto Detailing | `auto-detailing/` | Package pricing, before/after focus |
+| Dental | `dental/` | Calm design, family-friendly, hours |
 
 ---
 
-**Ready to get started?** Pick a template above and open its README for the full customization guide.
+**For outreach workflow and email templates, see [`OUTREACH.md`](./OUTREACH.md)**
