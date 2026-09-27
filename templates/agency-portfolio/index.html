@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harbour & Main | Modern Website Design & Development</title>
+  <meta name="description" content="We design and build websites that work for your business. Clean, modern, effective.">
+  <link rel="stylesheet" href="../brand/tokens.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--color-text);
+      line-height: 1.6;
+      background: var(--color-background);
+    }
+
+    /* Header */
+    .header {
+      background: white;
+      padding: var(--space-5) var(--space-4);
+      border-bottom: 1px solid var(--color-border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-container {
+      max-width: var(--container-wide);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .studio-name {
+      font-size: var(--text-2xl);
+      font-weight: 700;
+      color: var(--color-primary);
+    }
+
+    .studio-name span {
+      color: var(--hm-teal);
+    }
+
+    .contact-link {
+      background: var(--hm-teal);
+      color: white;
+      padding: var(--space-3) var(--space-6);
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      font-weight: 600;
+      transition: all var(--transition-base);
+    }
+
+    .contact-link:hover {
+      background: #238578;
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .hero {
+      max-width: var(--container-wide);
+      margin: 0 auto;
+      padding: var(--space-16) var(--space-4);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-10);
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      font-size: var(--text-6xl);
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--color-primary);
+      margin-bottom: var(--space-5);
+      letter-spacing: -0.03em;
+    }
+
+    .hero-text .highlight {
+      color: var(--hm-teal);
+    }
+
+    .hero-text p {
+      font-size: var(--text-xl);
+      color: var(--color-text-light);
+      margin-bottom: var(--space-8);
+      line-height: 1.7;
+    }
+
+    .hero-cta {
+      display: inline-block;
+      background: var(--color-primary);
+      color: white;
+      padding: var(--space-5) var(--space-8);
+      border-radius: var(--radius-lg);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: var(--text-lg);
+      transition: all var(--transition-base);
+    }
+
+    .hero-cta:hover {
+      background: var(--color-hover);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .hero-visual {
+      background: linear-gradient(135deg, var(--hm-navy), var(--hm-teal));
+      border-radius: var(--radius-lg);
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: var(--text-2xl);
+      font-weight: 700;
+      text-align: center;
+      padding: var(--space-8);
+    }
+
+    /* Services Overview */
+    .services {
+      background: var(--color-surface);
+      padding: var(--space-12) var(--space-4);
+    }
+
+    .services-container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+    }
+
+    .services-header {
+      text-align: center;
+      margin-bottom: var(--space-10);
+    }
+
+    .services-header h2 {
+      font-size: var(--text-4xl);
+      font-weight: 700;
+      color: var(--color-primary);
+      margin-bottom: var(--space-4);
+    }
+
+    .services-header p {
+      font-size: var(--text-xl);
+      color: var(--color-text-light);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-8);
+    }
+
+    .service-box {
+      background: white;
+      padding: var(--space-8);
+      border-radius: var(--radius-lg);
+      transition: all var(--transition-base);
+    }
+
+    .service-box:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .service-number {
+      font-size: var(--text-3xl);
+      font-weight: 700;
+      color: var(--hm-teal);
+      margin-bottom: var(--space-4);
+    }
+
+    .service-box h3 {
+      font-size: var(--text-2xl);
+      color: var(--color-primary);
+      margin-bottom: var(--space-3);
+    }
+
+    .service-box p {
+      color: var(--color-text-light);
+      line-height: 1.7;
+    }
+
+    /* Template Gallery */
+    .gallery {
+      padding: var(--space-16) var(--space-4);
+      max-width: var(--container-wide);
+      margin: 0 auto;
+    }
+
+    .gallery-header {
+      text-align: center;
+      margin-bottom: var(--space-12);
+    }
+
+    .gallery-header h2 {
+      font-size: var(--text-5xl);
+      font-weight: 700;
+      color: var(--color-primary);
+      margin-bottom: var(--space-4);
+    }
+
+    .gallery-header p {
+      font-size: var(--text-xl);
+      color: var(--color-text-light);
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .templates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+      gap: var(--space-8);
+    }
+
+    .template-card {
+      background: white;
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: all var(--transition-base);
+    }
+
+    .template-card:hover {
+      border-color: var(--hm-teal);
+      box-shadow: var(--shadow-xl);
+      transform: translateY(-4px);
+    }
+
+    .template-preview {
+      aspect-ratio: 16/10;
+      background: linear-gradient(135deg, var(--hm-navy), var(--hm-teal));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: var(--text-4xl);
+      border-bottom: 2px solid var(--color-border);
+    }
+
+    .template-info {
+      padding: var(--space-6);
+    }
+
+    .template-info h3 {
+      font-size: var(--text-2xl);
+      color: var(--color-primary);
+      margin-bottom: var(--space-3);
+    }
+
+    .template-info p {
+      color: var(--color-text-light);
+      margin-bottom: var(--space-5);
+      line-height: 1.7;
+    }
+
+    .template-tags {
+      display: flex;
+      gap: var(--space-2);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-5);
+    }
+
+    .tag {
+      background: var(--color-surface);
+      color: var(--color-text);
+      padding: var(--space-2) var(--space-3);
+      border-radius: var(--radius-sm);
+      font-size: var(--text-sm);
+      font-weight: 500;
+    }
+
+    .template-link {
+      display: inline-block;
+      color: var(--hm-teal);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color var(--transition-fast);
+    }
+
+    .template-link:hover {
+      color: var(--hm-navy);
+      text-decoration: underline;
+    }
+
+    /* Process Section */
+    .process {
+      background: var(--hm-navy);
+      color: white;
+      padding: var(--space-16) var(--space-4);
+    }
+
+    .process-container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+    }
+
+    .process-header {
+      text-align: center;
+      margin-bottom: var(--space-12);
+    }
+
+    .process-header h2 {
+      font-size: var(--text-5xl);
+      font-weight: 700;
+      margin-bottom: var(--space-4);
+    }
+
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: var(--space-8);
+    }
+
+    .step {
+      text-align: center;
+    }
+
+    .step-number {
+      width: 80px;
+      height: 80px;
+      background: var(--hm-teal);
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: var(--text-3xl);
+      font-weight: 700;
+      margin: 0 auto var(--space-5);
+    }
+
+    .step h3 {
+      font-size: var(--text-2xl);
+      margin-bottom: var(--space-3);
+    }
+
+    .step p {
+      opacity: 0.9;
+      line-height: 1.7;
+    }
+
+    /* CTA Section */
+    .cta {
+      background: var(--hm-teal);
+      color: white;
+      padding: var(--space-16) var(--space-4);
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: var(--text-5xl);
+      font-weight: 700;
+      margin-bottom: var(--space-5);
+    }
+
+    .cta p {
+      font-size: var(--text-xl);
+      margin-bottom: var(--space-8);
+      opacity: 0.95;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: white;
+      color: var(--hm-teal);
+      padding: var(--space-5) var(--space-10);
+      border-radius: var(--radius-lg);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: var(--text-xl);
+      transition: all var(--transition-base);
+    }
+
+    .cta-button:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--color-primary);
+      color: white;
+      padding: var(--space-10) var(--space-4);
+      text-align: center;
+    }
+
+    .footer p {
+      opacity: 0.9;
+      margin-bottom: var(--space-3);
+    }
+
+    .footer a {
+      color: var(--hm-cream);
+      text-decoration: none;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .templates-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-text h1 {
+        font-size: var(--text-4xl);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-container">
+      <div class="studio-name">Harbour <span>&</span> Main</div>
+      <a href="#contact" class="contact-link">Work With Us</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1>We Design Websites That <span class="highlight">Work</span></h1>
+        <p>Clean, modern websites for local businesses. No complexity, no subscriptions — just effective digital presence that brings in customers.</p>
+        <a href="#gallery" class="hero-cta">View Our Work</a>
+      </div>
+      <div class="hero-visual">
+        Studio Showcase
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <div class="services-container">
+      <div class="services-header">
+        <h2>What We Do</h2>
+        <p>Full-service website design and development for businesses ready to grow</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-box">
+          <div class="service-number">01</div>
+          <h3>Website Design</h3>
+          <p>Custom designs that reflect your brand and connect with your customers. Modern, mobile-first, built to convert.</p>
+        </div>
+        <div class="service-box">
+          <div class="service-number">02</div>
+          <h3>Development</h3>
+          <p>Fast, reliable websites built with clean code. Accessible, SEO-friendly, and optimized for performance.</p>
+        </div>
+        <div class="service-box">
+          <div class="service-number">03</div>
+          <h3>Templates</h3>
+          <p>Pre-designed templates customized for your business. Faster delivery, proven layouts, affordable pricing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Template Gallery -->
+  <section id="gallery" class="gallery">
+    <div class="gallery-header">
+      <h2>Template Gallery</h2>
+      <p>Professional website templates ready to customize for your business</p>
+    </div>
+    <div class="templates-grid">
+      <div class="template-card">
+        <div class="template-preview">🔧</div>
+        <div class="template-info">
+          <h3>Local Service Business</h3>
+          <p>Perfect for plumbers, electricians, contractors, and service professionals. Trust-focused with reviews and clear CTAs.</p>
+          <div class="template-tags">
+            <span class="tag">Mobile-first</span>
+            <span class="tag">Trust-focused</span>
+            <span class="tag">Reviews</span>
+          </div>
+          <a href="../local-service/index.html" class="template-link">View Template →</a>
+        </div>
+      </div>
+
+      <div class="template-card">
+        <div class="template-preview">🍽️</div>
+        <div class="template-info">
+          <h3>Restaurant & Café</h3>
+          <p>Elegant design for dining establishments. Menu highlights, hours, location, and easy reservation flow.</p>
+          <div class="template-tags">
+            <span class="tag">Elegant</span>
+            <span class="tag">Menu showcase</span>
+            <span class="tag">Reservations</span>
+          </div>
+          <a href="../restaurant/index.html" class="template-link">View Template →</a>
+        </div>
+      </div>
+
+      <div class="template-card">
+        <div class="template-preview">⚖️</div>
+        <div class="template-info">
+          <h3>Professional Services</h3>
+          <p>Credible, calm design for lawyers, accountants, consultants. FAQ section and consultation CTAs.</p>
+          <div class="template-tags">
+            <span class="tag">Professional</span>
+            <span class="tag">FAQ</span>
+            <span class="tag">Credible</span>
+          </div>
+          <a href="../professional-services/index.html" class="template-link">View Template →</a>
+        </div>
+      </div>
+
+      <div class="template-card">
+        <div class="template-preview">🚀</div>
+        <div class="template-info">
+          <h3>SaaS Landing Page</h3>
+          <p>Conversion-focused for software products. Features, pricing tiers, demo section, and waitlist CTAs.</p>
+          <div class="template-tags">
+            <span class="tag">Conversion-focused</span>
+            <span class="tag">Pricing</span>
+            <span class="tag">Demo</span>
+          </div>
+          <a href="../saas-landing/index.html" class="template-link">View Template →</a>
+        </div>
+      </div>
+
+      <div class="template-card">
+        <div class="template-preview">📅</div>
+        <div class="template-info">
+          <h3>Event Landing Page</h3>
+          <p>High-impact one-pager for events, launches, and campaigns. Countdown, registration, and speaker sections.</p>
+          <div class="template-tags">
+            <span class="tag">One-page</span>
+            <span class="tag">Event-focused</span>
+            <span class="tag">Registration</span>
+          </div>
+          <a href="../event-landing/index.html" class="template-link">View Template →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process">
+    <div class="process-container">
+      <div class="process-header">
+        <h2>How We Work</h2>
+      </div>
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Discovery</h3>
+          <p>We learn about your business, goals, and customers. What story do you need to tell?</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Design</h3>
+          <p>Custom design or template customization. You see mockups before we build anything.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Development</h3>
+          <p>We build it fast, clean, and right. Mobile-optimized, accessible, ready to launch.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h3>Launch</h3>
+          <p>We deploy your site and show you how to update content. You own everything.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="cta">
+    <h2>Ready to Build Your Website?</h2>
+    <p>Let's talk about your project and find the right solution for your business</p>
+    <a href="mailto:josh@harbourandmain.com" class="cta-button">Get Started</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p><strong>Harbour & Main</strong></p>
+    <p>Website Design & Development</p>
+    <p><a href="mailto:josh@harbourandmain.com">josh@harbourandmain.com</a></p>
+    <p style="margin-top: var(--space-6); opacity: 0.7;">&copy; 2026 Harbour & Main. All rights reserved.</p>
+  </footer>
+</body>
+</html>
