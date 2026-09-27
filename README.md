@@ -16,8 +16,8 @@ _research/            provenance: the target list, search results, and the scrap
                       business's own website that the pages were written from
 ```
 
-`_research/pages/<slug>.md` is the source of truth for content. If a claim is not in that file,
-it does not belong on the page.
+`_research/pages/<slug>.md` is the source of truth for business content. If a claim is not in that file,
+it does not belong on the page. Harbour & Main's concept disclosure and offer are separate from business claims.
 
 ## Hard rules for every page
 
@@ -27,7 +27,7 @@ it does not belong on the page.
    rates, hours, staff names, addresses, years in business, statistics, certifications, licences
    or awards that the business has not published itself. A section with no source is omitted, not
    filled in.
-3. **No pricing.** The concept pages deliberately carry no price and no offer terms.
+3. **Harbour & Main offer.** Every concept carries a separate section: `Like what you see? Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.` This is Harbour & Main's offer, never the prospect's price.
 4. **Concept banner** stays visible at the top of every page:
    `Concept website — designed by Harbour & Main for {Business}`
 5. **Tap-to-call.** Every phone number is a `tel:` link, with a sticky call bar on mobile.
@@ -48,6 +48,10 @@ only — rather than inventing services. `facts.json` marks them with `"thin_sou
 
 If a better source turns up for these, replace the page and re-run the checks.
 
+## Identity hold
+
+`temperate-control` currently resolves to a Toronto/GTA company under a different name, while this outreach list is for Windsor/Essex. Do not build or send that page until the local business's own website is confidently identified. An apparent match in search results is not sufficient.
+
 ## Deploying
 
 Each folder is static, so a demo URL is just the folder served at a path. No build, no
@@ -56,5 +60,4 @@ dependencies, no environment variables.
 ## Provenance
 
 `_research/businesses.json` is the target list as supplied. `_research/pages/*.md` carries the
-`SOURCE:` URL for the scrape it came from. `facts.json` per business records `facts_used` —
-the exact strings that came off the business's own site.
+`SOURCE:` URL for the scrape it came from. `facts.json` per business records the sourced business facts used in its page, plus its source URL. Verify rendered copy against that record before outreach. The Harbour & Main offer is identified separately.
