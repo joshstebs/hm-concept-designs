@@ -27,7 +27,7 @@ it does not belong on the page.
    rates, hours, staff names, addresses, years in business, statistics, certifications, licences
    or awards that the business has not published itself. A section with no source is omitted, not
    filled in.
-3. **No pricing.** The concept pages deliberately carry no price and no offer terms.
+3. **Harbour & Main offer.** Every concept includes this separate offer section: `Like what you see? Just reply to Josh's email — we'll make it yours within a week. $299 flat, half up front.` This is Harbour & Main's offer, not the prospect's.
 4. **Concept banner** stays visible at the top of every page:
    `Concept website — designed by Harbour & Main for {Business}`
 5. **Tap-to-call.** Every phone number is a `tel:` link, with a sticky call bar on mobile.

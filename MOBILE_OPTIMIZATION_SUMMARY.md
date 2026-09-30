@@ -1,7 +1,7 @@
 # MOBILE OPTIMIZATION SUMMARY
 
 ## OVERVIEW
-Successfully applied comprehensive mobile optimizations to all 48 concept websites in the Harbour & Main Operation Sweet Equity project.
+Applied source-level mobile refinements to the 48 concept pages in the Harbour & Main Operation Sweet Equity project.
 
 ## OPTIMIZATIONS COMPLETED
 
