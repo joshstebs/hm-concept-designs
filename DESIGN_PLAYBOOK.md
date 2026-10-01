@@ -6,7 +6,9 @@
 visual appeal, motion, and interactivity — adapted to small local businesses.
 **Source teardowns (Sept 27, 2026):** Audemars Piguet, ClickUp, NCOA, Lovable's 2026 trends
 article, IMPACT's 14 award-winning sites, OXMAN, Ollivere, Chartogne-Taillet, Firewatch,
-Bruno Simon, Superlist, Marcel, and r/web_design's most-loved thread. Full notes in `teardowns/`.
+Bruno Simon, Superlist, Marcel, and r/web_design's most-loved thread. **Oct 2026 interactive
+scan:** UMT (Atomicdust), Moto Finance (Properly Studio), Realevate (Or Halevi + MAKETHECUT®),
+Butter (ToyFight®). Full notes in `teardowns/`.
 
 **Golden rule:** every concept page must feel *designed*, not templated. Fewer elements,
 each doing one job. One strong photo beats a slider. Motion must be purposeful —
@@ -168,10 +170,19 @@ proximity-reveal project hotspots on an illustrated service map · fast-travel m
 free inspection," localStorage + confetti) · cinematic GSAP section transitions ·
 playful micro-details (magnetic CTA cursor, elastic buttons, reactive tab title).
 
-**Conversion polish (Superlist, Marcel):** hero-level instant action widget — mini quote
+**Conversion polish (Superlist, Marcel, UMT, Butter, Realevate):** hero-level instant action widget — mini quote
 form in the hero (service + ZIP + date) · transparent tabbed service menu with prices ·
 named review cards + trust badge wall · always-visible "Open now" status + click-to-call
-bar (JS Date logic + tel:) · cursor-aware CTA glow (~15 lines JS).
+bar (JS Date logic + tel:) · cursor-aware CTA glow (~15 lines JS) · **audience-routed nav
+(UMT):** top-level nav names the visitor ("Homeowners", "Property Managers", "Realtors")
+instead of generic "Services" — each audience gets its own mini landing page with headline,
+stats, and one CTA; mixed audiences bounce when forced through one funnel · **sticky pill
+mini-nav on scroll (Butter):** after the hero, the nav collapses into two floating pills
+(brand+menu | "Call now" + "Free quote") that follow the user — conversion stays one tap
+away without eating screen space (scroll listener toggling a class + position:fixed) ·
+**aspiration + price pill pairing (Realevate):** every hero pairs the emotional photo/headline
+with a bordered pill stating the entry point ("DRAIN CLEARING FROM $89", "SAME-DAY SERVICE") —
+answers "can I afford this / how fast?" in the first viewport (a styled span; almost zero effort).
 
 **Art direction systems:** heritage "engraved" system — paper grain, engraved serif,
 cadastral-map motifs (Chartogne-Taillet) · hollow-outline mega typography (OXMAN) ·
@@ -186,5 +197,7 @@ real phone.
 ---
 
 *Playbook v2 — updated 2026-09-27 with interactive teardowns (OXMAN, Ollivere,
-Chartogne-Taillet, Firewatch, Bruno Simon, Superlist, Marcel, Reddit most-loved).
+Chartogne-Taillet, Firewatch, Bruno Simon, Superlist, Marcel, Reddit most-loved); Oct 2026
+scan added audience-routed nav, sticky pill mini-nav, and aspiration+price pill pairing
+(UMT, Butter, Realevate teardowns).
 Update it when new patterns prove out; keep the anti-patterns list current.*
