@@ -26,6 +26,7 @@
       padding: var(--space-4) 0;
       position: sticky;
       top: 0;
+      top: 0;
       z-index: 100;
       box-shadow: var(--shadow-md);
     }
@@ -380,9 +381,30 @@
         font-size: var(--text-3xl);
       }
     }
+    /* Concept Banner */
+    .concept-banner {
+      background: #0B1F3A;
+      color: #F4F1DE;
+      text-align: center;
+      padding: var(--space-3) var(--space-4);
+      font-size: var(--text-sm);
+      position: relative;
+      
+      z-index: 101;
+      border-bottom: 2px solid var(--hm-teal);
+    }
+
+    .concept-banner strong {
+      color: #2a9e90;
+    }
   </style>
 </head>
 <body>
+  <!-- Concept Banner -->
+  <div class="concept-banner">
+    Concept website preview - designed by <strong>Harbour & Main</strong> for <span id="concept-biz">your business</span>
+  </div>
+
   <header class="header">
     <div class="header-container">
       <div class="business-name" id="header-name">Your Cleaning Service</div>
@@ -464,17 +486,17 @@
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"They've been cleaning our office for over a year. Always on time, always thorough, and the team is professional and friendly."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">- Example Customer</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"My house has never looked better! They got into corners I didn't even know were dirty. Worth every penny."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">- Example Customer</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"Reliable and trustworthy. I never worry when they're here cleaning while I'm at work. Highly recommend."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">- Example Customer</p>
         </div>
       </div>
     </div>
@@ -490,6 +512,9 @@
     </div>
     <div class="contact-form">
       <h3>Request a Quote</h3>
+      <p style="text-align: center; color: var(--color-text-light); font-size: var(--text-sm); margin-bottom: var(--space-4); font-style: italic;">
+        This is a demo form. In your live site, this will connect to your email or booking system.
+      </p>
       <form>
         <div class="form-group">
           <label for="name">Your Name</label>
@@ -529,6 +554,9 @@
       const niche = params.get('niche') || 'cleaning';
       const phoneRaw = phone.replace(/\D/g, '');
       
+      // Update concept banner
+      document.getElementById('concept-biz').textContent = biz;
+      
       document.getElementById('page-title').textContent = biz + ' | Cleaning Services in ' + city;
       document.getElementById('header-name').textContent = biz;
       document.getElementById('header-phone').textContent = 'Call ' + phone;
@@ -538,7 +566,17 @@
       document.getElementById('hero-cta').href = 'tel:' + phoneRaw;
       document.getElementById('contact-phone').textContent = phone;
       document.getElementById('contact-phone').href = 'tel:' + phoneRaw;
-      document.querySelector('.contact-address').innerHTML = 'Serving <span id="contact-city">' + city + '</span> and surrounding areas';
+      
+      // Fix XSS: use textContent instead of innerHTML
+      const contactAddress = document.querySelector('.contact-address');
+      contactAddress.textContent = '';
+      contactAddress.appendChild(document.createTextNode('Serving '));
+      const citySpan = document.createElement('span');
+      citySpan.id = 'contact-city';
+      citySpan.textContent = city;
+      contactAddress.appendChild(citySpan);
+      contactAddress.appendChild(document.createTextNode(' and surrounding areas'));
+      
       document.getElementById('footer-name').textContent = biz;
       document.getElementById('mobile-cta').textContent = '📞 Call ' + phone;
       document.getElementById('mobile-cta').href = 'tel:' + phoneRaw;

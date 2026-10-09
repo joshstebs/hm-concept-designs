@@ -26,6 +26,7 @@
       padding: var(--space-4) 0;
       position: sticky;
       top: 0;
+      
       z-index: 100;
       box-shadow: var(--shadow-md);
     }
@@ -166,7 +167,6 @@
     .emergency p {
       font-size: var(--text-xl);
       margin-bottom: var(--space-6);
-      opacity: 0.95;
     }
 
     .emergency-phone {
@@ -387,9 +387,29 @@
         font-size: var(--text-3xl);
       }
     }
+    /* Concept Banner */
+    .concept-banner {
+      background: #0B1F3A;
+      color: #F4F1DE;
+      text-align: center;
+      padding: var(--space-3) var(--space-4);
+      font-size: var(--text-sm);
+      position: relative;
+      
+      z-index: 101;
+      border-bottom: 2px solid var(--hm-teal);
+    }
+
+    .concept-banner strong {
+      color: #2a9e90;
+    }
   </style>
 </head>
 <body>
+  <!-- Concept Banner -->
+  <div class="concept-banner">
+    Concept website preview - designed by <strong>Harbour & Main</strong> for <span id="concept-biz">your business</span>
+  </div>
   <header class="header">
     <div class="header-container">
       <div class="business-name" id="header-name">Your HVAC Company</div>
@@ -454,17 +474,17 @@
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"Our AC died in the middle of a heat wave. They came out same day and had us up and running in no time. Can't thank them enough."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">-Example Customer</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"Professional, on time, and fair pricing. They explained everything clearly and the new furnace works perfectly."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">-Example Customer</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"We've used them for years for our annual maintenance. They're reliable, knowledgeable, and treat us right."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">-Example Customer</p>
         </div>
       </div>
     </div>
@@ -481,6 +501,9 @@
     </div>
     <div class="contact-form">
       <h3>Request Service</h3>
+      <p style="text-align: center; color: var(--color-text-light); font-size: var(--text-sm); margin-bottom: var(--space-4); font-style: italic;">
+        This is a demo form. In your live site, this will connect to your email or booking system.
+      </p>
       <form>
         <div class="form-group">
           <label for="name">Your Name</label>
@@ -520,6 +543,9 @@
       const niche = params.get('niche') || 'hvac';
       const phoneRaw = phone.replace(/\D/g, '');
       
+      // Update concept banner
+      document.getElementById('concept-biz').textContent = biz;
+      
       document.getElementById('page-title').textContent = biz + ' | HVAC Services in ' + city;
       document.getElementById('header-name').textContent = biz;
       document.getElementById('header-phone').textContent = 'Call ' + phone;
@@ -531,7 +557,18 @@
       document.getElementById('emergency-phone').href = 'tel:' + phoneRaw;
       document.getElementById('contact-phone').textContent = phone;
       document.getElementById('contact-phone').href = 'tel:' + phoneRaw;
-      document.querySelector('.contact-address').innerHTML = address + '<br><span id="contact-city">' + city + '</span>, ON';
+      
+      // Fix XSS: use textContent instead of innerHTML
+      const contactAddress = document.querySelector('.contact-address');
+      contactAddress.textContent = '';
+      contactAddress.appendChild(document.createTextNode(address));
+      contactAddress.appendChild(document.createElement('br'));
+      const citySpan = document.createElement('span');
+      citySpan.id = 'contact-city';
+      citySpan.textContent = city;
+      contactAddress.appendChild(citySpan);
+      contactAddress.appendChild(document.createTextNode(', ON'));
+      
       document.getElementById('footer-name').textContent = biz;
       document.getElementById('mobile-cta').textContent = '📞 Call ' + phone;
       document.getElementById('mobile-cta').href = 'tel:' + phoneRaw;

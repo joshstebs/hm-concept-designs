@@ -27,6 +27,7 @@
       padding: var(--space-4) 0;
       position: sticky;
       top: 0;
+      top: 0;
       z-index: 100;
       box-shadow: var(--shadow-md);
     }
@@ -393,9 +394,30 @@
         grid-template-columns: 1fr;
       }
     }
+    /* Concept Banner */
+    .concept-banner {
+      background: #0B1F3A;
+      color: #F4F1DE;
+      text-align: center;
+      padding: var(--space-3) var(--space-4);
+      font-size: var(--text-sm);
+      position: relative;
+      
+      z-index: 101;
+      border-bottom: 2px solid var(--hm-teal);
+    }
+
+    .concept-banner strong {
+      color: #2a9e90;
+    }
   </style>
 </head>
 <body>
+  <!-- Concept Banner -->
+  <div class="concept-banner">
+    Concept website preview - designed by <strong>Harbour & Main</strong> for <span id="concept-biz">your business</span>
+  </div>
+
   <!-- Header -->
   <header class="header">
     <div class="header-container">
@@ -463,17 +485,17 @@
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"Honest, reliable service. They explained everything clearly and the price was fair. I'll be back for sure."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">- Example Customer</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"Fixed my brakes quickly and I was back on the road the same day. Great communication and no surprises."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">- Example Customer</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"Been bringing my car here for years. They treat you right and stand behind their work."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">- Example Customer</p>
         </div>
       </div>
     </div>
@@ -491,6 +513,9 @@
     </div>
     <div class="contact-form">
       <h3>Request a Quote</h3>
+      <p style="text-align: center; color: var(--color-text-light); font-size: var(--text-sm); margin-bottom: var(--space-4); font-style: italic;">
+        This is a demo form. In your live site, this will connect to your email or booking system.
+      </p>
       <form>
         <div class="form-group">
           <label for="name">Your Name</label>
@@ -533,6 +558,9 @@
       const niche = params.get('niche') || 'auto_repair';
       const phoneRaw = phone.replace(/\D/g, '');
       
+      // Update concept banner
+      document.getElementById('concept-biz').textContent = biz;
+      
       // Update page title
       document.getElementById('page-title').textContent = biz + ' | Auto Repair in ' + city;
       
@@ -542,14 +570,30 @@
       document.getElementById('header-phone').href = 'tel:' + phoneRaw;
       
       // Update hero
-      document.getElementById('hero-title').innerHTML = 'Your Trusted Auto Repair Shop in <span id="hero-city">' + city + '</span>';
+      const heroTitle = document.getElementById('hero-title');
+      heroTitle.textContent = '';
+      heroTitle.appendChild(document.createTextNode('Your Trusted Auto Repair Shop in '));
+      const citySpan = document.createElement('span');
+      citySpan.id = 'hero-city';
+      citySpan.textContent = city;
+      heroTitle.appendChild(citySpan);
+      
       document.getElementById('hero-cta').textContent = 'Call ' + phone;
       document.getElementById('hero-cta').href = 'tel:' + phoneRaw;
       
       // Update contact section
       document.getElementById('contact-phone').textContent = phone;
       document.getElementById('contact-phone').href = 'tel:' + phoneRaw;
-      document.getElementById('contact-address').innerHTML = address + '<br><span id="contact-city">' + city + '</span>, ON';
+      
+      const contactAddress = document.getElementById('contact-address');
+      contactAddress.textContent = '';
+      contactAddress.appendChild(document.createTextNode(address));
+      contactAddress.appendChild(document.createElement('br'));
+      const contactCitySpan = document.createElement('span');
+      contactCitySpan.id = 'contact-city';
+      contactCitySpan.textContent = city;
+      contactAddress.appendChild(contactCitySpan);
+      contactAddress.appendChild(document.createTextNode(', ON'));
       
       // Update footer
       document.getElementById('footer-name').textContent = biz;
