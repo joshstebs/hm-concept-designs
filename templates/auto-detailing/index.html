@@ -25,7 +25,7 @@
       color: white;
       padding: var(--space-4) 0;
       position: sticky;
-      top: 0;
+      top: 42px;
       z-index: 100;
       box-shadow: var(--shadow-md);
     }
@@ -420,9 +420,29 @@
         grid-template-columns: 1fr;
       }
     }
+    /* Concept Banner */
+    .concept-banner {
+      background: #0B1F3A;
+      color: #F4F1DE;
+      text-align: center;
+      padding: var(--space-3) var(--space-4);
+      font-size: var(--text-sm);
+      position: sticky;
+      top: 42px;
+      z-index: 101;
+      border-bottom: 2px solid var(--hm-teal);
+    }
+
+    .concept-banner strong {
+      color: var(--hm-teal);
+    }
   </style>
 </head>
 <body>
+  <!-- Concept Banner -->
+  <div class="concept-banner">
+    Concept website preview - designed by <strong>Harbour & Main</strong> for <span id="concept-biz">your business</span>
+  </div>
   <header class="header">
     <div class="header-container">
       <div class="business-name" id="header-name">Your Auto Detailing</div>
@@ -513,17 +533,17 @@
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"My car looks brand new! The attention to detail is incredible. They got stains out I thought were permanent."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">-Example Customer</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"Best detailing service I've used. Fair pricing, professional work, and they really care about the results."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">-Example Customer</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"I bring all my vehicles here. Consistent quality every time and the ceramic coating has been amazing."</p>
-          <p class="review-author">— Example Customer</p>
+          <p class="review-author">-Example Customer</p>
         </div>
       </div>
     </div>
@@ -578,6 +598,9 @@
       const niche = params.get('niche') || 'auto_detailing';
       const phoneRaw = phone.replace(/\D/g, '');
       
+      // Update concept banner
+      document.getElementById('concept-biz').textContent = biz;
+      
       document.getElementById('page-title').textContent = biz + ' | Auto Detailing in ' + city;
       document.getElementById('header-name').textContent = biz;
       document.getElementById('header-phone').textContent = 'Call ' + phone;
@@ -587,7 +610,17 @@
       document.getElementById('hero-cta').href = 'tel:' + phoneRaw;
       document.getElementById('contact-phone').textContent = phone;
       document.getElementById('contact-phone').href = 'tel:' + phoneRaw;
-      document.querySelector('.contact-address').innerHTML = address + ', <span id="contact-city">' + city + '</span>, ON';
+      
+      // Fix XSS: use textContent instead of innerHTML
+      const contactAddress = document.querySelector('.contact-address');
+      contactAddress.textContent = '';
+      contactAddress.appendChild(document.createTextNode(address + ', '));
+      const citySpan = document.createElement('span');
+      citySpan.id = 'contact-city';
+      citySpan.textContent = city;
+      contactAddress.appendChild(citySpan);
+      contactAddress.appendChild(document.createTextNode(', ON'));
+      
       document.getElementById('footer-name').textContent = biz;
       document.getElementById('mobile-cta').textContent = '📞 Call ' + phone;
       document.getElementById('mobile-cta').href = 'tel:' + phoneRaw;

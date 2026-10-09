@@ -25,7 +25,7 @@
       border-bottom: 1px solid var(--color-border);
       padding: var(--space-4) 0;
       position: sticky;
-      top: 0;
+      top: 42px;
       z-index: 100;
       box-shadow: var(--shadow-sm);
     }
@@ -432,9 +432,29 @@
         font-size: var(--text-3xl);
       }
     }
+    /* Concept Banner */
+    .concept-banner {
+      background: #0B1F3A;
+      color: #F4F1DE;
+      text-align: center;
+      padding: var(--space-3) var(--space-4);
+      font-size: var(--text-sm);
+      position: sticky;
+      top: 42px;
+      z-index: 101;
+      border-bottom: 2px solid var(--hm-teal);
+    }
+
+    .concept-banner strong {
+      color: var(--hm-teal);
+    }
   </style>
 </head>
 <body>
+  <!-- Concept Banner -->
+  <div class="concept-banner">
+    Concept website preview - designed by <strong>Harbour & Main</strong> for <span id="concept-biz">your business</span>
+  </div>
   <header class="header">
     <div class="header-container">
       <div class="business-name" id="header-name">Your Walk-In Clinic</div>
@@ -529,17 +549,17 @@
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"I came in with my daughter who had strep throat. We were in and out in under an hour with a prescription. The doctor was patient and thorough."</p>
-          <p class="review-author">— Example Patient</p>
+          <p class="review-author">- Example Patient</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"No appointment needed is a lifesaver when you're sick. Clean facility, friendly staff, and the doctor really listened to my concerns."</p>
-          <p class="review-author">— Example Patient</p>
+          <p class="review-author">- Example Patient</p>
         </div>
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-text">"This is our family's go-to clinic. They treat everyone from my kids to my parents with kindness and professionalism. Highly recommend."</p>
-          <p class="review-author">— Example Patient</p>
+          <p class="review-author">- Example Patient</p>
         </div>
       </div>
     </div>
@@ -595,6 +615,9 @@
       const niche = params.get('niche') || 'clinic';
       const phoneRaw = phone.replace(/\D/g, '');
       
+      // Update concept banner
+      document.getElementById('concept-biz').textContent = biz;
+      
       document.getElementById('page-title').textContent = biz + ' | Walk-In Medical Care in ' + city;
       document.getElementById('header-name').textContent = biz;
       document.getElementById('header-phone').textContent = 'Call ' + phone;
@@ -604,7 +627,18 @@
       document.getElementById('hero-cta').href = 'tel:' + phoneRaw;
       document.getElementById('contact-phone').textContent = phone;
       document.getElementById('contact-phone').href = 'tel:' + phoneRaw;
-      document.getElementById('contact-address').innerHTML = address + '<br><span id="contact-city">' + city + '</span>, ON';
+      
+      // Fix XSS: use textContent instead of innerHTML
+      const contactAddress = document.getElementById('contact-address');
+      contactAddress.textContent = '';
+      contactAddress.appendChild(document.createTextNode(address));
+      contactAddress.appendChild(document.createElement('br'));
+      const citySpan = document.createElement('span');
+      citySpan.id = 'contact-city';
+      citySpan.textContent = city;
+      contactAddress.appendChild(citySpan);
+      contactAddress.appendChild(document.createTextNode(', ON'));
+      
       document.getElementById('footer-name').textContent = biz;
       document.getElementById('mobile-cta').textContent = '📞 Call ' + phone;
       document.getElementById('mobile-cta').href = 'tel:' + phoneRaw;
