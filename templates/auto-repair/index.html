@@ -549,12 +549,6 @@
   <!-- URL Param Personalization Script -->
   <script>
     (function() {
-      function escapeHtml(text) {
-        const div = document.createElement('div');
-        div.textContent = text;
-        return div.innerHTML;
-      }
-
       const params = new URLSearchParams(window.location.search);
       const biz = params.get('biz') || 'Your Auto Repair';
       const city = params.get('city') || 'Your City';
