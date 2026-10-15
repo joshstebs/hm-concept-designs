@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Windsor Club | Private Dining &amp; Events, Windsor</title>
+<meta name="description" content="The Windsor Club, 2072 Riverside Dr E, Windsor. A private club for dining and events. Call 519-258-1465.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--hunter:#1b2b21;--hunter-deep:#101b14;--brass:#b08d3e;--brass-soft:#d3b268;--cream:#f6f1e6;--ink:#232a22;--line:#d9cfae;--muted:#6d6a5c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Source Sans 3',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7;font-size:17px}
+.demo-bar{background:var(--hunter-deep);color:var(--cream);text-align:center;font-size:13px;padding:9px 16px}
+.demo-bar strong{color:var(--brass-soft)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.site{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+.brand{font-family:Cinzel,serif;font-weight:700;font-size:20px;letter-spacing:.06em;color:var(--hunter)}
+.brand small{display:block;font-family:'Source Sans 3';font-weight:600;font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--brass)}
+.call{display:inline-block;background:var(--hunter);color:#fff;text-decoration:none;font-weight:600;letter-spacing:.06em;font-size:14px;padding:11px 24px;border-radius:2px}
+.call:hover{background:var(--hunter-deep)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:28px;background:var(--hunter);color:var(--cream);border-radius:4px;overflow:hidden}
+.hero .copy{padding:60px 52px;align-self:center}
+.crest{width:64px;height:64px;border:2px solid var(--brass);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif;font-weight:700;font-size:26px;color:var(--brass-soft);margin-bottom:22px}
+h1{font-family:Cinzel,serif;font-weight:600;font-size:clamp(34px,4.6vw,52px);line-height:1.14;margin-bottom:16px}
+.lede{color:#cfc7ae;font-size:17.5px;max-width:42ch;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;letter-spacing:.06em;font-size:14px;padding:14px 28px;border-radius:2px}
+.btn.brass{background:var(--brass);color:#1c1710}
+.btn.line{border:1px solid var(--brass-soft);color:var(--brass-soft)}
+.hero figure img{width:100%;height:100%;min-height:440px;object-fit:cover;display:block}
+section{padding:58px 0}
+h2{font-family:Cinzel,serif;font-weight:600;font-size:clamp(28px,3.8vw,40px);color:var(--hunter);margin-bottom:8px}
+.sec-sub{color:var(--muted);max-width:62ch;margin-bottom:28px}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.intro-card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:30px}
+.intro-card h3{font-family:Cinzel,serif;font-size:20px;color:var(--hunter);margin-bottom:10px}
+.intro-card p{font-size:15.5px;color:#4d4a3c}
+/* accordion */
+.acc{border:1px solid var(--line);border-radius:4px;background:#fff;overflow:hidden}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item:last-child{border-bottom:0}
+.acc-btn{width:100%;background:none;border:0;font-family:Cinzel,serif;font-size:19px;color:var(--hunter);text-align:left;padding:22px 26px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.acc-btn .pm{font-size:24px;color:var(--brass);font-family:'Source Sans 3';flex:none}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.acc-panel .inner{padding:0 26px 26px;font-size:15.5px;color:#4d4a3c;max-width:70ch}
+.acc-item.open .acc-panel{max-height:400px}
+/* proof */
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.proof-card{border-top:3px solid var(--brass);padding-top:16px}
+.proof-card b{display:block;font-family:Cinzel,serif;font-size:22px;color:var(--hunter)}
+.proof-card span{font-size:15px;color:var(--muted)}
+.visit{background:var(--hunter);color:var(--cream);border-radius:4px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:10px}
+.visit h2{color:#fff}
+.visit p{color:#cfc7ae;font-size:16px}
+.visit a{color:var(--brass-soft);font-weight:600}
+figure.pour{border-radius:4px;overflow:hidden;margin-top:30px}
+figure.pour img{width:100%;height:320px;object-fit:cover;display:block}
+footer{background:var(--hunter-deep);color:#8f8a76;padding:30px 0;font-size:14px}
+footer a{color:var(--brass-soft)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.acc-panel{transition:none}}
+@media(max-width:860px){.hero,.intro,.visit,.proof{grid-template-columns:1fr}.hero figure img{min-height:280px}.hero .copy{padding:40px 30px}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><strong>Concept demo</strong> by Harbour &amp; Main for The Windsor Club. Photos are stock images, not the club's own.</div>
+<header class="site"><div class="wrap">
+<div class="brand">The Windsor Club<small>Private Club</small></div>
+<a class="call" href="tel:+15192581465">519-258-1465</a>
+</div></header>
+
+<div class="wrap">
+<div class="hero">
+<div class="copy">
+<div class="crest">W</div>
+<h1>A private room for Windsor's important evenings.</h1>
+<p class="lede">The Windsor Club is a private club on Riverside Drive East: dining rooms and event spaces for members and their guests, kept deliberately quiet.</p>
+<div class="hero-actions">
+<a class="btn brass" href="tel:+15192581465">Speak with the club</a>
+<a class="btn line" href="#spaces">Explore the spaces</a>
+</div>
+</div>
+<figure><img src="hero.jpg" alt="Private banquet room set for dinner" width="1200" height="900"></figure>
+</div>
+
+<section>
+<h2>One address, several rooms</h2>
+<p class="sec-sub">A concept for how the club could present itself: the rooms first, the formalities second.</p>
+<div class="intro">
+<div class="intro-card reveal">
+<h3>Private dining</h3>
+<p>White-tablecloth dinners for members and guests, in rooms that hold conversation instead of competing with it.</p>
+</div>
+<div class="intro-card reveal">
+<h3>Celebrations and events</h3>
+<p>Anniversaries, receptions and club occasions, with a team that has set the same tables for years.</p>
+</div>
+</div>
+</section>
+
+<section id="spaces">
+<h2>The spaces</h2>
+<p class="sec-sub">Tap each room to see what it is for. Details confirmed directly with the club.</p>
+<div class="acc reveal">
+<div class="acc-item open">
+<button class="acc-btn" aria-expanded="true">The dining rooms <span class="pm">+</span></button>
+<div class="acc-panel"><div class="inner">The heart of the club: seated dinners for members and their guests, in a room that rewards unhurried evenings. Call <a href="tel:+15192581465" style="color:var(--brass)">519-258-1465</a> for dining availability.</div></div>
+</div>
+<div class="acc-item">
+<button class="acc-btn" aria-expanded="false">Private celebrations <span class="pm">+</span></button>
+<div class="acc-panel"><div class="inner">Milestone birthdays, anniversaries and family occasions, hosted with the club's full service behind them.</div></div>
+</div>
+<div class="acc-item">
+<button class="acc-btn" aria-expanded="false">Club events <span class="pm">+</span></button>
+<div class="acc-panel"><div class="inner">Seasonal gatherings and member occasions throughout the year. The calendar is shared with members directly.</div></div>
+</div>
+<div class="acc-item">
+<button class="acc-btn" aria-expanded="false">Membership enquiries <span class="pm">+</span></button>
+<div class="acc-panel"><div class="inner">Membership is by enquiry. The club welcomes conversations with Windsor residents who would value a private dining home.</div></div>
+</div>
+</div>
+<figure class="pour reveal"><img src="pour.jpg" alt="A poured glass, ready for the evening" loading="lazy" width="1200" height="600"></figure>
+<div class="proof">
+<div class="proof-card"><b>Riverside Dr E</b><span>2072 Riverside Drive East, Building 25, Windsor</span></div>
+<div class="proof-card"><b>Private</b><span>A members' club, not a public restaurant</span></div>
+<div class="proof-card"><b>Direct</b><span>One phone line: 519-258-1465</span></div>
+</div>
+</section>
+
+<section>
+<div class="visit reveal">
+<div>
+<h2>Visit</h2>
+<p>2072 Riverside Drive East, Building 25<br>Windsor, Ontario<br><a href="tel:+15192581465">519-258-1465</a></p>
+</div>
+<div>
+<h2>Enquire</h2>
+<p>For dining, events and membership, the club prefers a phone call. Real site: <a href="https://thewindsorclub.com">thewindsorclub.com</a></p>
+</div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<p>Concept demo prepared by Harbour &amp; Main. Business facts from thewindsorclub.com. Photos are stock images. Real site: <a href="https://thewindsorclub.com">thewindsorclub.com</a></p>
+</div></footer>
+
+<script>
+document.querySelectorAll('.acc-item').forEach(function(item){
+var btn=item.querySelector('.acc-btn');
+btn.addEventListener('click',function(){
+var open=item.classList.contains('open');
+document.querySelectorAll('.acc-item').forEach(function(i){i.classList.remove('open');i.querySelector('.acc-btn').setAttribute('aria-expanded','false');i.querySelector('.pm').textContent='+'});
+if(!open){item.classList.add('open');btn.setAttribute('aria-expanded','true');btn.querySelector('.pm').textContent='–'}
+});
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

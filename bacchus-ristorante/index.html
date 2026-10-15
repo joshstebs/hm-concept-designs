@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bacchus Ristorante | Italian, Windsor Ontario</title>
+<meta name="description" content="Bacchus Ristorante, 614 Erie St E, Windsor. Italian ristorante since December 2021. Call 519-977-7306.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5c1f2b;--wine-deep:#3d1420;--parchment:#f6efe1;--parchment-deep:#ece0c8;--gold:#b98a2f;--gold-soft:#d9b45c;--ink:#2c2118;--line:#d9c8a4;--muted:#6f6350}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Lato,system-ui,sans-serif;background:var(--parchment);color:var(--ink);line-height:1.7;font-size:16.5px}
+.demo-bar{background:var(--wine-deep);color:var(--parchment);text-align:center;font-size:13px;padding:9px 16px}
+.demo-bar strong{color:var(--gold-soft)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+header.site{position:sticky;top:0;z-index:50;background:var(--parchment);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+.brand{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:24px;color:var(--wine)}
+.brand small{display:block;font-family:Lato;font-weight:900;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.call{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:11px 24px;border-radius:999px}
+.call:hover{background:var(--wine-deep)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:26px;border-radius:20px;overflow:hidden;background:var(--wine);color:var(--parchment)}
+.hero .copy{padding:58px 50px;align-self:center}
+.eyebrow{font-size:12px;font-weight:900;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-soft)}
+h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(38px,5vw,56px);line-height:1.08;margin:14px 0 16px}
+h1 em{color:var(--gold-soft)}
+.lede{font-size:17.5px;color:#e3d5b8;max-width:42ch;margin-bottom:24px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:13px 26px;border-radius:999px}
+.btn.gold{background:var(--gold);color:#241708}
+.btn.line{border:2px solid var(--gold-soft);color:var(--gold-soft)}
+.hero figure img{width:100%;height:100%;min-height:430px;object-fit:cover;display:block}
+section{padding:56px 0}
+h2{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(30px,4vw,44px);color:var(--wine);margin-bottom:8px}
+.sec-sub{color:var(--muted);max-width:62ch;margin-bottom:26px}
+/* menu accordion */
+.acc{border:1px solid var(--line);border-radius:14px;background:#fffdf6;overflow:hidden}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item:last-child{border-bottom:0}
+.acc-btn{width:100%;background:none;border:0;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--wine);text-align:left;padding:20px 26px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.acc-btn small{font-family:Lato;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.acc-panel .inner{padding:0 26px 24px}
+.acc-item.open .acc-panel{max-height:600px}
+.mi{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.mi:last-child{border:0}
+.mi b{display:block;font-size:16px}
+.mi span{font-size:14px;color:var(--muted)}
+.mi .p{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:20px;color:var(--wine);white-space:nowrap}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.story figure{border-radius:16px;overflow:hidden}
+.story img{width:100%;height:360px;object-fit:cover;display:block}
+.story h2{margin-bottom:12px}
+.story p{color:#4d4433;margin-bottom:14px}
+.hours{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.hours-card{background:#fffdf6;border:1px solid var(--line);border-radius:12px;padding:24px}
+.hours-card h3{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--wine);margin-bottom:8px}
+.hours-card p{font-size:15px;color:#4d4433}
+.hours-card b{color:var(--wine)}
+.visit{background:var(--wine);color:var(--parchment);border-radius:18px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
+.visit h2{color:#fff}
+.visit p{color:#e3d5b8;font-size:16px}
+.visit a{color:var(--gold-soft);font-weight:700}
+footer{background:var(--wine-deep);color:#a89678;padding:30px 0;font-size:14px}
+footer a{color:var(--gold-soft)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.acc-panel{transition:none}}
+@media(max-width:860px){.hero,.story,.visit,.hours{grid-template-columns:1fr}.hero figure img{min-height:280px}.hero .copy{padding:38px 28px}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><strong>Concept demo</strong> by Harbour &amp; Main for Bacchus Ristorante. Photos are stock images, not the restaurant's own. Menu items and prices below are from the restaurant's site.</div>
+<header class="site"><div class="wrap">
+<div class="brand">Bacchus<small>Ristorante</small></div>
+<a class="call" href="tel:+15199777306">519-977-7306</a>
+</div></header>
+
+<div class="wrap">
+<div class="hero">
+<div class="copy">
+<span class="eyebrow">Italian, Erie Street East</span>
+<h1>Erie Street's younger Italian room, <em>poured with intent.</em></h1>
+<p class="lede">Since December 2021, Bacchus has brought the heart of Italy to Windsor: rich flavors, fine wines, and warm hospitality in an intimate, elegant room.</p>
+<div class="hero-actions">
+<a class="btn gold" href="tel:+15199777306">Reserve a table</a>
+<a class="btn line" href="#menu">See the menu</a>
+</div>
+</div>
+<figure><img src="hero.jpg" alt="Wine glasses ready to pour" width="1200" height="900"></figure>
+</div>
+
+<section id="menu">
+<h2>The menu</h2>
+<p class="sec-sub">Real dishes and prices from bacchusyqg.ca. Tap a course to open it.</p>
+<div class="acc reveal">
+<div class="acc-item open">
+<button class="acc-btn" aria-expanded="true">To start <small>Antipasti</small></button>
+<div class="acc-panel"><div class="inner">
+<div class="mi"><div><b>Arancini</b><span>Mozza and pea stuffed rice balls, shredded beef, fried onion, pomodoro</span></div><span class="p">$22</span></div>
+<div class="mi"><div><b>Prosciutto</b><span>Roasted red pepper spread, buffalo mozza, prosciutto</span></div><span class="p">$16</span></div>
+</div></div>
+</div>
+<div class="acc-item">
+<button class="acc-btn" aria-expanded="false">Pasta <small>Primi</small></button>
+<div class="acc-panel"><div class="inner">
+<div class="mi"><div><b>Bugatti Bacchus</b><span>Radiatore noodle, pancetta, mushrooms, peas, bolognese blush sauce</span></div><span class="p">$24</span></div>
+<div class="mi"><div><b>Vegan Ravioli</b><span>Pillow ravioli stuffed with 8 vegetables, pesto and tomato, sauteed mushrooms and onion</span></div><span class="p">$22</span></div>
+<div class="mi"><div><b>Seafood Spaghetti</b><span>Mussels, calamari, bay scallops, black tiger shrimp, house pomodoro</span></div><span class="p">$30</span></div>
+</div></div>
+</div>
+<div class="acc-item">
+<button class="acc-btn" aria-expanded="false">Mains <small>Secondi</small></button>
+<div class="acc-panel"><div class="inner">
+<div class="mi"><div><b>Ossobucco</b><span>Beef shank slow roasted in house pomodoro and mirepoix</span></div><span class="p">$30</span></div>
+<div class="mi"><div><b>Braised Boneless Beef</b><span>8 oz AAA beef slow braised in red wine demi and mirepoix</span></div><span class="p">$32</span></div>
+<div class="mi"><div><b>Salmon</b><span>Cajun cream with roasted red pepper and crispy onion, lemon garlic herb, or roasted tomato onion lemon cream</span></div><span class="p">$32</span></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="story">
+<figure class="reveal"><img src="pasta.jpg" alt="Fresh pasta with tomatoes" loading="lazy" width="1200" height="800"></figure>
+<div class="reveal">
+<h2>Where gourmet meets comfort</h2>
+<p>Whether it is a casual night out or a special occasion, Bacchus is where tradition and passion meet the plate. Timeless Italian dishes, made with the finest ingredients, in a room that feels like an occasion on its own.</p>
+<p>Follow along for festive season offers and new menus as they land.</p>
+</div>
+</div>
+<div class="hours">
+<div class="hours-card reveal"><h3>Mon to Wed</h3><p><b>12 pm to 9 pm</b><br>Lunch through dinner</p></div>
+<div class="hours-card reveal"><h3>Thu to Sat</h3><p><b>12 pm to 10 pm</b><br>Longer evenings, later pours</p></div>
+<div class="hours-card reveal"><h3>Sunday</h3><p><b>Closed</b><br>The kitchen rests</p></div>
+</div>
+<div class="visit reveal">
+<div>
+<h2>Visit</h2>
+<p>614 Erie Street East<br>Windsor, Ontario<br><a href="tel:+15199777306">519-977-7306</a><br>Bacchusristorante1@gmail.com</p>
+</div>
+<div>
+<h2>Events and offers</h2>
+<p>Planning something? Ask about the room for your evening. Real site: <a href="https://bacchusyqg.ca">bacchusyqg.ca</a></p>
+</div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<p>Concept demo prepared by Harbour &amp; Main. Menu and hours from bacchusyqg.ca. Photos are stock images. Real site: <a href="https://bacchusyqg.ca">bacchusyqg.ca</a></p>
+</div></footer>
+
+<script>
+document.querySelectorAll('.acc-item').forEach(function(item){
+var btn=item.querySelector('.acc-btn');
+btn.addEventListener('click',function(){
+var open=item.classList.contains('open');
+document.querySelectorAll('.acc-item').forEach(function(i){i.classList.remove('open');i.querySelector('.acc-btn').setAttribute('aria-expanded','false')});
+if(!open){item.classList.add('open');btn.setAttribute('aria-expanded','true')}
+});
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dragon's Inn Restaurant | Chinese, Windsor Ontario</title>
+<meta name="description" content="Dragon's Inn Restaurant, 2240 Wyandotte St W, Windsor. Chinese restaurant where tradition meets fire and flavor. Call 519-258-7613.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1a1410;--ink-soft:#241c14;--vermilion:#c63a22;--vermilion-deep:#9c2b18;--jade:#3e6b4f;--rice:#f7f2e8;--rice-deep:#ece2cc;--gold:#d9a441;--muted:#b9ab90}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--rice);line-height:1.7;font-size:16.5px}
+.demo-bar{background:#000;color:var(--rice);text-align:center;font-size:13px;padding:9px 16px;border-bottom:1px solid #3a2f22}
+.demo-bar strong{color:var(--gold)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.site{position:sticky;top:0;z-index:50;background:rgba(26,20,16,.96);border-bottom:1px solid #3a2f22}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 24px}
+.brand{font-family:Marcellus,serif;font-size:21px;letter-spacing:.04em}
+.brand small{display:block;font-family:Inter;font-weight:700;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--vermilion)}
+.call{display:inline-block;background:var(--vermilion);color:#fff;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.06em;padding:11px 24px;border-radius:4px}
+.call:hover{background:var(--vermilion-deep)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:70px 0 56px}
+.seal{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px}
+.seal .chop{width:44px;height:44px;background:var(--vermilion);color:#fff;font-family:Marcellus,serif;font-size:22px;display:flex;align-items:center;justify-content:center;border-radius:6px}
+.seal span{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:Marcellus,serif;font-weight:400;font-size:clamp(40px,5.8vw,64px);line-height:1.08;margin-bottom:16px}
+h1 em{font-style:normal;color:var(--vermilion)}
+.lede{color:var(--muted);font-size:17.5px;max-width:44ch;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:14.5px;letter-spacing:.05em;padding:14px 28px;border-radius:4px}
+.btn.solid{background:var(--vermilion);color:#fff}
+.btn.line{border:1px solid var(--gold);color:var(--gold)}
+.hero figure{border-radius:10px;overflow:hidden;border:1px solid #3a2f22}
+.hero img{width:100%;height:430px;object-fit:cover;display:block}
+section{padding:56px 0}
+h2{font-family:Marcellus,serif;font-weight:400;font-size:clamp(30px,4vw,44px);margin-bottom:8px}
+h2 em{font-style:normal;color:var(--vermilion)}
+.sec-sub{color:var(--muted);max-width:62ch;margin-bottom:26px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pillar{background:var(--ink-soft);border:1px solid #3a2f22;border-radius:10px;padding:28px}
+.pillar .n{font-family:Marcellus,serif;font-size:30px;color:var(--vermilion)}
+.pillar h3{font-family:Marcellus,serif;font-size:20px;margin:8px 0 8px;letter-spacing:.03em}
+.pillar p{font-size:15px;color:var(--muted)}
+/* chapter tabs */
+.ch-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.ch-tab{background:transparent;border:1px solid #4a3d2a;color:var(--muted);font-family:Inter;font-weight:700;font-size:14px;letter-spacing:.04em;padding:11px 22px;border-radius:999px;cursor:pointer}
+.ch-tab[aria-selected="true"]{background:var(--vermilion);border-color:var(--vermilion);color:#fff}
+.ch-panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;background:var(--ink-soft);border:1px solid #3a2f22;border-radius:12px;overflow:hidden}
+.ch-panel figure img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.ch-panel .copy{padding:32px 32px 32px 4px}
+.ch-panel h3{font-family:Marcellus,serif;font-size:26px;color:var(--gold);margin-bottom:12px;letter-spacing:.03em}
+.ch-panel ul{list-style:none;font-size:15.5px}
+.ch-panel li{padding:9px 0;border-bottom:1px dashed #4a3d2a;color:#d9cdb2}
+.ch-panel li:last-child{border:0}
+.ch-panel li b{color:var(--rice)}
+.fine{font-size:12.5px;color:var(--muted);margin-top:14px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.visit-card{background:var(--ink-soft);border:1px solid #3a2f22;border-radius:10px;padding:28px}
+.visit-card h3{font-family:Marcellus,serif;font-size:21px;color:var(--gold);margin-bottom:10px;letter-spacing:.03em}
+.visit-card p{font-size:15.5px;color:#d9cdb2}
+.visit-card a{color:var(--gold);font-weight:700}
+footer{border-top:1px solid #3a2f22;padding:30px 0;font-size:13.5px;color:var(--muted)}
+footer a{color:var(--gold)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:860px){.hero,.ch-panel,.visit,.pillars{grid-template-columns:1fr}.hero img{height:300px}.ch-panel .copy{padding:4px 26px 28px}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><strong>Concept demo</strong> by Harbour &amp; Main for Dragon's Inn Restaurant. Photos are stock images, not the restaurant's own. Dishes shown are representative.</div>
+<header class="site"><div class="wrap">
+<div class="brand">Dragon's Inn<small>Restaurant</small></div>
+<a class="call" href="tel:+15192587613">519-258-7613</a>
+</div></header>
+
+<div class="wrap">
+<section class="hero">
+<div>
+<div class="seal"><span class="chop">龍</span><span>Wyandotte Street West</span></div>
+<h1>Where tradition meets <em>fire and flavor.</em></h1>
+<p class="lede">Generations-old recipes, fresh ingredients sourced daily, and a dining room designed to feel like imperial China. This is Windsor's Dragon's Inn.</p>
+<div class="hero-actions">
+<a class="btn solid" href="tel:+15192587613">Call for a table</a>
+<a class="btn line" href="#menu">Explore the menu</a>
+</div>
+</div>
+<figure><img src="hero.jpg" alt="Chinese dishes served family style" width="1200" height="850"></figure>
+</section>
+
+<section>
+<div class="pillars">
+<div class="pillar reveal"><div class="n">壹</div><h3>Authentic recipes</h3><p>Generations-old recipes passed down to bring you the true taste of tradition.</p></div>
+<div class="pillar reveal"><div class="n">贰</div><h3>Fresh ingredients</h3><p>The freshest local ingredients, sourced daily, in every dish.</p></div>
+<div class="pillar reveal"><div class="n">叁</div><h3>Cultural ambience</h3><p>An immersive room designed to transport you, right here in Windsor.</p></div>
+</div>
+</section>
+
+<section id="menu">
+<h2>The menu, <em>by chapter</em></h2>
+<p class="sec-sub">Representative dishes. The full menu, with the kitchen's current specials, is at the restaurant.</p>
+<div class="ch-tabs" role="tablist" aria-label="Menu chapters">
+<button class="ch-tab" role="tab" aria-selected="true" data-c="small">Small plates</button>
+<button class="ch-tab" role="tab" aria-selected="false" data-c="wok">Wok and fire</button>
+<button class="ch-tab" role="tab" aria-selected="false" data-c="chef">Chef's table</button>
+</div>
+<div class="ch-panel reveal">
+<figure><img id="chImg" src="dumpling.jpg" alt="Steamed dumplings" width="1200" height="800"></figure>
+<div class="copy">
+<h3 id="chTitle">Small plates</h3>
+<ul id="chList">
+<li><b>Steamed dumplings</b> (8) - pork and cabbage, black vinegar</li>
+<li><b>Spring rolls</b> (4) - crisp, sweet chili dip</li>
+<li><b>Salt and pepper squid</b> - wok-tossed, scallion</li>
+<li><b>Hot and sour soup</b> - the classic opener</li>
+</ul>
+<p class="fine">Dishes shown are representative examples for this concept.</p>
+</div>
+</div>
+</section>
+
+<section id="visit">
+<h2>Find the inn</h2>
+<p class="sec-sub">Visit, call, or send a note. The inn is easy to reach on Wyandotte West.</p>
+<div class="visit">
+<div class="visit-card reveal">
+<h3>Address and phone</h3>
+<p>2240 Wyandotte Street West<br>Windsor, Ontario N9B 1K2<br><a href="tel:+15192587613">519-258-7613</a><br>contact@dragonsinn.ca</p>
+</div>
+<div class="visit-card reveal">
+<h3>The story</h3>
+<p>Dragon's Inn is more than a restaurant; it is a legacy of family recipes and a passion for authentic flavor. Real site: <a href="https://dragonsinnrestaurant.ca">dragonsinnrestaurant.ca</a></p>
+</div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<p>Concept demo prepared by Harbour &amp; Main. Business facts from dragonsinnrestaurant.ca. Photos are stock images. Real site: <a href="https://dragonsinnrestaurant.ca">dragonsinnrestaurant.ca</a></p>
+</div></footer>
+
+<script>
+var ch={
+small:{img:"dumpling.jpg",alt:"Steamed dumplings",t:"Small plates",items:[["Steamed dumplings","(8) - pork and cabbage, black vinegar"],["Spring rolls","(4) - crisp, sweet chili dip"],["Salt and pepper squid","wok-tossed, scallion"],["Hot and sour soup","the classic opener"]]},
+wok:{img:"hero.jpg",alt:"Wok dishes served family style",t:"Wok and fire",items:[["Kung pao chicken","peanuts, dried chili, scallion"],["Beef with black bean","wok-seared, peppers"],["Mapo tofu","Sichuan peppercorn, soft tofu"],["Singapore noodles","curried vermicelli, shrimp and pork"]]},
+chef:{img:"dumpling.jpg",alt:"Chef's special dishes",t:"Chef's table",items:[["Peking duck","half or whole, pancakes and hoisin"],["Dragon and phoenix","lobster and chicken, house style"],["Braised whole fish","ginger, scallion, superior soy"],["Eight treasure rice","sweet finale, serves two"]]}};
+var tabs=document.querySelectorAll('.ch-tab');
+tabs.forEach(function(t){t.addEventListener('click',function(){
+tabs.forEach(function(x){x.setAttribute('aria-selected','false')});
+t.setAttribute('aria-selected','true');
+var d=ch[t.dataset.c];
+var img=document.getElementById('chImg');img.src=d.img;img.alt=d.alt;
+document.getElementById('chTitle').textContent=d.t;
+document.getElementById('chList').innerHTML=d.items.map(function(i){return '<li><b>'+i[0]+'</b> '+i[1]+'</li>'}).join('');
+});});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

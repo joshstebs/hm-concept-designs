@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Loose Goose Resto Pub | Windsor, Ontario</title>
+<meta name="description" content="The Loose Goose Resto Pub, 126 Ouellette Ave, Windsor. Resto pub food and a full bar, downtown and in Lakeshore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,700;0,900;1,500&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#1d3a2a;--pine-deep:#122619;--brass:#c9962e;--brass-soft:#e4bd6a;--cream:#f7f1e3;--cream-deep:#efe5cf;--ink:#232a20;--line:#d8c9a6}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Public Sans',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-size:17px}
+.demo-bar{background:var(--pine-deep);color:var(--cream);text-align:center;font-size:13px;padding:9px 16px}
+.demo-bar strong{color:var(--brass-soft)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.site{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
+.brand{font-family:Bitter,serif;font-weight:900;font-size:21px;color:var(--pine)}
+.brand small{display:block;font-family:'Public Sans';font-weight:700;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+.nav-cta{display:inline-block;background:var(--pine);color:#fff;text-decoration:none;font-weight:700;padding:10px 22px;border-radius:999px;font-size:15px}
+.nav-cta:hover{background:var(--pine-deep)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:56px 0 48px}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);border:1px solid var(--brass);border-radius:999px;padding:6px 14px;margin-bottom:18px}
+h1{font-family:Bitter,serif;font-weight:900;font-size:clamp(38px,5.4vw,62px);line-height:1.06;color:var(--pine);letter-spacing:-.015em;margin-bottom:16px}
+h1 em{font-style:italic;color:var(--brass)}
+.lede{font-size:19px;max-width:46ch;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:999px;font-size:16px}
+.btn.solid{background:var(--brass);color:#221a08}
+.btn.solid:hover{background:var(--brass-soft)}
+.btn.ghost{border:2px solid var(--pine);color:var(--pine)}
+.btn.ghost:hover{background:var(--pine);color:#fff}
+.hero figure{border-radius:18px;overflow:hidden;box-shadow:0 24px 60px -24px rgba(29,58,42,.45)}
+.hero img{width:100%;height:420px;object-fit:cover;display:block}
+section{padding:54px 0}
+h2{font-family:Bitter,serif;font-weight:900;font-size:clamp(28px,3.6vw,40px);color:var(--pine);margin-bottom:8px;letter-spacing:-.01em}
+.sec-sub{color:#5b6353;max-width:62ch;margin-bottom:28px}
+/* location toggle */
+.loc-tabs{display:flex;gap:10px;margin-bottom:22px;flex-wrap:wrap}
+.loc-tab{border:2px solid var(--pine);background:transparent;color:var(--pine);font-weight:700;font-size:15px;padding:10px 20px;border-radius:999px;cursor:pointer}
+.loc-tab[aria-selected="true"]{background:var(--pine);color:#fff}
+.loc-card{background:#fffdf6;border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.loc-card h3{font-family:Bitter,serif;font-size:22px;color:var(--pine);margin-bottom:10px}
+.hours{list-style:none;font-size:15.5px}
+.hours li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line)}
+.hours li:last-child{border-bottom:0}
+/* menu */
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.menu-cat h3{font-family:Bitter,serif;font-size:21px;color:var(--pine);border-bottom:2px solid var(--brass);padding-bottom:8px;margin-bottom:14px}
+.dish{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.dish:last-child{border-bottom:0}
+.dish b{display:block;font-size:16.5px}
+.dish span{font-size:14.5px;color:#5b6353}
+.price{font-family:Bitter,serif;font-weight:700;color:var(--brass);white-space:nowrap}
+.fine{font-size:13px;color:#7a7263;margin-top:14px}
+/* proof band */
+.proof{background:var(--pine);color:var(--cream);border-radius:20px;padding:36px 34px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:10px 0}
+.proof b{display:block;font-family:Bitter,serif;font-size:30px;color:var(--brass-soft)}
+.proof span{font-size:15px}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.visit-card{background:#fffdf6;border:1px solid var(--line);border-radius:16px;padding:26px}
+.visit-card h3{font-family:Bitter,serif;color:var(--pine);margin-bottom:10px;font-size:20px}
+.visit-card p{font-size:15.5px}
+.visit-card a{color:var(--pine);font-weight:700}
+footer{background:var(--pine-deep);color:#cfc6ad;padding:34px 0;font-size:14px}
+footer a{color:var(--brass-soft)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:860px){.hero,.menu-grid,.loc-card,.visit,.proof{grid-template-columns:1fr}.hero img{height:300px}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><strong>Concept demo</strong> by Harbour &amp; Main for The Loose Goose. Photos are stock images, not the restaurant's own. Menu items and prices shown are representative.</div>
+<header class="site"><div class="wrap">
+<div class="brand">The Loose Goose<small>Resto Pub &amp; Lounge</small></div>
+<a class="nav-cta" href="#visit">Plan a visit</a>
+</div></header>
+
+<div class="wrap">
+<section class="hero">
+<div>
+<span class="eyebrow">Resto pub, Windsor</span>
+<h1>Where great food meets <em>great friends.</em></h1>
+<p class="lede">A roomy resto pub on Ouellette Avenue built for long evenings: honest pub plates, a full bar, and space for the whole table to stay awhile.</p>
+<div class="hero-actions">
+<a class="btn solid" href="#visit">Find us downtown</a>
+<a class="btn ghost" href="#menu">See the menu</a>
+</div>
+</div>
+<figure><img src="hero.jpg" alt="Warm pub dining room" width="1200" height="800"></figure>
+</section>
+
+<section id="locations">
+<h2>Two rooms, one welcome</h2>
+<p class="sec-sub">Pick your side of the county. Same menu, same easygoing room, whichever door you walk through.</p>
+<div class="loc-tabs" role="tablist" aria-label="Locations">
+<button class="loc-tab" role="tab" aria-selected="true" data-loc="downtown">Downtown Windsor</button>
+<button class="loc-tab" role="tab" aria-selected="false" data-loc="lakeshore">Lakeshore</button>
+</div>
+<div class="loc-card reveal" id="locCard">
+<div>
+<h3 id="locName">Downtown, 126 Ouellette Ave</h3>
+<p id="locNote" style="font-size:15.5px;color:#5b6353">Steps from the downtown core, an easy walk from the riverfront.</p>
+</div>
+<div>
+<ul class="hours" id="locHours">
+<li><span>Mon to Thu</span><span>4 pm to 11 pm</span></li>
+<li><span>Fri to Sat</span><span>4 pm to 1 am</span></li>
+<li><span>Sunday</span><span>4 pm to 11 pm</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="menu">
+<h2>The pub plates people come back for</h2>
+<p class="sec-sub">Representative menu. The real board changes with the seasons and the kitchen's mood.</p>
+<div class="menu-grid">
+<div class="menu-cat reveal">
+<h3>To start</h3>
+<div class="dish"><div><b>Goose wings</b><span>Tossed in your pick of sauce, ranch for dunking</span></div><span class="price">$16</span></div>
+<div class="dish"><div><b>Loaded pub nachos</b><span>Queso, pico, jalapeno, lime crema</span></div><span class="price">$17</span></div>
+<div class="dish"><div><b>Crispy calamari</b><span>Lemon aioli, pickled peppers</span></div><span class="price">$15</span></div>
+</div>
+<div class="menu-cat reveal">
+<h3>Mains</h3>
+<div class="dish"><div><b>The Loose Goose burger</b><span>Two patties, aged cheddar, goose sauce, brioche</span></div><span class="price">$18</span></div>
+<div class="dish"><div><b>Fish and chips</b><span>Beer-battered haddock, tartar, slaw</span></div><span class="price">$19</span></div>
+<div class="dish"><div><b>Chicken pot pie</b><span>Flaky crust, root vegetables, pub gravy</span></div><span class="price">$18</span></div>
+</div>
+</div>
+<p class="fine">Prices shown are representative examples for this concept, not the restaurant's current prices.</p>
+</section>
+
+<section>
+<div class="proof reveal">
+<div><b>2</b><span>Locations: downtown Windsor and Lakeshore</span></div>
+<div><b>1 am</b><span>Kitchen-side weekends, Fridays and Saturdays downtown</span></div>
+<div><b>7</b><span>Nights a week, doors open from 4 pm</span></div>
+</div>
+</section>
+
+<section id="visit">
+<h2>Come hungry, stay late</h2>
+<p class="sec-sub">Walk-ins welcome. Big table or a birthday crowd, call ahead and we will set the long table.</p>
+<div class="visit">
+<div class="visit-card reveal">
+<h3>Downtown</h3>
+<p>126 Ouellette Avenue<br>Windsor, Ontario N9A 1A2<br>Mon to Thu 4 pm to 11 pm<br>Fri to Sat 4 pm to 1 am, Sun 4 pm to 11 pm</p>
+</div>
+<div class="visit-card reveal">
+<h3>Good to know</h3>
+<p>Full bar with local taps. Patio when the weather plays along. Visit <a href="https://theloosegoose.ca">theloosegoose.ca</a> for the latest on both locations.</p>
+</div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<p>Concept demo prepared by Harbour &amp; Main. Business facts from theloosegoose.ca. Photos are stock images. Real site: <a href="https://theloosegoose.ca">theloosegoose.ca</a></p>
+</div></footer>
+
+<script>
+var locs={
+downtown:{name:"Downtown, 126 Ouellette Ave",note:"Steps from the downtown core, an easy walk from the riverfront.",hours:[["Mon to Thu","4 pm to 11 pm"],["Fri to Sat","4 pm to 1 am"],["Sunday","4 pm to 11 pm"]]},
+lakeshore:{name:"Lakeshore",note:"Our second room, east of the city. Same menu, same welcome. Check theloosegoose.ca for current Lakeshore hours.",hours:[["See website","theloosegoose.ca"]]}};
+var tabs=document.querySelectorAll('.loc-tab');
+tabs.forEach(function(t){t.addEventListener('click',function(){
+tabs.forEach(function(x){x.setAttribute('aria-selected','false')});
+t.setAttribute('aria-selected','true');
+var d=locs[t.dataset.loc];
+document.getElementById('locName').textContent=d.name;
+document.getElementById('locNote').textContent=d.note;
+document.getElementById('locHours').innerHTML=d.hours.map(function(h){return '<li><span>'+h[0]+'</span><span>'+h[1]+'</span></li>'}).join('');
+});});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

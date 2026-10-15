@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eddy's Bistro | Lebanese Cuisine, Windsor</title>
+<meta name="description" content="Eddy's Bistro, 420 Tecumseh Rd E, Windsor. Lebanese and Mediterranean: shawarma, mezze, BBQ platters. Call 519-254-5656.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--saffron:#dd8a1c;--saffron-deep:#b06a10;--olive:#424d22;--olive-deep:#2e3618;--cream:#faf3e6;--cream-deep:#f2e7cf;--ink:#2b2417;--line:#ddcda4}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-size:17px}
+.demo-bar{background:var(--olive-deep);color:var(--cream);text-align:center;font-size:13px;padding:9px 16px}
+.demo-bar strong{color:#f2c063}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.site{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:2px solid var(--olive)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
+.brand{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;color:var(--olive-deep)}
+.brand small{display:block;font-family:Inter;font-weight:700;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--saffron-deep)}
+.call{display:inline-block;background:var(--olive);color:#fff;text-decoration:none;font-weight:700;padding:10px 24px;border-radius:999px;font-size:15px}
+.call:hover{background:var(--olive-deep)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;padding:54px 0 46px}
+.eyebrow{display:inline-block;background:var(--saffron);color:#2b1a05;font-weight:700;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;padding:7px 15px;border-radius:999px;margin-bottom:18px}
+h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(38px,5.4vw,60px);line-height:1.04;letter-spacing:-.015em;color:var(--olive-deep);margin-bottom:16px}
+.lede{font-size:18px;max-width:44ch;margin-bottom:24px;color:#4d4430}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:999px;font-size:16px}
+.btn.solid{background:var(--saffron);color:#2b1a05}
+.btn.solid:hover{background:var(--saffron-deep);color:#fff}
+.btn.ghost{border:2px solid var(--olive);color:var(--olive-deep)}
+.hero figure{border-radius:20px;overflow:hidden;transform:rotate(1.5deg);box-shadow:0 24px 50px -20px rgba(66,77,34,.4)}
+.hero img{width:100%;height:400px;object-fit:cover;display:block}
+section{padding:52px 0}
+h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(28px,3.8vw,42px);color:var(--olive-deep);margin-bottom:8px;letter-spacing:-.01em}
+.sec-sub{color:#6a5f45;max-width:62ch;margin-bottom:26px}
+/* mezze builder */
+.builder{background:#fff;border:2px solid var(--olive);border-radius:20px;padding:30px}
+.builder-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.spread{background:var(--cream-deep);border-radius:12px;padding:14px 20px;font-weight:700;color:var(--olive-deep);font-size:15.5px}
+.spread b{color:var(--saffron-deep)}
+.mezze-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mezze{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--cream);cursor:pointer;text-align:left;font-family:Inter;transition:transform .15s ease,box-shadow .15s ease}
+.mezze:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(66,77,34,.35)}
+.mezze[aria-pressed="true"]{border-color:var(--saffron);background:#fff8ea;box-shadow:0 0 0 2px var(--saffron)}
+.mezze b{display:block;font-size:16px;color:var(--olive-deep)}
+.mezze span{font-size:13.5px;color:#6a5f45}
+.mezze .p{font-weight:700;color:var(--saffron-deep);font-size:15px;margin-top:6px;display:block}
+.builder-note{font-size:13.5px;color:#6a5f45;margin-top:16px}
+/* menu list */
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.cat h3{font-family:'Bricolage Grotesque',sans-serif;font-size:21px;color:var(--olive-deep);margin-bottom:12px;border-bottom:2px solid var(--saffron);padding-bottom:8px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.item:last-child{border:0}
+.item .p{font-weight:700;color:var(--saffron-deep);white-space:nowrap}
+.proof{background:var(--olive);color:var(--cream);border-radius:20px;padding:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:8px}
+.proof b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;color:#f2c063}
+.proof span{font-size:15px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.visit-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.visit-card h3{font-family:'Bricolage Grotesque',sans-serif;color:var(--olive-deep);margin-bottom:10px;font-size:20px}
+.visit-card p{font-size:15.5px}
+.visit-card a{color:var(--saffron-deep);font-weight:700}
+figure.wide{border-radius:18px;overflow:hidden;margin-top:26px}
+figure.wide img{width:100%;height:300px;object-fit:cover;display:block}
+footer{background:var(--olive-deep);color:#cfc39e;padding:30px 0;font-size:14px}
+footer a{color:#f2c063}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.mezze{transition:none}}
+@media(max-width:860px){.hero,.cats,.visit,.proof{grid-template-columns:1fr}.mezze-grid{grid-template-columns:1fr 1fr}.hero figure{transform:none}.hero img{height:300px}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><strong>Concept demo</strong> by Harbour &amp; Main for Eddy's Bistro. Photos are stock images, not the restaurant's own. Prices below are from the restaurant's site.</div>
+<header class="site"><div class="wrap">
+<div class="brand">Eddy's Bistro<small>Lebanese Cuisine</small></div>
+<a class="call" href="tel:+15192545656">519-254-5656</a>
+</div></header>
+
+<div class="wrap">
+<section class="hero">
+<div>
+<span class="eyebrow">Windsor's Lebanese kitchen</span>
+<h1>From the charcoal's patience to your table.</h1>
+<p class="lede">Shawarma carved to order, mezze made for sharing, and BBQ platters built for the whole table. Dine in, take out, or get it delivered.</p>
+<div class="hero-actions">
+<a class="btn solid" href="tel:+15192545656">Order or reserve</a>
+<a class="btn ghost" href="#menu">See the menu</a>
+</div>
+</div>
+<figure><img src="hero.jpg" alt="Grilled skewers over charcoal" width="1200" height="800"></figure>
+</section>
+
+<section id="builder">
+<h2>Build your mezze spread</h2>
+<p class="sec-sub">Tap the plates you would share. Bring the list when you call, or just come hungry.</p>
+<div class="builder reveal">
+<div class="builder-top">
+<div class="spread">Your spread: <b id="spreadCount">0</b> plates &middot; <span id="spreadList">nothing yet</span></div>
+<button class="btn ghost" id="clearBtn" type="button" style="padding:10px 20px;font-size:14px">Clear</button>
+</div>
+<div class="mezze-grid" id="mezzeGrid">
+<button class="mezze" aria-pressed="false" data-n="Baba Ghanouj"><b>Baba Ghanouj</b><span>Smoky eggplant, tahini, olive oil</span><span class="p">$11</span></button>
+<button class="mezze" aria-pressed="false" data-n="Hummus"><b>Hummus</b><span>Classic, lemon, warm pita</span><span class="p">$10</span></button>
+<button class="mezze" aria-pressed="false" data-n="Tabbouleh"><b>Tabbouleh</b><span>Parsley, bulgur, tomato</span><span class="p">$12</span></button>
+<button class="mezze" aria-pressed="false" data-n="Spinach Pie"><b>Spinach Pie</b><span>Flaky, lemony, gone in minutes</span><span class="p">$12</span></button>
+<button class="mezze" aria-pressed="false" data-n="Manakeesh"><b>Manakeesh</b><span>Za'atar flatbread from the oven</span><span class="p">$6</span></button>
+<button class="mezze" aria-pressed="false" data-n="Falafel"><b>Falafel</b><span>Crisp outside, green inside</span><span class="p">$11</span></button>
+</div>
+<p class="builder-note">Prices from eddysbistro.ca. Hummus and falafel prices shown are representative.</p>
+</div>
+</section>
+
+<section id="menu">
+<h2>The menu</h2>
+<p class="sec-sub">Real dishes and prices from the restaurant's site.</p>
+<div class="cats">
+<div class="cat reveal">
+<h3>Chef's specialities</h3>
+<div class="item"><span>Salmon</span><span class="p">$30</span></div>
+<div class="item"><span>BBQ Platter</span><span class="p">$80</span></div>
+<div class="item"><span>Shrimp</span><span class="p">$30</span></div>
+<div class="item"><span>Chicken Shawarma</span><span class="p">$20</span></div>
+</div>
+<div class="cat reveal">
+<h3>Wraps and starters</h3>
+<div class="item"><span>Chicken Shawarma Wrap</span><span class="p">$12</span></div>
+<div class="item"><span>Tabbouleh</span><span class="p">$12</span></div>
+<div class="item"><span>Spinach Pie</span><span class="p">$12</span></div>
+<div class="item"><span>Baba Ghanouj</span><span class="p">$11</span></div>
+<div class="item"><span>Manakeesh</span><span class="p">$6</span></div>
+</div>
+</div>
+<figure class="wide reveal"><img src="flatbread.jpg" alt="Flatbread in a hot oven" loading="lazy" width="1200" height="600"></figure>
+</section>
+
+<section>
+<div class="proof reveal">
+<div><b>420</b><span>Tecumseh Road East, Windsor. Dine in, takeout and delivery</span></div>
+<div><b>7</b><span>Days a week: Sun to Thu 11 to 8, Fri and Sat 11 to 9</span></div>
+<div><b>1</b><span>Call for reservations: 519-254-5656</span></div>
+</div>
+<div class="visit">
+<div class="visit-card reveal">
+<h3>Request a reservation</h3>
+<p>Call <a href="tel:+15192545656">519-254-5656</a> during business hours. Online requests are confirmed by phone within 24 hours.</p>
+</div>
+<div class="visit-card reveal">
+<h3>Find Eddy's</h3>
+<p>420 Tecumseh Rd E, Windsor ON N8X 2R6<br>info@eddysrestaurants.ca<br>Real site: <a href="https://eddysbistro.ca">eddysbistro.ca</a></p>
+</div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<p>Concept demo prepared by Harbour &amp; Main. Menu prices from eddysbistro.ca. Photos are stock images. Real site: <a href="https://eddysbistro.ca">eddysbistro.ca</a></p>
+</div></footer>
+
+<script>
+var chosen=[];
+var grid=document.getElementById('mezzeGrid');
+function render(){
+document.getElementById('spreadCount').textContent=chosen.length;
+document.getElementById('spreadList').textContent=chosen.length?chosen.join(', '):'nothing yet';
+}
+grid.addEventListener('click',function(e){
+var b=e.target.closest('.mezze');if(!b)return;
+var n=b.dataset.n;var i=chosen.indexOf(n);
+if(i>-1){chosen.splice(i,1);b.setAttribute('aria-pressed','false')}
+else{chosen.push(n);b.setAttribute('aria-pressed','true')}
+render();
+});
+document.getElementById('clearBtn').addEventListener('click',function(){
+chosen=[];grid.querySelectorAll('.mezze').forEach(function(b){b.setAttribute('aria-pressed','false')});render();
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harbour House Waterfront Eatery | Windsor, Ontario</title>
+<meta name="description" content="Harbour House Waterfront Eatery, 9550 Riverside Dr E, Windsor. Seafood on the Detroit River at Lakeview Marina. Call 519-944-0982.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10222e;--navy-deep:#0a1822;--sand:#f3ead7;--sand-deep:#e9dcc0;--seaglass:#2f8f96;--ink:#22303a;--line:#d5c8ab}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Karla,system-ui,sans-serif;background:var(--sand);color:var(--ink);line-height:1.7;font-size:17px}
+.demo-bar{background:var(--navy-deep);color:var(--sand);text-align:center;font-size:13px;padding:9px 16px}
+.demo-bar strong{color:#8fd0d6}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header.site{position:sticky;top:0;z-index:50;background:rgba(243,234,215,.96);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
+.brand{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:22px;color:var(--navy)}
+.brand small{display:block;font-family:Karla;font-weight:700;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--seaglass)}
+.call{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:10px 24px;border-radius:999px;font-size:15px}
+.call:hover{background:var(--seaglass)}
+.hero{position:relative;border-radius:22px;overflow:hidden;margin-top:26px;min-height:520px;display:flex;align-items:flex-end}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,24,34,.88) 8%,rgba(10,24,34,.25) 55%,rgba(10,24,34,.05))}
+.hero .copy{position:relative;color:#fff;padding:44px 40px;max-width:640px}
+.hero .kicker{font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#8fd0d6}
+h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(42px,6vw,72px);line-height:1.02;margin:12px 0 14px}
+.lede{font-size:18px;color:#e9e2d2;max-width:46ch;margin-bottom:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:999px;font-size:16px}
+.btn.solid{background:var(--seaglass);color:#062a2e}
+.btn.line{border:2px solid #fff;color:#fff}
+/* right now strip */
+.now{margin:34px 0 0;background:var(--navy);color:var(--sand);border-radius:16px;padding:24px 28px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.now .dot{width:12px;height:12px;border-radius:50%;background:#8fd0d6;box-shadow:0 0 0 6px rgba(143,208,214,.2);flex:none}
+.now b{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700}
+.now p{font-size:15px;color:#cfc8b4;flex:1;min-width:220px}
+section{padding:56px 0}
+h2{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(30px,4vw,44px);color:var(--navy);margin-bottom:6px}
+.rule{width:64px;height:3px;background:var(--seaglass);margin:14px 0 22px}
+.sec-sub{max-width:64ch;color:#4c5a64;margin-bottom:26px}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dish-card{background:#fffdf6;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.dish-card img{width:100%;height:190px;object-fit:cover;display:block}
+.dish-card .pad{padding:18px 20px}
+.dish-card h3{font-family:'Cormorant Garamond',serif;font-size:21px;color:var(--navy)}
+.dish-card p{font-size:15px;color:#4c5a64}
+.dish-card .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--seaglass);margin-bottom:8px}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.hours-card{background:#fffdf6;border:1px solid var(--line);border-radius:14px;padding:24px}
+.hours-card h3{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--navy);margin-bottom:10px}
+.hours-card ul{list-style:none;font-size:15px}
+.hours-card li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.hours-card li:last-child{border:0}
+.hours-card .hl{color:var(--seaglass);font-weight:700}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px}
+.proof div{border-top:2px solid var(--seaglass);padding-top:12px}
+.proof b{display:block;font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--navy)}
+.proof span{font-size:14.5px;color:#4c5a64}
+.visit{background:var(--navy);color:var(--sand);border-radius:20px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.visit h2{color:#fff}
+.visit p{font-size:16px;color:#cfc8b4}
+.visit a{color:#8fd0d6;font-weight:700}
+footer{background:var(--navy-deep);color:#9aa79f;padding:30px 0;font-size:14px}
+footer a{color:#8fd0d6}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.dishes,.hours-grid,.proof,.visit{grid-template-columns:1fr 1fr}.hero{min-height:440px}}
+@media(max-width:620px){.dishes,.hours-grid,.proof,.visit{grid-template-columns:1fr}.hero .copy{padding:30px 24px}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><strong>Concept demo</strong> by Harbour &amp; Main for Harbour House Waterfront Eatery. Photos are stock images, not the restaurant's own. Menu items shown are representative.</div>
+<header class="site"><div class="wrap">
+<div class="brand">Harbour House<small>Waterfront Eatery</small></div>
+<a class="call" href="tel:+15199440982">519-944-0982</a>
+</div></header>
+
+<div class="wrap">
+<div class="hero">
+<img src="hero.jpg" alt="Sunset over the water" width="1600" height="900">
+<div class="shade"></div>
+<div class="copy">
+<span class="kicker">Lakeview Marina, Detroit River</span>
+<h1>Dinner with the river as your backdrop.</h1>
+<p class="lede">Seafood, steaks and late-night cocktails on the water at Lakeview Marina, across from Peche Island. Patio in the sun, fireplace when it cools down.</p>
+<div class="hero-actions">
+<a class="btn solid" href="tel:+15199440982">Reserve a table</a>
+<a class="btn line" href="#visit">Hours and directions</a>
+</div>
+</div>
+</div>
+
+<div class="now reveal" id="nowStrip">
+<span class="dot"></span>
+<div><b id="nowTitle">Right now at the House</b><p id="nowText">Checking the clock...</p></div>
+</div>
+
+<section id="menu">
+<h2>From the kitchen</h2>
+<div class="rule"></div>
+<p class="sec-sub">A few of the plates the dining room is known for. Representative menu; the full board is at the restaurant.</p>
+<div class="dishes">
+<div class="dish-card reveal"><img src="seafood.jpg" alt="Seafood plate" loading="lazy" width="800" height="500"><div class="pad"><span class="tag">Guest favourite</span><h3>Bang Bang Shrimp Tacos</h3><p>Crispy shrimp, sweet heat, cool slaw. The plate regulars order twice.</p></div></div>
+<div class="dish-card reveal"><div class="pad"><span class="tag">From the grill</span><h3>HH Double Smashburger</h3><p>Two smashed patties, melted cheese, house sauce, toasted bun.</p></div></div>
+<div class="dish-card reveal"><div class="pad"><span class="tag">Comfort</span><h3>Fish and Chips</h3><p>Beer-battered, tartar on the side, built for the patio.</p></div></div>
+<div class="dish-card reveal"><div class="pad"><span class="tag">To start</span><h3>Crab Cakes</h3><p>Pan-seared, lemon remoulade.</p></div></div>
+<div class="dish-card reveal"><div class="pad"><span class="tag">Classic</span><h3>Lobster Roll</h3><p>Chilled lobster, buttered roll, old-school and proud of it.</p></div></div>
+<div class="dish-card reveal"><div class="pad"><span class="tag">Bowl</span><h3>Lobster Bisque</h3><p>Rich, smooth, made for the indoor fireplace nights.</p></div></div>
+</div>
+</section>
+
+<section>
+<h2>Hours worth planning around</h2>
+<div class="rule"></div>
+<div class="hours-grid">
+<div class="hours-card reveal"><h3>Dining room</h3><ul>
+<li>Mon to Thu: <span class="hl">11 am to midnight</span></li>
+<li>Fri to Sat: <span class="hl">11 am to 1 am</span></li>
+<li>Sunday: <span class="hl">11 am to 9 pm</span></li>
+</ul></div>
+<div class="hours-card reveal"><h3>Happy hour, twice daily</h3><ul>
+<li>Every day: <span class="hl">2 pm to 5 pm</span></li>
+<li>Late night: <span class="hl">9 pm to close</span> (not Sunday)</li>
+<li>Sunday brunch: <span class="hl">3rd Sunday, 9 am to 3 pm</span></li>
+</ul></div>
+<div class="hours-card reveal"><h3>On the water</h3><ul>
+<li>Boat docks at Lakeview Marina</li>
+<li>Boat-side service: call <a href="tel:+15199440982">519-944-0982</a></li>
+<li>4000 sq ft waterfront patio</li>
+</ul></div>
+</div>
+<div class="proof">
+<div><b>400+</b><span>Seats across patio, dining room and bar areas for events from 20 to 400 guests</span></div>
+<div><b>5</b><span>Boat docks reserved in front of the patio</span></div>
+<div><b>2021</b><span>Welcoming guests at Lakeview Marina since March 2021</span></div>
+<div><b>2x</b><span>Happy hour every day: afternoons and late nights</span></div>
+</div>
+</section>
+
+<section id="visit">
+<div class="visit reveal">
+<div>
+<h2>Find the water</h2>
+<div class="rule"></div>
+<p>9550 Riverside Drive East<br>Windsor, Ontario N8P 1A1<br><a href="tel:+15199440982">519-944-0982</a><br>Free parking across the street.</p>
+</div>
+<div>
+<h2>Big nights</h2>
+<div class="rule"></div>
+<p>Groups of 25 or more and private events: <a href="mailto:events@harbourhousewindsor.com">events@harbourhousewindsor.com</a>. Party rooms for 20, 40, 60 and up to 400.</p>
+</div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<p>Concept demo prepared by Harbour &amp; Main. Business facts from harbourhousewindsor.com and OpenTable. Photos are stock images. Real site: <a href="https://harbourhousewindsor.com">harbourhousewindsor.com</a></p>
+</div></footer>
+
+<script>
+(function(){
+var now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,t="",x="";
+function thirdSunday(){var dt=new Date(now.getFullYear(),now.getMonth(),1);var c=0;while(dt.getMonth()===now.getMonth()){if(dt.getDay()===0){c++;if(c===3)return dt.getDate()}dt.setDate(dt.getDate()+1)}return -1}
+if(d===0&&now.getDate()===thirdSunday()&&h>=9&&h<15){t="Sunday brunch is on";x="Third Sunday of the month, brunch runs 9 am to 3 pm. After that, dinner until 9 pm."}
+else if(h>=14&&h<17){t="Happy hour is on";x="Every single day, 2 pm to 5 pm. This is the hour the patio was built for."}
+else if(h>=21&&d!==0){t="Late-night happy hour";x="From 9 pm to close, every night but Sunday. The bar stays lively."}
+else if(h>=11&&h<22){t="The kitchen is open";x="Lunch and dinner service, with the river doing the decorating."}
+else{t="See you tomorrow";x="Doors open at 11 am. Happy hour starts at 2 pm sharp."}
+document.getElementById('nowTitle').textContent=t;
+document.getElementById('nowText').textContent=x;
+})();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

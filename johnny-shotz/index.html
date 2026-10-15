@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Johnny Shotz | Sports Bar, Tecumseh Ontario</title>
+<meta name="description" content="Johnny Shotz, 13037 Tecumseh Rd E, Tecumseh. Sports bar with 37+ TVs, 7+ pool tables, craft beer and live music. Call 519-735-7005.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0d0d0d;--black-soft:#171512;--amber:#ffb000;--amber-soft:#ffcf5e;--paper:#f5f2ea;--muted:#a89e88;--line:#2c2822}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:var(--black);color:var(--paper);line-height:1.65;font-size:17px}
+.demo-bar{background:#000;color:var(--paper);text-align:center;font-size:13px;padding:9px 16px;border-bottom:1px solid var(--line)}
+.demo-bar strong{color:var(--amber)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header.site{position:sticky;top:0;z-index:50;background:var(--black);border-bottom:3px solid var(--amber)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
+.brand{font-family:Anton,sans-serif;font-size:24px;letter-spacing:.04em;color:#fff}
+.brand small{display:block;font-family:Inter;font-weight:800;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--amber)}
+.call{display:inline-block;background:var(--amber);color:#1a1206;text-decoration:none;font-weight:800;font-size:14.5px;padding:11px 24px;border-radius:6px}
+.call:hover{background:var(--amber-soft)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:64px 0 54px}
+.tick{display:inline-block;background:var(--amber);color:#1a1206;font-weight:800;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;padding:8px 16px;border-radius:6px;margin-bottom:20px}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(46px,7vw,84px);line-height:.96;letter-spacing:.01em;color:#fff;margin-bottom:18px;text-transform:uppercase}
+h1 span{color:var(--amber)}
+.lede{color:var(--muted);font-size:18px;max-width:44ch;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:800;font-size:15.5px;padding:14px 28px;border-radius:6px}
+.btn.amber{background:var(--amber);color:#1a1206}
+.btn.line{border:2px solid var(--amber);color:var(--amber)}
+.hero figure{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.hero img{width:100%;height:420px;object-fit:cover;display:block}
+section{padding:54px 0}
+h2{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(32px,4.6vw,52px);text-transform:uppercase;letter-spacing:.02em;color:#fff;margin-bottom:8px}
+.sec-sub{color:var(--muted);max-width:62ch;margin-bottom:26px}
+/* tabs */
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:22px}
+.tab{background:var(--black-soft);border:1px solid var(--line);color:var(--muted);font-family:Inter;font-weight:800;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;padding:16px 10px;border-radius:8px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--amber);border-color:var(--amber);color:#1a1206}
+.panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;background:var(--black-soft);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.panel figure img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.panel .copy{padding:34px 34px 34px 4px}
+.panel h3{font-family:Anton,sans-serif;font-weight:400;font-size:28px;text-transform:uppercase;color:var(--amber);margin-bottom:12px;letter-spacing:.02em}
+.panel p{font-size:16px;color:#d8d0bc}
+.panel ul{margin:14px 0 0 20px;font-size:15.5px;color:#d8d0bc}
+/* scoreboard proof */
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:var(--black-soft);border:1px solid var(--line);border-radius:10px;padding:26px 22px;text-align:center}
+.stat b{display:block;font-family:Anton,sans-serif;font-size:44px;color:var(--amber);letter-spacing:.02em}
+.stat span{font-size:13.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:24px}
+.visit-card{background:var(--black-soft);border:1px solid var(--line);border-radius:10px;padding:28px}
+.visit-card h3{font-family:Anton,sans-serif;font-weight:400;font-size:22px;text-transform:uppercase;color:var(--amber);margin-bottom:10px}
+.visit-card p{font-size:15.5px;color:#d8d0bc}
+.visit-card a{color:var(--amber);font-weight:700}
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:13.5px;color:var(--muted)}
+footer a{color:var(--amber)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.hero,.panel,.visit{grid-template-columns:1fr}.tabs{grid-template-columns:1fr 1fr}.board{grid-template-columns:1fr 1fr}.hero img{height:280px}.panel .copy{padding:4px 26px 28px}}
+</style>
+</head>
+<body>
+<div class="demo-bar"><strong>Concept demo</strong> by Harbour &amp; Main for Johnny Shotz. Photos are stock images, not the bar's own.</div>
+<header class="site"><div class="wrap">
+<div class="brand">Johnny Shotz<small>Tecumseh, Ontario</small></div>
+<a class="call" href="tel:+15197357005">519-735-7005</a>
+</div></header>
+
+<div class="wrap">
+<section class="hero">
+<div>
+<span class="tick">Nothing hits the spot like Shotz</span>
+<h1>37 TVs. 7 pool tables. <span>Zero quiet nights.</span></h1>
+<p class="lede">Tecumseh's sports bar for billiards leagues, every game that matters, Tecumseh's biggest craft beer lineup, and live bands every weekend.</p>
+<div class="hero-actions">
+<a class="btn amber" href="tel:+15197357005">Call Shotz</a>
+<a class="btn line" href="#tonight">Tonight at Shotz</a>
+</div>
+</div>
+<figure><img src="hero.jpg" alt="Back bar lined with bottles" width="1200" height="850"></figure>
+</section>
+
+<section id="tonight">
+<h2>Tonight at Shotz</h2>
+<p class="sec-sub">Four ways to spend the night. Pick your lane.</p>
+<div class="tabs" role="tablist" aria-label="Nights at Shotz">
+<button class="tab" role="tab" aria-selected="true" data-t="pool">Billiards</button>
+<button class="tab" role="tab" aria-selected="false" data-t="sports">Sports</button>
+<button class="tab" role="tab" aria-selected="false" data-t="beer">Craft beer</button>
+<button class="tab" role="tab" aria-selected="false" data-t="live">Live</button>
+</div>
+<div class="panel reveal">
+<figure><img id="pImg" src="beer.jpg" alt="Beers raised at the bar" width="1200" height="800"></figure>
+<div class="copy">
+<h3 id="pTitle">Billiards</h3>
+<p id="pText">Over 7 pool tables for your billiards pleasure. Leagues and tournaments run through the year.</p>
+<ul id="pList"><li>Leagues and tournaments</li><li>Contact the bar to join a league</li><li>shotzbooks@yahoo.ca</li></ul>
+</div>
+</div>
+</section>
+
+<section>
+<div class="board">
+<div class="stat reveal"><b>37+</b><span>Hi-def TVs</span></div>
+<div class="stat reveal"><b>7+</b><span>Pool tables</span></div>
+<div class="stat reveal"><b>No.1</b><span>Live entertainment in Tecumseh</span></div>
+<div class="stat reveal"><b>3</b><span>Local breweries on tap: FRANK, Walkerville, Craftheads</span></div>
+</div>
+<div class="visit">
+<div class="visit-card reveal">
+<h3>Find Shotz</h3>
+<p>13037 Tecumseh Road East<br>Tecumseh, Ontario N8N 3T4<br><a href="tel:+15197357005">519-735-7005</a><br>shotzbooks@yahoo.ca</p>
+</div>
+<div class="visit-card reveal">
+<h3>Weekends</h3>
+<p>Live bands every weekend, or catch house DJ Owens on the decks. Real site: <a href="https://johnnyshotz.com">johnnyshotz.com</a></p>
+</div>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<p>Concept demo prepared by Harbour &amp; Main. Business facts from johnnyshotz.com. Photos are stock images. Real site: <a href="https://johnnyshotz.com">johnnyshotz.com</a></p>
+</div></footer>
+
+<script>
+var d={
+pool:{img:"beer.jpg",alt:"Beers raised at the bar",t:"Billiards",x:"Over 7 pool tables for your billiards pleasure. Leagues and tournaments run through the year.",l:["Leagues and tournaments","Contact the bar to join a league","shotzbooks@yahoo.ca"]},
+sports:{img:"hero.jpg",alt:"The bar on game night",t:"Sports",x:"We gotz all the games: football, hockey, basketball and much more, across more than 37 hi-def TVs.",l:["Football, hockey, basketball and more","Every big game, big screens","Bring your crew"]},
+beer:{img:"beer.jpg",alt:"Craft beers at the bar",t:"Craft beer",x:"Tecumseh's largest selection of craft beers, with local names on tap.",l:["FRANK Brewing","Walkerville Brewery","Craftheads Brewing"]} ,
+live:{img:"hero.jpg",alt:"Live band on the Shotz stage",t:"Live",x:"Tecumseh's number one spot for live entertainment: bands every weekend, or house DJ Owens.",l:["Live bands every weekend","House DJ Owens","Book the room: 519-735-7005"]}};
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
+document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected','false')});
+t.setAttribute('aria-selected','true');
+var v=d[t.dataset.t];var img=document.getElementById('pImg');img.src=v.img;img.alt=v.alt;
+document.getElementById('pTitle').textContent=v.t;
+document.getElementById('pText').textContent=v.x;
+document.getElementById('pList').innerHTML=v.l.map(function(i){return '<li>'+i+'</li>'}).join('');
+});});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
