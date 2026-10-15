@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roast 'N Toast Family Diner | Windsor, ON</title>
+<meta name="description" content="Roast 'N Toast Family Diner, 2005 Ottawa St, Windsor ON. Home-style breakfasts and dinners for the whole family. Call (519) 258-2302.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fbf5ea;
+    --cream-deep:#f4e8d3;
+    --coffee:#4a2f23;
+    --coffee-soft:#6b4a38;
+    --amber:#e09a3c;
+    --amber-soft:#f3c57c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Source Sans',system-ui,sans-serif;
+    background:var(--cream);
+    color:var(--coffee);
+    line-height:1.65;
+  }
+  h1,h2,h3{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.15}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 1.5rem}
+  a{color:var(--amber)}
+  a:hover{color:var(--coffee)}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(251,245,234,.94);backdrop-filter:blur(6px);border-bottom:1px solid #e6d5b8}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.5rem;max-width:1100px;margin:0 auto;gap:1rem;flex-wrap:wrap}
+  .logo{font-family:'DM Serif Display',serif;font-size:1.7rem;color:var(--coffee);text-decoration:none}
+  .logo em{font-style:normal;color:var(--amber)}
+  .nav nav a{margin-left:1.4rem;text-decoration:none;color:var(--coffee);font-weight:600;font-size:.95rem}
+  .nav nav a:hover{color:var(--amber)}
+  .btn{display:inline-block;background:var(--coffee);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:.7rem 1.6rem;border-radius:999px;transition:background .15s ease, transform .15s ease}
+  .btn:hover{background:var(--amber);color:var(--coffee);transform:translateY(-1px)}
+  .btn.amber{background:var(--amber);color:var(--coffee)}
+  .btn.amber:hover{background:var(--coffee);color:#fff}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#f7ecd6 0%,#f6e3c4 55%,var(--cream) 100%)}
+  .hero::before{
+    content:"";position:absolute;top:-35%;left:50%;transform:translateX(-50%);
+    width:130%;height:80%;border-radius:50%;
+    background:radial-gradient(closest-side, rgba(224,154,60,.55), rgba(224,154,60,0) 72%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;max-width:1100px;margin:0 auto;padding:4.5rem 1.5rem 4rem}
+  .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.28em;color:var(--coffee-soft);text-transform:uppercase;margin-bottom:1.1rem}
+  .hero h1{font-size:clamp(2.6rem,5.5vw,4.2rem);color:var(--coffee)}
+  .hero h1 .amber{color:var(--amber)}
+  .hero p.lede{font-size:1.1rem;color:var(--coffee-soft);margin:1.1rem 0 1.8rem;max-width:29rem}
+  .hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+  .hero-photo{position:relative}
+  .hero-photo img{width:100%;height:auto;border-radius:1.4rem;box-shadow:0 30px 60px -20px rgba(74,47,35,.45);display:block}
+  .badge{position:absolute;top:-1.1rem;right:1.4rem;background:var(--amber);color:var(--coffee);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;padding:.7rem 1.2rem;border-radius:999px;box-shadow:0 10px 24px -8px rgba(224,154,60,.8);border:3px solid var(--cream)}
+
+  /* wave divider */
+  .divider{display:block;width:100%;height:60px;background:var(--cream)}
+
+  /* menu */
+  .menu{padding:3.5rem 0 4.5rem}
+  .section-head{text-align:center;max-width:38rem;margin:0 auto 2.8rem}
+  .section-head h2{font-size:clamp(2rem,4vw,2.9rem)}
+  .section-head p{color:var(--coffee-soft);margin-top:.6rem}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.75rem}
+  .card{background:#fff;border:1px solid #ead9ba;border-radius:1.2rem;overflow:hidden;box-shadow:0 18px 40px -22px rgba(74,47,35,.35);opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease,box-shadow .2s ease;display:flex;flex-direction:column}
+  .card.visible{opacity:1;transform:none}
+  .card:hover{box-shadow:0 26px 50px -22px rgba(74,47,35,.45)}
+  .card img{width:100%;height:180px;object-fit:cover}
+  .card .body{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;flex:1}
+  .card h3{font-size:1.5rem;margin-bottom:.4rem}
+  .card p{color:var(--coffee-soft);font-size:.96rem;flex:1}
+  .price-row{display:flex;justify-content:space-between;align-items:baseline;margin-top:1.1rem}
+  .price{font-family:'DM Serif Display',serif;font-size:1.6rem;color:var(--coffee)}
+  .price small{font-family:'Source Sans',sans-serif;font-size:.78rem;color:var(--coffee-soft)}
+  .label{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+  .card.text-card{background:linear-gradient(160deg,var(--coffee),#5d3d2c);color:var(--cream);border:none}
+  .card.text-card h3{color:var(--amber-soft)}
+  .card.text-card p{color:#e8d9c4}
+  .card.text-card .price{color:#fff}
+  .card.text-card .price small{color:#d8c5a8}
+  .sample-note{text-align:center;margin-top:2rem;font-size:.88rem;font-style:italic;color:var(--coffee-soft)}
+
+  /* visit */
+  .visit{background:var(--coffee);color:#f4e8d3;padding:4rem 0}
+  .visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2.5rem;max-width:1100px;margin:0 auto;padding:0 1.5rem}
+  .visit h2{font-size:2rem;color:var(--amber);margin-bottom:.8rem}
+  .visit address{font-style:normal;line-height:1.9}
+  .visit a{color:var(--amber-soft);text-decoration:none;font-weight:700}
+  .visit a:hover{text-decoration:underline}
+  .call-box{background:rgba(224,154,60,.14);border:1px solid rgba(224,154,60,.5);border-radius:1rem;padding:1.5rem}
+  .call-box .big{font-family:'DM Serif Display',serif;font-size:1.8rem;display:block;margin:.4rem 0 .8rem}
+
+  footer{background:#3a241a;color:#bfa68a;font-size:.85rem;padding:1.6rem 1.5rem;text-align:center}
+  footer p{max-width:1100px;margin:0 auto .4rem}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.visible{opacity:1;transform:none}
+
+  @media (max-width:800px){
+    .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding:3rem 1.5rem}
+    .hero{text-align:center}
+    .hero p.lede{margin-left:auto;margin-right:auto}
+    .hero-cta{justify-content:center}
+    .nav nav{width:100%}
+    .nav nav a{margin:0 1rem 0 0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .card,.reveal{opacity:1;transform:none;transition:none}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#">Roast <em>'N</em> Toast</a>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <a class="btn" href="tel:+15192582302">Call Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <p class="eyebrow">Family Diner, Windsor ON</p>
+        <h1>Start the day <span class="amber">the warm way</span></h1>
+        <p class="lede">Roast 'N Toast is the family diner on Ottawa Street where the coffee is hot, the plates are full, and everyone gets a seat. Breakfast skillets, roast dinners, and milkshakes worth crossing town for.</p>
+        <div class="hero-cta">
+          <a class="btn amber" href="tel:+15192582302">Call (519) 258-2302</a>
+          <a class="btn" href="#menu">Browse the Menu</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <span class="badge">Open for Breakfast</span>
+        <img src="hero.webp" alt="Hot cup of coffee on a diner table in warm morning light">
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">From Our Kitchen</p>
+        <h2>House Favourites</h2>
+        <p>Sample menu. Call ahead to hear today's specials and fresh-baked options.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="food1.jpg" alt="Morning skillet with eggs, cheese, potatoes, and toast">
+          <div class="body">
+            <span class="label">Breakfast</span>
+            <h3>Morning Skillet</h3>
+            <p>Eggs, melted cheese, and home-style potatoes served sizzling with buttered toast.</p>
+            <div class="price-row"><span class="price">$11.25 <small>*</small></span><span>Sample price</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="food2.jpg" alt="Golden chicken pot pie with a slice served">
+          <div class="body">
+            <span class="label">Dinner</span>
+            <h3>Chicken Pot Pie</h3>
+            <p>Flaky golden crust over tender chicken and vegetables in a rich, savoury filling.</p>
+            <div class="price-row"><span class="price">$13.75 <small>*</small></span><span>Sample price</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="food3.jpg" alt="Strawberry milkshake with whipped cream in a diner glass">
+          <div class="body">
+            <span class="label">Dessert</span>
+            <h3>Milkshakes</h3>
+            <p>Thick, cold, and old-fashioned. Strawberry, vanilla, or chocolate, crowned with whipped cream.</p>
+            <div class="price-row"><span class="price">$5.95 <small>*</small></span><span>Sample price</span></div>
+          </div>
+        </article>
+        <article class="card text-card">
+          <div class="body">
+            <span class="label" style="color:var(--amber-soft)">Sunday Style</span>
+            <h3>Roast Beef Dinner</h3>
+            <p>Slow-roasted beef with gravy, mashed potatoes, and vegetables. The plate that brings the whole family to the table.</p>
+            <div class="price-row"><span class="price">$15.95 <small>*</small></span><span>Sample price</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="sample-note">Sample menu shown for this concept demo. Actual menu and prices may differ.</p>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="visit-grid">
+      <div class="reveal">
+        <h2>Find Us</h2>
+        <address>
+          Roast 'N Toast Family Diner<br>
+          2005 Ottawa St<br>
+          Windsor, ON<br>
+          <a href="tel:+15192582302">(519) 258-2302</a>
+        </address>
+      </div>
+      <div class="reveal">
+        <h2>Hours</h2>
+        <p>Hours vary, so please call ahead to plan your visit.</p>
+      </div>
+      <div class="call-box reveal">
+        <h2>Come Hungry</h2>
+        <a class="big" href="tel:+15192582302">(519) 258-2302</a>
+        <p style="color:#e8d9c4">Call for hours, specials, and family-size portions.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Roast 'N Toast Family Diner, 2005 Ottawa St, Windsor, ON &nbsp;|&nbsp; <a href="tel:+15192582302">(519) 258-2302</a></p>
+  <p>Concept demo by Harbour &amp; Main. Photos are placeholders.</p>
+</footer>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('.card, .reveal');
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(el){el.classList.add('visible')});
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12});
+  els.forEach(function(el){io.observe(el)});
+})();
+</script>
+
+</body>
+</html>

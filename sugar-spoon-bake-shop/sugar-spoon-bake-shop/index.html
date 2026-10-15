@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sugar Spoon Bake Shop | Windsor, ON</title>
+<meta name="description" content="Sugar Spoon Bake Shop, 3131 Forest Glade Dr, Windsor ON. Small-batch bakery: butter tarts, cupcakes, sourdough, custom cakes. Call (519) 956-8484.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fff8f1;
+    --pink:#f4a7b9;
+    --pink-deep:#e87f9a;
+    --pink-soft:#fbd7e0;
+    --choc:#4a3226;
+    --choc-soft:#6d4f3d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Quicksand",system-ui,sans-serif;
+    background:var(--cream);color:var(--choc);line-height:1.7;
+  }
+  .wrap{max-width:1060px;margin:0 auto;padding:0 1.25rem}
+
+  header.top{
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;
+    padding:1.1rem 0;
+  }
+  .brand{font-family:"Fredoka",sans-serif;font-weight:700;font-size:1.7rem;color:var(--choc);display:flex;align-items:center;gap:.6rem}
+  .brand .spoon{
+    width:2.6rem;height:2.6rem;border-radius:50%;background:var(--pink);display:grid;place-items:center;
+    font-size:1.4rem;border:2.5px solid var(--choc);box-shadow:2.5px 2.5px 0 var(--choc);
+  }
+  .call-btn{
+    display:inline-block;background:var(--pink);color:var(--choc);font-family:"Fredoka",sans-serif;font-weight:600;
+    text-decoration:none;padding:.7rem 1.5rem;border-radius:999px;border:2.5px solid var(--choc);
+    box-shadow:3px 3px 0 var(--choc);transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .call-btn:hover{transform:translate(-1px,-1px) rotate(-1deg);box-shadow:5px 5px 0 var(--choc)}
+  .call-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--choc)}
+
+  .hero{position:relative;overflow:hidden;padding:3rem 0 3.5rem}
+  .sprinkles{position:absolute;inset:0;pointer-events:none;opacity:.5;aria-hidden:true}
+  .hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative}
+  .eyebrow{
+    display:inline-block;background:var(--pink-soft);color:var(--choc);font-weight:700;font-size:.8rem;
+    letter-spacing:.22em;text-transform:uppercase;padding:.4rem 1.1rem;border-radius:999px;margin-bottom:1.2rem;
+  }
+  h1{font-family:"Fredoka",sans-serif;font-weight:700;font-size:clamp(2.6rem,6.5vw,4.2rem);line-height:1.08;color:var(--choc)}
+  h1 .wavy{color:var(--pink-deep);text-decoration:underline wavy var(--pink) 4px;text-underline-offset:.14em}
+  .lede{font-size:1.12rem;margin:1.1rem 0 1.6rem;max-width:36ch;color:var(--choc-soft);font-weight:500}
+  .hero-photo{position:relative}
+  .hero-photo img{
+    width:100%;height:340px;object-fit:cover;border-radius:50% 50% 46% 54% / 8% 8% 92% 92%;
+    border:4px solid var(--choc);background:var(--pink-soft);display:block;
+  }
+  .hero-photo .badge{
+    position:absolute;bottom:-.6rem;right:8%;background:#fff;border:2.5px solid var(--choc);border-radius:999px;
+    padding:.5rem 1.2rem;font-family:"Fredoka",sans-serif;font-weight:600;font-size:.95rem;
+    box-shadow:3px 3px 0 var(--pink);transform:rotate(3deg);
+  }
+
+  section{padding:3rem 0}
+  h2{font-family:"Fredoka",sans-serif;font-weight:700;font-size:clamp(1.9rem,4.5vw,2.7rem);color:var(--choc);text-align:center;margin-bottom:.4rem}
+  .sec-sub{text-align:center;color:var(--choc-soft);max-width:54ch;margin:0 auto 2rem;font-weight:500}
+
+  /* CSS-only carousel */
+  .carousel{max-width:640px;margin:0 auto;position:relative}
+  .carousel input[type=radio]{position:absolute;opacity:0;pointer-events:none}
+  .slides{position:relative;height:400px;overflow:hidden;border-radius:28px;border:4px solid var(--choc);background:var(--pink-soft);box-shadow:8px 8px 0 var(--pink)}
+  .slide{
+    position:absolute;inset:0;opacity:0;transform:scale(.96);transition:opacity .45s ease, transform .45s ease;
+    display:grid;grid-template-columns:1fr 1fr;
+  }
+  .slide img{width:100%;height:100%;object-fit:cover;display:block;background:var(--pink-soft)}
+  .slide .cap{background:#fff;display:flex;flex-direction:column;justify-content:center;padding:2rem 1.8rem;gap:.6rem}
+  .slide .cap h3{font-family:"Fredoka",sans-serif;font-size:1.7rem;font-weight:600}
+  .slide .cap p{color:var(--choc-soft);font-weight:500;font-size:1rem}
+  .slide .tag{align-self:flex-start;background:var(--pink);border:2px solid var(--choc);border-radius:999px;padding:.2rem .9rem;font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+  #t1:checked ~ .slides .s1, #t2:checked ~ .slides .s2, #t3:checked ~ .slides .s3{opacity:1;transform:scale(1);z-index:1}
+  .dots{display:flex;justify-content:center;gap:.8rem;margin-top:1.3rem}
+  .dots label{
+    width:1.1rem;height:1.1rem;border-radius:50%;background:#fff;border:2.5px solid var(--choc);cursor:pointer;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .dots label:hover{transform:scale(1.25)}
+  #t1:checked ~ .dots label[for=t1], #t2:checked ~ .dots label[for=t2], #t3:checked ~ .dots label[for=t3]{background:var(--pink-deep)}
+
+  /* Menu */
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+  .treat{
+    background:#fff;border:3px solid var(--choc);border-radius:22px;padding:1.4rem 1.3rem;text-align:center;
+    box-shadow:4px 4px 0 var(--pink-soft);transition:transform .15s ease;
+  }
+  .treat:hover{transform:translateY(-4px) rotate(-.6deg)}
+  .treat .emoji{font-size:2.4rem;display:block;margin-bottom:.5rem}
+  .treat h3{font-family:"Fredoka",sans-serif;font-size:1.35rem;font-weight:600;margin-bottom:.35rem}
+  .treat p{font-size:.93rem;color:var(--choc-soft);font-weight:500}
+  .price{display:inline-block;margin-top:.8rem;font-family:"Fredoka",sans-serif;font-weight:600;background:var(--pink-soft);border:2px solid var(--choc);padding:.2rem .9rem;border-radius:999px}
+  .sample-note{text-align:center;margin-top:1.2rem;font-size:.9rem;font-style:italic;color:var(--choc-soft)}
+
+  /* Visit */
+  .visit-card{
+    background:#fff;border:3px solid var(--choc);border-radius:26px;padding:2.2rem;
+    box-shadow:8px 8px 0 var(--pink);display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  }
+  .visit-card ul{list-style:none;display:grid;gap:1rem}
+  .visit-card li{display:flex;gap:.9rem;align-items:flex-start}
+  .visit-card .dot{flex:none;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--pink);border:2.5px solid var(--choc);display:grid;place-items:center;font-family:"Fredoka",sans-serif;font-weight:600}
+  .visit-card a{color:var(--choc);font-weight:700}
+  .visit-card img{width:100%;height:250px;object-fit:cover;border-radius:18px;border:3px solid var(--choc);background:var(--pink-soft)}
+  .hours-note{background:var(--pink-soft);border:2px dashed var(--choc);border-radius:14px;padding:.8rem 1.1rem;font-weight:600;margin-top:1.1rem}
+
+  footer{margin-top:2.5rem;padding:1.8rem 0 2.4rem;font-size:.88rem;color:var(--choc-soft);border-top:3px dotted var(--pink)}
+  footer .demo-line{margin-top:.5rem;font-size:.8rem}
+
+  @media (max-width:760px){
+    .hero-inner{grid-template-columns:1fr}
+    .hero-photo img{height:260px;border-radius:32px}
+    .slides{height:auto}
+    .slide{position:absolute;inset:0}
+    .slide{grid-template-columns:1fr;grid-template-rows:220px 1fr}
+    .slides{height:480px}
+    .visit-card{grid-template-columns:1fr;padding:1.5rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important}
+    .slide{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+  <div class="brand"><span class="spoon" aria-hidden="true">&#129380;</span> Sugar Spoon <span style="font-weight:500">Bake Shop</span></div>
+  <a class="call-btn" href="tel:+15199568484">Call (519) 956-8484</a>
+</header>
+
+<main>
+  <section class="hero" aria-label="Welcome">
+    <svg class="sprinkles" width="100%" height="100%" aria-hidden="true">
+      <g fill="#f4a7b9">
+        <rect x="5%" y="12%" width="26" height="8" rx="4" transform="rotate(24 5% 12%)"/>
+        <rect x="18%" y="70%" width="26" height="8" rx="4" transform="rotate(-18 18% 70%)"/>
+        <rect x="88%" y="20%" width="26" height="8" rx="4" transform="rotate(40 88% 20%)"/>
+        <rect x="72%" y="80%" width="26" height="8" rx="4" transform="rotate(-30 72% 80%)"/>
+        <rect x="45%" y="8%" width="26" height="8" rx="4" transform="rotate(12 45% 8%)"/>
+      </g>
+      <g fill="#e87f9a">
+        <circle cx="12%" cy="40%" r="6"/><circle cx="94%" cy="55%" r="6"/><circle cx="60%" cy="90%" r="6"/>
+      </g>
+    </svg>
+    <div class="hero-inner wrap">
+      <div>
+        <span class="eyebrow">Forest Glade, Windsor</span>
+        <h1>Small-batch baking, <span class="wavy">fresh every morning.</span></h1>
+        <p class="lede">Butter tarts, cupcakes, crusty sourdough and birthday cakes made to order. Baked in small batches so nothing sits around.</p>
+        <a class="call-btn" href="tel:+15199568484">Call to order</a>
+      </div>
+      <div class="hero-photo">
+        <img src="hero.jpg" alt="Cupcakes with pink frosting in a bakery case">
+        <span class="badge">baked this morning</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Fresh from the oven today">
+    <h2>Fresh from the oven today</h2>
+    <p class="sec-sub">Tap a dot to peek at what is coming out of the oven. A real site could pull this straight from the daily bake list.</p>
+    <div class="carousel">
+      <input type="radio" name="treat" id="t1" checked>
+      <input type="radio" name="treat" id="t2">
+      <input type="radio" name="treat" id="t3">
+      <div class="slides">
+        <div class="slide s1">
+          <img src="hero.jpg" alt="Cupcakes topped with swirls of pink frosting">
+          <div class="cap"><span class="tag">Today</span><h3>Strawberry cloud cupcakes</h3><p>Vanilla sponge, strawberry buttercream, gone by noon most days.</p></div>
+        </div>
+        <div class="slide s2">
+          <img src="food1.jpg" alt="Golden butter tarts cooling on a tray">
+          <div class="cap"><span class="tag">Today</span><h3>Classic butter tarts</h3><p>Flaky pastry, gooey centre, plain or with pecans.</p></div>
+        </div>
+        <div class="slide s3">
+          <img src="food2.jpg" alt="A decorated birthday cake ready for pickup">
+          <div class="cap"><span class="tag">Made to order</span><h3>Custom birthday cakes</h3><p>Your flavour, your message, a few days notice is all we ask.</p></div>
+        </div>
+      </div>
+      <div class="dots">
+        <label for="t1" aria-label="Show cupcakes"></label>
+        <label for="t2" aria-label="Show butter tarts"></label>
+        <label for="t3" aria-label="Show birthday cakes"></label>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Menu">
+    <h2>The treat list</h2>
+    <p class="sec-sub"><strong>Sample menu.</strong> Prices below are sample prices to show how a menu page could look.</p>
+    <div class="menu-grid">
+      <article class="treat">
+        <span class="emoji" aria-hidden="true">&#129473;</span>
+        <h3>Butter tarts</h3>
+        <p>Sold by the half dozen, plain or pecan.</p>
+        <span class="price">$14 sample</span>
+      </article>
+      <article class="treat">
+        <span class="emoji" aria-hidden="true">&#129473;</span>
+        <h3>Cupcakes</h3>
+        <p>Rotating flavours, four to a box.</p>
+        <span class="price">$16 sample</span>
+      </article>
+      <article class="treat">
+        <span class="emoji" aria-hidden="true">&#127838;</span>
+        <h3>Sourdough loaf</h3>
+        <p>Slow fermented, baked daily while it lasts.</p>
+        <span class="price">$8 sample</span>
+      </article>
+      <article class="treat">
+        <span class="emoji" aria-hidden="true">&#127874;</span>
+        <h3>Custom birthday cakes</h3>
+        <p>Made to order with a few days notice.</p>
+        <span class="price">from $45 sample</span>
+      </article>
+    </div>
+    <p class="sample-note">Sample menu and sample prices. Call the shop for the real lineup.</p>
+  </section>
+
+  <section class="wrap" aria-label="Visit us">
+    <h2>Come say hi</h2>
+    <p class="sec-sub">We are a small shop, so the fastest way to reach us is a quick call.</p>
+    <div class="visit-card">
+      <ul>
+        <li><span class="dot" aria-hidden="true">A</span><span><strong>3131 Forest Glade Dr, Windsor ON</strong><br>In the Forest Glade neighbourhood.</span></li>
+        <li><span class="dot" aria-hidden="true">P</span><span><strong>Phone:</strong> <a href="tel:+15199568484">(519) 956-8484</a></span></li>
+      </ul>
+      <div>
+        <img src="food2.jpg" alt="A finished birthday cake with piped frosting">
+        <p class="hours-note">Hours: please call for hours. Custom cake orders need a few days notice.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Sugar Spoon Bake Shop</strong> | 3131 Forest Glade Dr, Windsor ON | <a href="tel:+15199568484" style="color:var(--choc);font-weight:700">(519) 956-8484</a></p>
+    <p class="demo-line">Concept demo by Harbour &amp; Main. Photos are placeholders.</p>
+  </div>
+</footer>
+
+</body>
+</html>
