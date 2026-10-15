@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hooligans Pub &amp; Grub | Neighbourhood Pub, Windsor ON</title>
+<meta name="description" content="Hooligans Pub & Grub: a Windsor neighbourhood pub serving comfort food, wings, burgers, and cold pints at 1898 Shepherd St E.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --charcoal:#1c1c1e;
+    --charcoal-2:#262628;
+    --charcoal-3:#303032;
+    --amber:#f0a12c;
+    --amber-deep:#c97e14;
+    --cream:#f4ede0;
+    --chalk:#f6f2e4;
+    --board:#22221f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Inter",system-ui,sans-serif;
+    background:var(--charcoal);
+    color:var(--cream);
+    line-height:1.6;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+  h1,h2,h3,.condensed{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:20;background:rgba(28,28,30,.97);border-bottom:3px solid var(--amber)}
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0}
+  .brand{font-family:"Anton",sans-serif;font-size:1.6rem;letter-spacing:.06em;text-decoration:none;color:var(--cream)}
+  .brand span{color:var(--amber)}
+  nav ul{display:flex;gap:1.5rem;list-style:none;font-family:"Oswald",sans-serif;text-transform:uppercase;font-size:.95rem;letter-spacing:.08em}
+  nav a{text-decoration:none;color:#cfc9bb}
+  nav a:hover{color:var(--amber)}
+  .call-btn{
+    font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.08em;
+    background:var(--amber);color:var(--charcoal);text-decoration:none;
+    padding:.55rem 1.4rem;font-weight:600;transform:skew(-8deg);display:inline-block;
+  }
+  .call-btn:hover{background:var(--cream)}
+
+  /* Hero */
+  .hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.9) brightness(.7)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(28,28,30,.92) 20%,rgba(28,28,30,.45) 60%,rgba(28,28,30,.25) 100%)}
+  .hero-inner{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:4rem 1.5rem;width:100%}
+  .tag{
+    display:inline-block;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.25em;
+    font-size:.85rem;color:var(--charcoal);background:var(--amber);padding:.35rem 1rem;transform:skew(-8deg);
+    margin-bottom:1.4rem;font-weight:600;
+  }
+  .hero h1{font-family:"Anton",sans-serif;font-size:clamp(3.2rem,9vw,6.8rem);line-height:.98;color:var(--cream)}
+  .hero h1 span{color:var(--amber)}
+  .hero p{max-width:30rem;margin-top:1.3rem;font-size:1.15rem;color:#d8d2c2}
+  .hero .cta-row{margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap}
+  .btn{
+    display:inline-block;text-decoration:none;font-family:"Oswald",sans-serif;text-transform:uppercase;
+    letter-spacing:.1em;font-weight:600;padding:.9rem 2rem;transform:skew(-8deg);transition:background .2s,color .2s;
+  }
+  .btn-amber{background:var(--amber);color:var(--charcoal)}
+  .btn-amber:hover{background:var(--cream)}
+  .btn-ghost{border:2px solid var(--cream);color:var(--cream)}
+  .btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+
+  /* Marquee divider */
+  .marquee{background:var(--amber);color:var(--charcoal);overflow:hidden;padding:.7rem 0;border-top:3px solid var(--charcoal);border-bottom:3px solid var(--charcoal)}
+  .marquee p{font-family:"Anton",sans-serif;font-size:1.3rem;letter-spacing:.1em;white-space:nowrap;text-align:center}
+  @media (prefers-reduced-motion:no-preference){
+    .marquee p{animation:slide 18s linear infinite;display:inline-block}
+    @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  }
+
+  /* Chalkboard - the signature moment */
+  .board-section{padding:5rem 0;background:
+    radial-gradient(ellipse at 20% 10%,#2a2a2c 0%,var(--charcoal) 60%)}
+  .board-section .head{text-align:center;margin-bottom:2.5rem}
+  .board-section h2{font-family:"Anton",sans-serif;font-size:clamp(2.4rem,6vw,4rem);color:var(--cream)}
+  .board-section h2 span{color:var(--amber)}
+  .board-section .sample-note{font-family:"Oswald",sans-serif;letter-spacing:.25em;text-transform:uppercase;font-size:.8rem;color:#9a9484;margin-top:.6rem}
+  .chalkboard{
+    background:var(--board);
+    border:14px solid #3a2e20;
+    border-radius:6px;
+    padding:2.8rem 2.2rem;
+    max-width:820px;margin:0 auto;position:relative;
+    box-shadow:0 30px 60px rgba(0,0,0,.55), inset 0 0 120px rgba(0,0,0,.6);
+  }
+  .chalkboard::before{
+    content:"";position:absolute;inset:6px;border:3px dashed rgba(246,242,228,.35);border-radius:2px;pointer-events:none;
+  }
+  .chalkboard h3{
+    font-family:"Caveat",cursive;text-transform:none;letter-spacing:0;
+    color:var(--chalk);font-size:clamp(2.2rem,5vw,3.2rem);text-align:center;font-weight:700;
+    text-shadow:0 0 2px rgba(246,242,228,.7),1px 1px 0 rgba(0,0,0,.4);
+    margin-bottom:1.6rem;
+  }
+  .special{
+    display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
+    padding:.9rem .4rem;border-bottom:2px dotted rgba(246,242,228,.25);
+  }
+  .special:last-of-type{border-bottom:none}
+  .special .what{font-family:"Caveat",cursive;font-size:1.7rem;font-weight:600;color:var(--chalk);text-shadow:0 0 2px rgba(246,242,228,.6)}
+  .special .what small{display:block;font-size:1.15rem;color:var(--amber);font-weight:500}
+  .special .when{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.15em;font-size:.85rem;color:var(--amber);white-space:nowrap;border:2px solid var(--amber);padding:.25rem .8rem;transform:rotate(2deg)}
+  .chalk-foot{font-family:"Caveat",cursive;font-size:1.3rem;color:rgba(246,242,228,.75);text-align:center;margin-top:1.6rem;text-shadow:0 0 2px rgba(246,242,228,.5)}
+
+  /* Menu */
+  .menu{padding:5rem 0;background:var(--charcoal-2);border-top:1px solid #3a3a3d}
+  .menu .head{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;margin-bottom:2.5rem;flex-wrap:wrap}
+  .menu h2{font-family:"Anton",sans-serif;font-size:clamp(2.4rem,6vw,4rem)}
+  .menu h2 span{color:var(--amber)}
+  .sample-tag{
+    font-family:"Oswald",sans-serif;letter-spacing:.25em;text-transform:uppercase;font-size:.8rem;
+    border:2px solid var(--amber);color:var(--amber);padding:.4rem 1.1rem;transform:skew(-8deg);font-weight:600;
+  }
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .card{
+    background:var(--charcoal-3);border-left:6px solid var(--amber);padding:1.6rem;
+    display:flex;gap:1.4rem;align-items:center;transition:transform .25s,background .25s;
+  }
+  .card:hover{transform:translateY(-4px);background:#353538}
+  .card img{width:110px;height:110px;object-fit:cover;border-radius:50%;flex:none;border:3px solid var(--amber)}
+  .card h3{font-size:1.35rem;margin-bottom:.3rem}
+  .card p{font-size:.95rem;color:#b9b3a4}
+  .card .price{font-family:"Anton",sans-serif;font-size:1.5rem;color:var(--amber);margin-top:.4rem}
+  .menu .sample-note{margin-top:1.8rem;color:#9a9484;font-size:.9rem;font-style:italic}
+
+  /* Gallery strip */
+  .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+  .strip img{aspect-ratio:4/3;object-fit:cover;width:100%;filter:brightness(.85)}
+  .strip figure{overflow:hidden}
+  .strip img{transition:transform .5s ease,filter .5s ease}
+  .strip figure:hover img{transform:scale(1.06);filter:brightness(1)}
+
+  /* Visit */
+  .visit{padding:5rem 0;background:var(--charcoal);text-align:center}
+  .visit h2{font-family:"Anton",sans-serif;font-size:clamp(2.4rem,6vw,4rem);margin-bottom:1rem}
+  .visit h2 span{color:var(--amber)}
+  .visit address{font-style:normal;font-family:"Oswald",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:1.15rem;color:#cfc9bb;margin-bottom:.5rem}
+  .visit .hours{color:#9a9484;font-style:italic;margin-bottom:1.4rem}
+  .visit .phone{font-family:"Anton",sans-serif;font-size:2.2rem;color:var(--amber);text-decoration:none;letter-spacing:.03em}
+  .visit .phone:hover{color:var(--cream)}
+
+  footer{background:#141415;color:#7d7668;padding:2rem 0;text-align:center;font-size:.9rem;border-top:3px solid var(--amber)}
+  footer p{margin:.25rem 0}
+
+  @media(max-width:800px){
+    .cards{grid-template-columns:1fr}
+    .strip{grid-template-columns:1fr 1fr}
+    nav ul{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#">HOOLIGANS <span>PUB &amp; GRUB</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#specials">Specials</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#visit">Find Us</a></li>
+      </ul>
+    </nav>
+    <a class="call-btn" href="tel:+15199157007">(519) 915-7007</a>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="hero.jpg" alt="Warm wood interior of a neighbourhood pub">
+  <div class="hero-inner">
+    <span class="tag">Windsor's Local Watering Hole</span>
+    <h1>Good food.<br>Cold pints.<br><span>No pretense.</span></h1>
+    <p>A neighbourhood pub built for game nights, good company, and comfort food done right. Pull up a stool.</p>
+    <div class="cta-row">
+      <a class="btn btn-amber" href="tel:+15199157007">Call (519) 915-7007</a>
+      <a class="btn btn-ghost" href="#specials">Tonight's Specials</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <p>WINGS &nbsp;&#9679;&nbsp; BURGERS &nbsp;&#9679;&nbsp; FISH &amp; CHIPS &nbsp;&#9679;&nbsp; COLD PINTS &nbsp;&#9679;&nbsp; WINGS &nbsp;&#9679;&nbsp; BURGERS &nbsp;&#9679;&nbsp; FISH &amp; CHIPS &nbsp;&#9679;&nbsp; COLD PINTS &nbsp;&#9679;&nbsp;</p>
+</div>
+
+<section class="board-section" id="specials">
+  <div class="wrap">
+    <div class="head">
+      <h2>The <span>Chalkboard</span></h2>
+      <p class="sample-note">Sample board, shown as an example</p>
+    </div>
+    <div class="chalkboard" role="img" aria-label="Sample chalkboard specials board listing wings night, weekend fish and chips, and burger deals">
+      <h3>Tonight at Hooligans...</h3>
+      <div class="special">
+        <div class="what">Wings Night <small>A pound of wings, any sauce, celery and dip</small></div>
+        <span class="when">Wednesdays</span>
+      </div>
+      <div class="special">
+        <div class="what">Weekend Fish &amp; Chips <small>Beer-battered, tartar, house slaw</small></div>
+        <span class="when">Fri to Sun</span>
+      </div>
+      <div class="special">
+        <div class="what">Burger &amp; a Pint <small>Any pub burger with a draught pour</small></div>
+        <span class="when">Thursdays</span>
+      </div>
+      <div class="special">
+        <div class="what">Loaded Nachos <small>Piled high, built for the table</small></div>
+        <span class="when">Game Days</span>
+      </div>
+      <p class="chalk-foot">~ ask your server what is pouring tonight ~</p>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <h2>Pub <span>Favourites</span></h2>
+      <span class="sample-tag">Sample menu</span>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <img src="food1.jpg" alt="Pub burger with fries">
+        <div>
+          <h3>Pub Burger</h3>
+          <p>Half-pound patty, aged cheddar, pub sauce, toasted bun, fries on the side.</p>
+          <p class="price">$16.99</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="food2.jpg" alt="Chicken wings with a cold beer">
+        <div>
+          <h3>Chicken Wings</h3>
+          <p>A full pound, tossed in your sauce. Hot, honey garlic, or house dry rub.</p>
+          <p class="price">$14.99</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="food3.jpg" alt="Beer taps pouring at the bar">
+        <div>
+          <h3>Fish and Chips</h3>
+          <p>Beer-battered haddock, thick-cut fries, house tartar, lemon, and slaw.</p>
+          <p class="price">$17.99</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="hero.jpg" alt="Pub dining room">
+        <div>
+          <h3>Loaded Nachos</h3>
+          <p>Queso, jalapenos, pico, sour cream, and a pile of house-seasoned beef.</p>
+          <p class="price">$15.99</p>
+        </div>
+      </div>
+    </div>
+    <p class="sample-note">Sample items and prices shown as an example. Ask in the pub for the full menu.</p>
+  </div>
+</section>
+
+<section class="strip" aria-label="Inside the pub">
+  <figure><img src="food2.jpg" alt="Wings and a cold pint"></figure>
+  <figure><img src="food1.jpg" alt="Burger and fries"></figure>
+  <figure><img src="food3.jpg" alt="Draught taps at the bar"></figure>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2>Find <span>Us</span></h2>
+    <address>1898 Shepherd St E, Windsor, ON</address>
+    <p class="hours">Hours not listed. Please call for hours.</p>
+    <a class="phone" href="tel:+15199157007">(519) 915-7007</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Hooligans Pub &amp; Grub, 1898 Shepherd St E, Windsor, ON, (519) 915-7007</p>
+    <p>Concept demo by Harbour &amp; Main. Photos are placeholders.</p>
+  </div>
+</footer>
+
+</body>
+</html>
