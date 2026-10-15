@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devolli's Famous Omelettes | Tecumseh, ON</title>
+<meta name="description" content="Devolli's Famous Omelettes, 5275 Walker Rd, Tecumseh ON. Breakfast spot famous for omelettes. Open daily 7AM to 2PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#fffdf7;
+    --sun:#f2b705;
+    --sun-soft:#fbd96b;
+    --brown:#5a3d2b;
+    --brown-soft:#7a5a42;
+    --ink:#2c231b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Nunito",system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.65;
+    background-image:radial-gradient(rgba(242,183,5,.10) 1.5px, transparent 1.5px);
+    background-size:26px 26px;
+  }
+  .wrap{max-width:1060px;margin:0 auto;padding:0 1.25rem}
+  header.top{
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    padding:1rem 0;flex-wrap:wrap;
+  }
+  .brand{font-family:"Caveat",cursive;font-size:1.9rem;font-weight:700;color:var(--brown);transform:rotate(-1.5deg)}
+  .brand small{display:block;font-family:"Nunito",sans-serif;font-size:.68rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--brown-soft);transform:none}
+  .call-btn{
+    display:inline-block;background:var(--sun);color:var(--brown);
+    font-weight:800;text-decoration:none;padding:.7rem 1.4rem;border-radius:999px;
+    border:2.5px solid var(--brown);box-shadow:3px 3px 0 var(--brown);
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .call-btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--brown)}
+  .call-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--brown)}
+
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;padding:3rem 0 3.5rem}
+  .eyebrow{
+    display:inline-block;background:var(--sun-soft);color:var(--brown);
+    font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+    padding:.35rem 1rem;border-radius:999px;border:2px solid var(--brown);margin-bottom:1.2rem;
+    transform:rotate(-2deg);
+  }
+  h1{font-family:"Caveat",cursive;font-size:clamp(3rem,7vw,4.8rem);line-height:1.05;color:var(--brown);font-weight:700}
+  h1 .mark{position:relative;display:inline-block;white-space:nowrap}
+  h1 .mark::after{
+    content:"";position:absolute;left:-2%;bottom:.08em;width:104%;height:.34em;
+    background:var(--sun);opacity:.55;z-index:-1;transform:rotate(-1deg);border-radius:4px;
+  }
+  .lede{font-size:1.15rem;margin:1.1rem 0 1.6rem;max-width:34ch;color:#4a3b2d}
+  .hours-line{font-family:"Caveat",cursive;font-size:1.5rem;color:var(--brown);margin-bottom:1.4rem}
+  .hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+
+  .polaroid{
+    background:#fff;border:1px solid #e8ddc9;padding:.8rem .8rem 2.6rem;
+    box-shadow:0 14px 34px rgba(90,61,43,.22);
+    transform:rotate(2.5deg);position:relative;max-width:440px;justify-self:end;width:100%;
+  }
+  .polaroid img{width:100%;height:320px;object-fit:cover;display:block;background:#f3ead6}
+  .polaroid figcaption{font-family:"Caveat",cursive;font-size:1.35rem;color:var(--brown);text-align:center;padding-top:.7rem}
+  .tape{position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-4deg);width:110px;height:30px;background:rgba(242,183,5,.55);border-left:1px dashed rgba(90,61,43,.4);border-right:1px dashed rgba(90,61,43,.4)}
+
+  section{padding:3.2rem 0}
+  h2{font-family:"Caveat",cursive;font-size:clamp(2.2rem,5vw,3rem);color:var(--brown);margin-bottom:.4rem;transform:rotate(-.8deg);display:inline-block}
+  .sec-sub{margin-bottom:1.8rem;color:#6b5540;max-width:56ch}
+
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .story img{width:100%;height:280px;object-fit:cover;border-radius:14px;border:3px solid var(--brown);box-shadow:6px 6px 0 var(--sun);background:#f3ead6}
+  .story p + p{margin-top:1rem}
+  .hand-note{font-family:"Caveat",cursive;font-size:1.6rem;color:var(--brown);margin-top:1.2rem;transform:rotate(-1deg)}
+
+  /* Build-your-omelette widget */
+  .builder{
+    background:#fff;border:3px solid var(--brown);border-radius:20px;
+    padding:2rem;box-shadow:8px 8px 0 var(--sun);position:relative;
+  }
+  .builder::before{
+    content:"Try it";font-family:"Caveat",cursive;font-size:1.5rem;color:#fff;background:var(--brown);
+    position:absolute;top:-1.15rem;left:1.6rem;padding:.1rem 1rem;border-radius:999px;transform:rotate(-3deg);
+  }
+  .demo-flag{
+    display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+    background:#fff3d6;border:2px dashed var(--brown);border-radius:8px;padding:.35rem .8rem;margin-bottom:1.2rem;color:var(--brown);
+  }
+  fieldset{border:none}
+  legend{font-family:"Caveat",cursive;font-size:1.8rem;color:var(--brown);margin-bottom:.8rem}
+  .fillings{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem;list-style:none;margin-bottom:1.4rem}
+  .fillings label{
+    display:flex;align-items:center;gap:.55rem;cursor:pointer;
+    border:2px solid #e5d8bd;border-radius:12px;padding:.6rem .75rem;font-weight:700;color:#4a3b2d;
+    transition:border-color .15s ease, background .15s ease;
+  }
+  .fillings input{accent-color:var(--sun);width:1.15rem;height:1.15rem;flex:none}
+  .fillings label:has(input:checked){border-color:var(--brown);background:#fff3d6}
+  .counter{font-weight:800;color:var(--brown);margin-bottom:1rem}
+  .counter .n{display:inline-block;background:var(--sun);border:2px solid var(--brown);border-radius:50%;width:2rem;height:2rem;line-height:1.75rem;text-align:center;margin:0 .25rem}
+  .result{
+    border:2px solid var(--brown);border-radius:14px;padding:1.1rem 1.3rem;background:#fffdf7;
+    font-family:"Caveat",cursive;font-size:1.45rem;color:var(--brown);min-height:4.2rem;
+  }
+  .result .hint{font-family:"Nunito",sans-serif;font-size:.95rem;color:#6b5540}
+  .builder-actions{margin-top:1.2rem;display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+  .reset-btn{
+    background:#fff;color:var(--brown);font-weight:800;font-family:"Nunito",sans-serif;font-size:.95rem;
+    border:2.5px solid var(--brown);border-radius:999px;padding:.55rem 1.2rem;cursor:pointer;
+  }
+  .reset-btn:hover{background:#fff3d6}
+  .widget-note{font-size:.9rem;color:#6b5540;max-width:60ch}
+
+  /* Menu */
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:.5rem}
+  .dish{
+    background:#fff;border:2.5px solid var(--brown);border-radius:16px;padding:1.3rem;
+    box-shadow:4px 4px 0 rgba(242,183,5,.5);position:relative;
+  }
+  .dish:nth-child(odd){transform:rotate(-.6deg)}
+  .dish:nth-child(even){transform:rotate(.6deg)}
+  .dish h3{font-family:"Caveat",cursive;font-size:1.65rem;color:var(--brown);line-height:1.2;margin-bottom:.4rem}
+  .dish p{font-size:.95rem;color:#5c4936}
+  .price{display:inline-block;margin-top:.8rem;font-weight:800;background:var(--sun);color:var(--brown);padding:.2rem .8rem;border-radius:999px;border:2px solid var(--brown)}
+  .sample-note{margin-top:1.2rem;font-size:.9rem;font-style:italic;color:#6b5540}
+
+  /* Visit */
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+  .visit img{width:100%;height:260px;object-fit:cover;border-radius:14px;border:3px solid var(--brown);transform:rotate(-1.5deg);box-shadow:0 12px 28px rgba(90,61,43,.2);background:#f3ead6}
+  .visit ul{list-style:none;display:grid;gap:.9rem}
+  .visit li{display:flex;gap:.8rem;align-items:flex-start}
+  .visit .icon{flex:none;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--sun);border:2px solid var(--brown);display:grid;place-items:center;font-weight:800;color:var(--brown)}
+  .visit a{color:var(--brown);font-weight:800}
+
+  footer{border-top:3px dashed #e5d8bd;margin-top:2rem;padding:1.8rem 0 2.4rem;font-size:.88rem;color:#7a6752}
+  footer .demo-line{margin-top:.5rem;font-size:.8rem}
+
+  @media (max-width:760px){
+    .hero,.story,.visit{grid-template-columns:1fr}
+    .polaroid{justify-self:start;transform:rotate(1deg)}
+    .polaroid img{height:240px}
+    .builder{padding:1.4rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important}
+    .brand,.eyebrow,h2,.polaroid,.dish,.visit img,.builder::before{transform:none !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+  <div class="brand">Devolli's <small>Famous Omelettes</small></div>
+  <a class="call-btn" href="tel:+15197377011">Call (519) 737-7011</a>
+</header>
+
+<main>
+  <section class="hero wrap" aria-label="Welcome">
+    <div>
+      <span class="eyebrow">Tecumseh's breakfast spot</span>
+      <h1>Sunny side up, <span class="mark">every day.</span></h1>
+      <p class="lede">Big fluffy omelettes made to order, served with toast and home fries. Regulars come for the classics and stay for the coffee refills.</p>
+      <p class="hours-line">Open daily, 7AM to 2PM</p>
+      <div class="hero-ctas">
+        <a class="call-btn" href="tel:+15197377011">Call to order</a>
+        <a class="call-btn" href="#builder" style="background:#fff">Build your omelette</a>
+      </div>
+    </div>
+    <figure class="polaroid">
+      <span class="tape" aria-hidden="true"></span>
+      <img src="hero.webp" alt="A fluffy cheese omelette on a plate, ready to serve">
+      <figcaption>the classic, fresh off the grill</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap" aria-label="Our story">
+    <h2>From our griddle to your table</h2>
+    <div class="story">
+      <img src="food2.jpg" alt="A full breakfast plate with eggs, toast and home fries">
+      <div>
+        <p>We keep it simple: eggs cracked fresh, fillings prepped every morning, and a grill that never really cools down before 2PM.</p>
+        <p>Walk in, grab a booth, and tell us how you like your omelette. Folks around Walker Road have their usuals, and we love learning new ones.</p>
+        <p class="hand-note">P.S. Breakfast is served all morning, right up to 2.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="builder" aria-label="Build your omelette">
+    <h2>Build your omelette</h2>
+    <p class="sec-sub">Tap three fillings below and see your perfect plate take shape.</p>
+    <div class="builder">
+      <span class="demo-flag">Demo only: sample of what online ordering could look like</span>
+      <form id="omelette-form">
+        <fieldset>
+          <legend>Pick any 3 fillings <span style="font-size:1rem">(sample list)</span></legend>
+          <ul class="fillings">
+            <li><label><input type="checkbox" name="filling" value="ham"> Ham</label></li>
+            <li><label><input type="checkbox" name="filling" value="bacon"> Bacon</label></li>
+            <li><label><input type="checkbox" name="filling" value="sausage"> Sausage</label></li>
+            <li><label><input type="checkbox" name="filling" value="cheddar"> Cheddar</label></li>
+            <li><label><input type="checkbox" name="filling" value="feta"> Feta</label></li>
+            <li><label><input type="checkbox" name="filling" value="mushrooms"> Mushrooms</label></li>
+            <li><label><input type="checkbox" name="filling" value="peppers"> Peppers</label></li>
+            <li><label><input type="checkbox" name="filling" value="onions"> Onions</label></li>
+            <li><label><input type="checkbox" name="filling" value="tomato"> Tomato</label></li>
+            <li><label><input type="checkbox" name="filling" value="spinach"> Spinach</label></li>
+          </ul>
+        </fieldset>
+        <p class="counter" aria-live="polite">Fillings picked: <span class="n" id="count">0</span> of 3</p>
+        <div class="result" id="result" aria-live="polite"><span class="hint">Your omelette will appear here once you pick 3 fillings.</span></div>
+        <div class="builder-actions">
+          <button type="button" class="reset-btn" id="reset">Start over</button>
+          <a class="call-btn" href="tel:+15197377011">Call to order yours</a>
+        </div>
+        <p class="widget-note" style="margin-top:1rem">This is just a demo of what a real online ordering widget could look like. Nothing is sent anywhere; call us and we will make it for real.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Menu">
+    <h2>The menu</h2>
+    <p class="sec-sub"><strong>Sample menu.</strong> Prices below are sample prices to show how a menu page could look.</p>
+    <div class="menu-grid">
+      <article class="dish">
+        <h3>Classic 3-egg omelette</h3>
+        <p>Your pick of 3 fillings, served with toast and home fries.</p>
+        <span class="price">$11.95 sample</span>
+      </article>
+      <article class="dish">
+        <h3>Western omelette</h3>
+        <p>Ham, peppers and onion folded into three fluffy eggs.</p>
+        <span class="price">$12.50 sample</span>
+      </article>
+      <article class="dish">
+        <h3>Greek omelette</h3>
+        <p>Feta, tomato, spinach and olives with a squeeze of lemon.</p>
+        <span class="price">$12.95 sample</span>
+      </article>
+      <article class="dish">
+        <h3>Breakfast wrap</h3>
+        <p>Scrambled eggs and your favourite fillings in a warm tortilla.</p>
+        <span class="price">$9.95 sample</span>
+      </article>
+    </div>
+    <p class="sample-note">Sample menu and sample prices. Ask in store for today's real menu.</p>
+  </section>
+
+  <section class="wrap" aria-label="Visit us">
+    <h2>Come hungry</h2>
+    <div class="visit">
+      <ul>
+        <li><span class="icon" aria-hidden="true">A</span><span><strong>5275 Walker Rd, Tecumseh ON</strong><br>Right on Walker Road, easy to find.</span></li>
+        <li><span class="icon" aria-hidden="true">C</span><span><strong>Hours:</strong> Open daily, 7AM to 2PM.</span></li>
+        <li><span class="icon" aria-hidden="true">P</span><span><strong>Phone:</strong> <a href="tel:+15197377011">(519) 737-7011</a><br>Call ahead and we will have your omelette started.</span></li>
+      </ul>
+      <img src="food1.png" alt="A golden omelette with herbs on a white plate">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Devolli's Famous Omelettes</strong> | 5275 Walker Rd, Tecumseh ON | <a href="tel:+15197377011" style="color:var(--brown);font-weight:800">(519) 737-7011</a> | Open daily 7AM to 2PM</p>
+    <p class="demo-line">Concept demo by Harbour &amp; Main. Photos are placeholders.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('input[name="filling"]'));
+  var countEl = document.getElementById('count');
+  var result = document.getElementById('result');
+  var resetBtn = document.getElementById('reset');
+
+  function update(changed){
+    var picked = boxes.filter(function(b){ return b.checked; });
+    if (picked.length > 3 && changed){
+      changed.checked = false;
+      picked = boxes.filter(function(b){ return b.checked; });
+    }
+    countEl.textContent = picked.length;
+    if (picked.length === 3){
+      var names = picked.map(function(b){ return b.value; });
+      result.innerHTML = 'Your build: <strong>' + names.join(', ') + '</strong> omelette, with toast and home fries. Tasty choice!';
+    } else if (picked.length > 0){
+      result.innerHTML = '<span class="hint">Pick ' + (3 - picked.length) + ' more to finish your omelette.</span>';
+    } else {
+      result.innerHTML = '<span class="hint">Your omelette will appear here once you pick 3 fillings.</span>';
+    }
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', function(){ update(b); }); });
+  resetBtn.addEventListener('click', function(){
+    boxes.forEach(function(b){ b.checked = false; });
+    update(null);
+  });
+})();
+</script>
+</body>
+</html>

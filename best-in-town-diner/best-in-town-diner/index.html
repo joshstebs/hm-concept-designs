@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best in Town Diner - Windsor, ON</title>
+<meta name="description" content="Best in Town Diner, 215 Eugenie St W, Windsor ON. Breakfast all day, burgers, poutine. Call (519) 969-2233.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f5f2ea;
+    --ink: #141414;
+    --red: #d42a1e;
+    --line: #141414;
+    --muted: #55534d;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, .anton { font-family: "Anton", "Arial Black", sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: 0.01em; line-height: 0.95; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+
+  .topbar {
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.65rem 1.25rem;
+    gap: 1rem;
+  }
+  .topbar a { text-decoration: none; border-bottom: 2px solid var(--red); padding-bottom: 1px; }
+
+  header.hero {
+    border-bottom: 4px solid var(--line);
+    padding: 3.5rem 1.25rem 0;
+    overflow: hidden;
+  }
+  .hero-inner { max-width: 1100px; margin: 0 auto; }
+  .hero-kicker {
+    display: inline-block;
+    background: var(--red);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    padding: 0.45rem 0.9rem;
+    margin-bottom: 1.25rem;
+  }
+  .hero h1 { font-size: clamp(3.4rem, 13vw, 10rem); }
+  .hero h1 .red { color: var(--red); }
+  .hero-sub {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 2rem;
+    align-items: baseline;
+    margin: 1.25rem 0 2rem;
+    font-size: 1.05rem;
+  }
+  .hero-sub strong { font-weight: 700; }
+  .cta {
+    display: inline-block;
+    background: var(--ink);
+    color: var(--paper);
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.95rem;
+    padding: 0.9rem 1.6rem;
+    border: 2px solid var(--ink);
+  }
+  .cta:hover { background: var(--red); border-color: var(--red); }
+  .hero-figure {
+    border-top: 4px solid var(--line);
+    margin-top: 2.5rem;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-figure img { width: 100%; height: clamp(240px, 45vw, 480px); object-fit: cover; }
+
+  .facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-bottom: 4px solid var(--line);
+    background: var(--paper);
+  }
+  .fact {
+    padding: 1.5rem 1.25rem;
+    border-right: 2px solid var(--line);
+  }
+  .fact:last-child { border-right: none; }
+  .fact-num { font-family: "Anton", sans-serif; font-size: 2rem; color: var(--red); }
+  .fact-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; margin: 0.25rem 0; color: var(--muted); }
+  .fact-value { font-weight: 600; }
+  .fact-value a { text-decoration: none; border-bottom: 2px solid var(--red); }
+
+  main { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+
+  section.block { padding: 3.5rem 0; }
+  .section-head { display: flex; align-items: baseline; gap: 1rem; border-bottom: 4px solid var(--line); padding-bottom: 0.75rem; margin-bottom: 0.5rem; }
+  .section-head h2 { font-size: clamp(2.2rem, 7vw, 4.5rem); }
+  .section-head .tag {
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted); margin-left: auto; text-align: right;
+  }
+  .note { font-size: 0.85rem; color: var(--muted); margin: 0.75rem 0 0; font-style: italic; }
+
+  /* Numbered expanding menu */
+  .menu-list { list-style: none; }
+  .menu-item { border-bottom: 2px solid var(--line); }
+  .menu-item:first-child { border-top: 2px solid var(--line); }
+  .menu-item summary {
+    list-style: none;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.4rem 0.25rem;
+  }
+  .menu-item summary::-webkit-details-marker { display: none; }
+  .menu-item summary:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+  .menu-no {
+    font-family: "Anton", sans-serif;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    color: var(--red);
+    line-height: 1;
+    min-width: 3.2rem;
+  }
+  .menu-name { font-family: "Anton", sans-serif; font-size: clamp(1.4rem, 4vw, 2.4rem); text-transform: uppercase; line-height: 1.05; }
+  .menu-price { font-weight: 700; font-size: 1.1rem; white-space: nowrap; }
+  .menu-toggle {
+    width: 2.2rem; height: 2.2rem;
+    border: 2px solid var(--ink);
+    border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 1.4rem; font-weight: 700; line-height: 1;
+    transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+    flex-shrink: 0;
+  }
+  .menu-item[open] .menu-toggle { transform: rotate(45deg); background: var(--red); border-color: var(--red); color: #fff; }
+  .menu-detail {
+    display: grid;
+    grid-template-columns: 1fr 240px;
+    gap: 1.5rem;
+    padding: 0.5rem 0.25rem 2rem 4.4rem;
+    align-items: start;
+  }
+  .menu-detail p { max-width: 46ch; }
+  .menu-detail img {
+    width: 240px; height: 180px; object-fit: cover;
+    border: 2px solid var(--line);
+  }
+  .menu-detail .img-note { font-size: 0.72rem; color: var(--muted); font-style: italic; margin-top: 0.35rem; }
+
+  .visit {
+    background: var(--ink);
+    color: var(--paper);
+    margin: 0 -1.25rem;
+    padding: 3.5rem 1.25rem;
+  }
+  .visit-inner { max-width: 1100px; margin: 0 auto; }
+  .visit h2 { font-size: clamp(2.2rem, 7vw, 4.5rem); margin-bottom: 1.5rem; }
+  .visit h2 .red { color: var(--red); }
+  .visit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .visit-card { border: 2px solid var(--paper); padding: 1.5rem; }
+  .visit-card h3 { font-size: 1.1rem; letter-spacing: 0.12em; color: var(--red); margin-bottom: 0.6rem; }
+  .visit-card p { font-size: 1rem; }
+  .visit-card a.big { font-size: 1.35rem; font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--red); }
+
+  footer {
+    background: var(--ink);
+    color: var(--paper);
+    border-top: 4px solid var(--red);
+    padding: 2rem 1.25rem;
+    font-size: 0.82rem;
+  }
+  .foot-inner { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; }
+  footer p { margin: 0; }
+  footer .demo-line { color: #b9b6ad; }
+
+  @media (max-width: 720px) {
+    .facts { grid-template-columns: 1fr; }
+    .fact { border-right: none; border-bottom: 2px solid var(--line); }
+    .fact:last-child { border-bottom: none; }
+    .menu-detail { grid-template-columns: 1fr; padding-left: 0.25rem; }
+    .menu-detail img { width: 100%; height: 200px; }
+    .visit-grid { grid-template-columns: 1fr; }
+    .menu-item summary { grid-template-columns: auto 1fr auto; gap: 0.9rem; }
+    .menu-price { grid-column: 2; justify-self: start; }
+    .menu-toggle { grid-column: 3; grid-row: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span>Best in Town Diner &middot; Windsor, ON</span>
+  <a href="tel:+15199692233">(519) 969-2233</a>
+</div>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="hero-kicker">Breakfast served all day</span>
+    <h1>Best in <span class="red">Town</span><br>Diner</h1>
+    <div class="hero-sub">
+      <span>215 Eugenie St W, Windsor ON</span>
+      <a class="cta" href="tel:+15199692233">Call (519) 969-2233</a>
+    </div>
+  </div>
+  <figure class="hero-figure">
+    <img src="hero.jpg" alt="Inside a classic diner with red booths, counter stools and a neon DINER sign" width="800" height="533">
+  </figure>
+</header>
+
+<div class="facts" role="list" aria-label="Key facts">
+  <div class="fact" role="listitem">
+    <div class="fact-num">01</div>
+    <div class="fact-label">Find us</div>
+    <div class="fact-value">215 Eugenie St W<br>Windsor, Ontario</div>
+  </div>
+  <div class="fact" role="listitem">
+    <div class="fact-num">02</div>
+    <div class="fact-label">Call us</div>
+    <div class="fact-value"><a href="tel:+15199692233">(519) 969-2233</a></div>
+  </div>
+  <div class="fact" role="listitem">
+    <div class="fact-num">03</div>
+    <div class="fact-label">Hours</div>
+    <div class="fact-value">Call for hours</div>
+  </div>
+</div>
+
+<main>
+  <section class="block" aria-labelledby="menu-heading">
+    <div class="section-head">
+      <h2 id="menu-heading">The Menu</h2>
+      <span class="tag">Tap a dish to see more</span>
+    </div>
+    <p class="note">Sample menu. Prices shown are placeholders, not the diner's actual prices.</p>
+
+    <ul class="menu-list">
+      <li class="menu-item">
+        <details>
+          <summary>
+            <span class="menu-no">01</span>
+            <span class="menu-name">All-Day Breakfast Combo</span>
+            <span class="menu-price">$12.99</span>
+            <span class="menu-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="menu-detail">
+            <p>Two eggs any style, bacon or sausage, home fries and toast with coffee on the side. The plate regulars order before they even sit down.</p>
+            <figure>
+              <img src="food3.jpg" alt="A diner breakfast platter with eggs, bacon, sausage, home fries and toast" width="680" height="538">
+              <figcaption class="img-note">Placeholder photo.</figcaption>
+            </figure>
+          </div>
+        </details>
+      </li>
+      <li class="menu-item">
+        <details>
+          <summary>
+            <span class="menu-no">02</span>
+            <span class="menu-name">Smash Burger</span>
+            <span class="menu-price">$13.99</span>
+            <span class="menu-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="menu-detail">
+            <p>A double-smashed patty with crisped edges, melted cheddar, pickles and house sauce on a toasted bun. Served with fries.</p>
+            <figure>
+              <img src="food1.jpg" alt="A smash burger with melted cheese on a plate" width="1536" height="1024">
+              <figcaption class="img-note">Placeholder photo.</figcaption>
+            </figure>
+          </div>
+        </details>
+      </li>
+      <li class="menu-item">
+        <details>
+          <summary>
+            <span class="menu-no">03</span>
+            <span class="menu-name">Poutine</span>
+            <span class="menu-price">$10.99</span>
+            <span class="menu-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="menu-detail">
+            <p>Fresh-cut fries, real cheese curds and hot gravy poured over top so it melts together. A Canadian diner staple, done right.</p>
+            <figure>
+              <img src="food2.jpg" alt="A plate of poutine with fries, cheese curds and gravy" width="1200" height="801">
+              <figcaption class="img-note">Placeholder photo.</figcaption>
+            </figure>
+          </div>
+        </details>
+      </li>
+      <li class="menu-item">
+        <details>
+          <summary>
+            <span class="menu-no">04</span>
+            <span class="menu-name">Clubhouse Sandwich</span>
+            <span class="menu-price">$14.99</span>
+            <span class="menu-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="menu-detail">
+            <p>Triple-stacked turkey, bacon, lettuce and tomato with mayo on toasted bread. Comes with fries and a pickle on the side.</p>
+            <p class="note">Photo coming soon, placeholder in the meantime.</p>
+          </div>
+        </details>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<section class="visit" aria-labelledby="visit-heading">
+  <div class="visit-inner">
+    <h2 id="visit-heading">Come <span class="red">hungry.</span></h2>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Address</h3>
+        <p>215 Eugenie St W<br>Windsor, Ontario</p>
+      </div>
+      <div class="visit-card">
+        <h3>Phone</h3>
+        <p><a class="big" href="tel:+15199692233">(519) 969-2233</a></p>
+      </div>
+      <div class="visit-card">
+        <h3>Hours</h3>
+        <p>Call for hours. We will let you know when the grill is hot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <p>Best in Town Diner &middot; 215 Eugenie St W, Windsor ON &middot; <a href="tel:+15199692233">(519) 969-2233</a></p>
+    <p class="demo-line">Concept demo by Harbour &amp; Main. Photos are placeholders.</p>
+  </div>
+</footer>
+
+</body>
+</html>
