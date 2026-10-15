@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beacon Ale House | Gastropub in Amherstburg, Ontario</title>
+<meta name="description" content="Beacon Ale House is a gastropub at 239 Dalhousie St, Amherstburg. Ontario craft beer on tap, farm-to-table pub food, trivia the last Friday of every month.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#faf6ee; --paper-deep:#f1e9d8; --ink:#262019; --ink-soft:#5c5044;
+  --amber:#b4531f; --amber-deep:#8a3f14; --line:#d9cdb4; --card:#fffdf8;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:var(--paper);color:var(--ink);
+  line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+/* paper grain, static */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+.demo-bar{background:var(--ink);color:var(--paper);text-align:center;font-size:13.5px;padding:9px 16px;letter-spacing:.02em}
+.demo-bar strong{color:#e8b04b}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:50}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
+.brand{font-family:Fraunces,serif;font-weight:900;font-size:22px;letter-spacing:-0.01em}
+.brand small{display:block;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
+.call-btn{display:inline-block;background:var(--amber);color:#fff;text-decoration:none;font-weight:700;
+  padding:11px 22px;border-radius:999px;font-size:16px;border:2px solid var(--amber)}
+.call-btn:hover{background:var(--amber-deep);border-color:var(--amber-deep)}
+.hero{display:grid;gap:26px;padding:44px 0 36px}
+.hero h1{font-family:Fraunces,serif;font-weight:900;font-size:clamp(42px,9vw,84px);line-height:1.04;letter-spacing:-0.02em}
+.hero h1 em{font-style:italic;color:var(--amber-deep)}
+.hero p.lede{font-size:19px;color:var(--ink-soft);max-width:34em}
+.hero figure{border:1px solid var(--line);padding:10px;background:var(--card);transform:rotate(-1deg);box-shadow:0 10px 30px rgba(38,32,25,.10)}
+.hero figure img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
+.hero figcaption{font-size:13.5px;color:var(--ink-soft);padding:8px 4px 2px;font-style:italic}
+.rule{border:none;border-top:2px dashed var(--line);margin:8px 0}
+section{padding:34px 0}
+.kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber-deep);font-weight:700;margin-bottom:10px}
+h2{font-family:Fraunces,serif;font-weight:700;font-size:clamp(28px,5.5vw,44px);letter-spacing:-0.015em;line-height:1.12;margin-bottom:14px}
+.two-col{display:grid;gap:22px}
+@media(min-width:760px){.two-col{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1.05fr .95fr;align-items:center}}
+.menu-group{margin-bottom:26px}
+.menu-group h3{font-family:Fraunces,serif;font-size:21px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:12px}
+.dish{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dotted var(--line)}
+.dish:last-child{border-bottom:none}
+.dish b{font-weight:700}
+.dish span.desc{display:block;font-weight:400;color:var(--ink-soft);font-size:15px}
+.dish .price{white-space:nowrap;color:var(--ink-soft);font-size:15px;font-style:italic}
+.note{font-size:14px;color:var(--ink-soft);font-style:italic;margin-top:10px}
+/* tap board */
+.taps{background:var(--ink);color:var(--paper);border-radius:14px;padding:26px 22px;margin-top:6px}
+.taps h2{color:var(--paper)}
+.taps .kicker{color:#e8b04b}
+details.tap{border-top:1px solid #4a4036;padding:12px 4px}
+details.tap:last-child{border-bottom:1px solid #4a4036}
+details.tap summary{cursor:pointer;font-family:Fraunces,serif;font-size:19px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details.tap summary::-webkit-details-marker{display:none}
+details.tap summary .tag{font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#e8b04b;border:1px solid #6b5b45;border-radius:999px;padding:3px 10px;white-space:nowrap}
+details.tap p{color:#cfc4ae;font-size:15.5px;margin-top:8px;max-width:36em}
+details.tap summary:focus-visible{outline:2px solid #e8b04b;outline-offset:4px;border-radius:4px}
+.trivia{background:var(--paper-deep);border:1px solid var(--line);border-radius:14px;padding:26px 22px}
+.trivia p{max-width:38em}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;max-width:420px;font-size:16px}
+.hours-grid dt{color:var(--ink-soft)}
+.hours-grid dd{font-weight:700;text-align:right}
+.visit{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 22px}
+.visit address{font-style:normal;font-size:17px}
+.big-call{display:block;text-align:center;background:var(--amber);color:#fff;text-decoration:none;font-weight:700;
+  font-size:20px;padding:18px;border-radius:14px;margin:22px 0 8px;border:2px solid var(--amber)}
+.big-call:hover{background:var(--amber-deep);border-color:var(--amber-deep)}
+footer{border-top:1px solid var(--line);padding:26px 0 60px;font-size:14px;color:var(--ink-soft)}
+.sticky-call{position:fixed;bottom:0;left:0;right:0;z-index:55;background:var(--ink);color:#fff;text-align:center;
+  padding:13px;font-weight:700;font-size:17px;text-decoration:none;display:block}
+@media(min-width:760px){.sticky-call{display:none}}
+body{padding-bottom:52px}
+@media(min-width:760px){body{padding-bottom:0}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="demo-bar"><strong>Concept demo</strong> built by Harbour &amp; Main to show what a real Beacon Ale House site could look like. Not the business's actual website.</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand">Beacon Ale House<small>Amherstburg, Ontario</small></div>
+    <a class="call-btn" href="tel:+15197367500">Call (519) 736-7500</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Ontario craft beer, <em>poured on Dalhousie Street.</em></h1>
+      <p class="lede">A neighbourhood gastropub cooking farm-to-table food with ingredients from Windsor-Essex butchers, bakers, and growers, and pouring a rotating lineup of Ontario craft breweries.</p>
+      <p style="margin-top:18px"><a class="call-btn" href="tel:+15197367500">Call for a table</a></p>
+    </div>
+    <figure>
+      <img src="hero.jpg" alt="A frosty mug of craft beer" width="1200" height="900" fetchpriority="high">
+      <figcaption>Rotating Ontario taps, poured cold.</figcaption>
+    </figure>
+  </div>
+
+  <hr class="rule">
+
+  <section>
+    <p class="kicker">The kitchen</p>
+    <h2>Cooked in house, sourced close to home.</h2>
+    <div class="two-col">
+      <div>
+        <div class="menu-group">
+          <h3>To start</h3>
+          <div class="dish"><div><b>Chicken wings</b><span class="desc">Tossed in your pick of sauce, with ranch.</span></div></div>
+          <div class="dish"><div><b>Arancini rice balls</b><span class="desc">Jasmine rice, tomato coulis.</span></div></div>
+          <div class="dish"><div><b>Nachos</b><span class="desc">Loaded, baked, built for the table.</span></div></div>
+          <div class="dish"><div><b>Caesar salad</b><span class="desc">Crisp romaine, house dressing, also as a side.</span></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="menu-group">
+          <h3>Mains</h3>
+          <div class="dish"><div><b>Fish and chips</b><span class="desc">Big haddock fillet, hand-cut chips.</span></div></div>
+          <div class="dish"><div><b>The Beacon burger</b><span class="desc">Fresh ground beef, bacon, cheese, caramelized onions, fresh bun.</span></div></div>
+          <div class="dish"><div><b>Pulled pork po' boy</b><span class="desc">Slow pork, soft roll, house slaw.</span></div></div>
+          <div class="dish"><div><b>Fish tacos</b><span class="desc">With kale and sweet potato salad on the side.</span></div></div>
+        </div>
+      </div>
+    </div>
+    <p class="note">Dishes drawn from the Beacon's real menu and regulars' favourites. Full menu and daily features at the bar.</p>
+    <div class="two-col" style="margin-top:18px">
+      <figure style="border:1px solid var(--line);padding:10px;background:var(--card);transform:rotate(-.8deg)">
+        <img src="wings.jpg" alt="Crispy chicken wings with dip" width="1200" height="900" loading="lazy" style="width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover">
+        <figcaption style="font-size:13.5px;color:var(--ink-soft);padding:8px 4px 2px;font-style:italic">Wings, tossed to order.</figcaption>
+      </figure>
+      <figure style="border:1px solid var(--line);padding:10px;background:var(--card);transform:rotate(.8deg)">
+        <img src="burger.jpg" alt="Beacon-style burger on a wooden board" width="1200" height="900" loading="lazy" style="width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover">
+        <figcaption style="font-size:13.5px;color:var(--ink-soft);padding:8px 4px 2px;font-style:italic">The Beacon burger, fresh bun.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="taps" id="taps">
+    <p class="kicker">On tap now</p>
+    <h2>What is pouring this week.</h2>
+    <p style="color:#cfc4ae;max-width:38em;margin-bottom:14px">The tap list rotates through Ontario craft breweries. Tap a name for the story behind the pint.</p>
+    <details class="tap" open>
+      <summary>Brew Windsor Canadian Maple Brew <span class="tag">Guest tap</span></summary>
+      <p>From our neighbours at Brew Windsor. A smooth amber brewed with Canadian maple, welcomed to the taps this season.</p>
+    </details>
+    <details class="tap">
+      <summary>Walkerville Brewery Honest Lager <span class="tag">Local</span></summary>
+      <p>A Windsor classic. Clean, honest lager from Walkerville Brewery, a regular on our taps.</p>
+    </details>
+    <details class="tap">
+      <summary>FRANK Brewing Co. Rotator <span class="tag">Tecumseh</span></summary>
+      <p>FRANK's latest small batch out of Tecumseh. Ask your server what made the cut this week.</p>
+    </details>
+    <details class="tap">
+      <summary>Blueberry Blonde Ale <span class="tag">Seasonal</span></summary>
+      <p>The one regulars ask about by name. Light blonde ale with real blueberry, back when the season allows.</p>
+    </details>
+    <p class="note" style="color:#8f8471">Tap list changes often. Call ahead if you are coming for a specific pour.</p>
+  </section>
+
+  <section>
+    <div class="two-col" style="align-items:center">
+      <figure style="border:1px solid var(--line);padding:10px;background:var(--card);transform:rotate(1deg)">
+        <img src="bar.jpg" alt="Warm pub bar with a draught beer board" width="1200" height="900" loading="lazy" style="width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover">
+        <figcaption style="font-size:13.5px;color:var(--ink-soft);padding:8px 4px 2px;font-style:italic">The bar room on Dalhousie Street.</figcaption>
+      </figure>
+      <div>
+        <p class="kicker">Good to know</p>
+        <h2>Trivia night, last Friday of the month.</h2>
+        <p>Seriously Trivia takes over the bar room on the last Friday of every month. Grab your friends and clear your calendar. The rest of the month, expect a cozy room, a well-kept menu, and people who remember your usual.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit">
+    <p class="kicker">Find us</p>
+    <h2>239 Dalhousie Street, Amherstburg.</h2>
+    <address>
+      239 Dalhousie St, Amherstburg, ON N9V 1W6<br>
+      <a href="tel:+15197367500" style="color:var(--amber-deep);font-weight:700">(519) 736-7500</a> &middot; <a href="mailto:beaconalehouse@gmail.com" style="color:var(--amber-deep)">beaconalehouse@gmail.com</a>
+    </address>
+    <div style="margin-top:16px">
+      <dl class="hours-grid">
+        <dt>Monday to Wednesday</dt><dd>4pm - 9pm</dd>
+        <dt>Thursday to Saturday</dt><dd>11am - 11pm</dd>
+        <dt>Sunday</dt><dd>11am - 9pm</dd>
+      </dl>
+      <p class="note">Hours shift with the season. When in doubt, call.</p>
+    </div>
+    <a class="big-call" href="tel:+15197367500">Call (519) 736-7500</a>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Beacon Ale House, 239 Dalhousie St, Amherstburg, Ontario. Concept demo by Harbour &amp; Main. Menu items and tap list shown as examples based on publicly listed information.</p>
+  </div>
+</footer>
+<a class="sticky-call" href="tel:+15197367500">Call Beacon Ale House</a>
+</body>
+</html>

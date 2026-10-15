@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hometown Cookhouse | Essex, Ontario</title>
+<meta name="description" content="Home-style cooking in Essex, Ontario. Corned beef on rye, breakfast specials, generous portions, served like family.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f7f2e8; --paper-deep:#ece3d0; --ink:#20241f; --ink-soft:#4a4f45;
+    --rust:#b9541f; --rust-dark:#8f3e12; --cream:#fffdf8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"DM Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px}
+  h1,h2,h3,.serif{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:-0.01em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 26px}
+  .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--rust-dark)}
+  /* masthead */
+  .masthead{border-bottom:1px solid #d8cdb4;padding:14px 0}
+  .masthead .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+  .masthead .name{font-family:"DM Serif Display",serif;font-size:26px}
+  .masthead .meta{font-size:13.5px;color:var(--ink-soft)}
+  .masthead .meta a{color:var(--rust-dark);font-weight:700}
+  /* hero: editorial spread */
+  .hero{padding:70px 0 30px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+  @media(max-width:880px){.hero-grid{grid-template-columns:1fr;gap:34px}}
+  .hero .eyebrow{display:block;margin-bottom:18px}
+  h1{font-size:clamp(46px,6.4vw,84px);margin-bottom:22px}
+  h1 em{font-style:italic;color:var(--rust-dark)}
+  .standfirst{font-size:20px;line-height:1.65;color:var(--ink-soft);max-width:32em;margin-bottom:30px}
+  .standfirst::first-letter{font-family:"DM Serif Display",serif;font-size:3.4em;float:left;line-height:.82;padding:6px 10px 0 0;color:var(--rust-dark)}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;font-weight:700;text-decoration:none;padding:15px 30px;font-size:16.5px;transition:background .18s,color .18s}
+  .btn-solid{background:var(--ink);color:var(--paper)}
+  .btn-solid:hover{background:var(--rust-dark)}
+  .btn-line{border:2px solid var(--ink);color:var(--ink)}
+  .btn-line:hover{background:var(--ink);color:var(--paper)}
+  figure.hero-fig{margin:0;position:relative}
+  figure.hero-fig img{width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover}
+  figure.hero-fig figcaption{font-size:13.5px;color:var(--ink-soft);border-left:3px solid var(--rust);padding:8px 0 8px 14px;margin-top:12px;font-style:italic}
+  .margin-note{position:absolute;top:6%;right:-8px;background:var(--rust);color:#fff;font-size:13px;font-weight:700;padding:8px 14px;transform:rotate(3deg);letter-spacing:.04em}
+  /* pull quote */
+  .pull{padding:70px 0 20px}
+  .pull blockquote{font-family:"DM Serif Display",serif;font-size:clamp(28px,4.2vw,46px);line-height:1.3;max-width:20em;margin:0 auto;text-align:center}
+  .pull blockquote::before{content:"\201C";display:block;font-size:2.2em;color:var(--rust);line-height:.6;margin-bottom:18px}
+  .pull cite{display:block;text-align:center;margin-top:18px;font-style:normal;font-size:14.5px;color:var(--ink-soft);letter-spacing:.06em}
+  .pull cite strong{color:var(--ink)}
+  /* menu as chapters */
+  .menu{padding:60px 0}
+  .menu-head{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end;margin-bottom:44px;border-bottom:2px solid var(--ink);padding-bottom:20px}
+  @media(max-width:640px){.menu-head{grid-template-columns:1fr}}
+  .menu-head h2{font-size:clamp(36px,5vw,58px)}
+  .menu-head p{font-size:15px;color:var(--ink-soft);max-width:26em}
+  .chapter{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;margin-bottom:64px;align-items:start}
+  .chapter:nth-child(even){grid-template-columns:1.1fr .9fr}
+  .chapter:nth-child(even) .ch-img{order:2}
+  @media(max-width:820px){.chapter,.chapter:nth-child(even){grid-template-columns:1fr}.chapter:nth-child(even) .ch-img{order:0}}
+  .ch-img img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
+  .ch-img figcaption{font-size:13px;color:var(--ink-soft);margin-top:10px;font-style:italic}
+  .ch-kicker{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--rust-dark);margin-bottom:12px}
+  .chapter h3{font-size:clamp(30px,3.6vw,44px);margin-bottom:14px}
+  .chapter .body{color:var(--ink-soft);margin-bottom:22px;max-width:34em}
+  .dish-list{list-style:none;border-top:1px solid #d8cdb4}
+  .dish-list li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #d8cdb4;align-items:baseline}
+  .dish-list .n{font-weight:700}
+  .dish-list .n small{display:block;font-weight:400;font-size:14px;color:var(--ink-soft)}
+  .dish-list .p{font-family:"DM Serif Display",serif;font-size:20px;color:var(--rust-dark);white-space:nowrap}
+  /* facts band */
+  .facts{background:var(--ink);color:var(--paper);padding:64px 0}
+  .facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+  @media(max-width:820px){.facts .wrap{grid-template-columns:repeat(2,1fr)}}
+  .fact .num{font-family:"DM Serif Display",serif;font-size:44px;color:var(--rust);line-height:1}
+  .fact p{font-size:15px;color:#cfc6b2;margin-top:8px}
+  /* visit */
+  .visit{padding:70px 0}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--ink)}
+  @media(max-width:720px){.visit-grid{grid-template-columns:1fr}}
+  .visit-col{padding:40px 36px}
+  .visit-col:first-child{border-right:2px solid var(--ink);background:var(--cream)}
+  @media(max-width:720px){.visit-col:first-child{border-right:none;border-bottom:2px solid var(--ink)}}
+  .visit-col h3{font-size:30px;margin-bottom:18px}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:9px 0;border-bottom:1px solid #e2d7bd;font-size:16px}
+  .hours td:last-child{text-align:right;font-weight:700}
+  .hours tr.closed td{color:#a5977a}
+  .bigcall{display:block;background:var(--rust);color:#fff;text-align:center;font-weight:700;font-size:22px;text-decoration:none;padding:18px;margin-top:20px}
+  .bigcall:hover{background:var(--rust-dark)}
+  .bigcall small{display:block;font-size:14px;font-weight:400;opacity:.9}
+  .email-link{color:var(--rust-dark);font-weight:700}
+  footer{border-top:1px solid #d8cdb4;padding:34px 0;font-size:14px;color:var(--ink-soft)}
+  footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  footer a{color:var(--rust-dark)}
+  .demo-note{margin-top:14px;font-size:12.5px}
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation:none !important;transition:none !important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<div class="masthead">
+  <div class="wrap">
+    <div><span class="name">Hometown Cookhouse</span></div>
+    <div class="meta">51 Talbot St N, Essex &nbsp;|&nbsp; <a href="tel:+15199619685">(519) 961-9685</a></div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Essex, Ontario &middot; Home-style cooking</span>
+      <h1>Cooked like home, <em>served like family.</em></h1>
+      <p class="standfirst">The Hometown Cookhouse is a friendly, down-to-earth spot with a cozy diner feel. Home-cooked food in generous portions, breakfast specials worth getting up for, and an owner who makes every guest feel like one of the family.</p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="tel:+15199619685">Call (519) 961-9685</a>
+        <a class="btn btn-line" href="#menu">Read the menu</a>
+      </div>
+    </div>
+    <figure class="hero-fig">
+      <span class="margin-note" aria-hidden="true">regulars welcome</span>
+      <img src="assets/hero-roast.jpg" alt="Home-style roast dinner plate" width="1200" height="1200" fetchpriority="high">
+      <figcaption>Sunday-dinner cooking, seven days a week. Portions are generous, the coffee is hot.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="pull">
+  <div class="wrap">
+    <blockquote>The owner goes out of her way to make every guest feel like family.</blockquote>
+    <cite><strong>4.9 stars</strong> &nbsp;|&nbsp; what Essex keeps saying about this place</cite>
+  </div>
+</div>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="menu-head">
+      <div>
+        <p class="eyebrow" style="margin-bottom:12px">The menu</p>
+        <h2>Three chapters,<br>all comfort.</h2>
+      </div>
+      <p>Breakfast, lunch, and dinner, cooked the way it has always been cooked. Ask about the daily specials, they change with the day.</p>
+    </div>
+
+    <article class="chapter">
+      <figure class="ch-img">
+        <img src="assets/breakfast.jpg" alt="Fluffy pancakes with syrup for breakfast" width="736" height="920" loading="lazy">
+        <figcaption>Breakfast specials and omelettes, mornings done right.</figcaption>
+      </figure>
+      <div>
+        <p class="ch-kicker">Chapter one &middot; Breakfast</p>
+        <h3>Mornings at the Cookhouse</h3>
+        <p class="body">Incredible omelettes, breakfast specials, and home fries. The kind of breakfast that keeps regulars coming back through the door.</p>
+        <ul class="dish-list">
+          <li><span class="n">Cookhouse Breakfast Special<small>Eggs any style, home fries, toast, coffee</small></span><span class="p">$10.99</span></li>
+          <li><span class="n">Western Omelette<small>Ham, peppers, onion, cheese, home fries</small></span><span class="p">$12.99</span></li>
+          <li><span class="n">Pancake Stack<small>Three fluffy pancakes, maple syrup</small></span><span class="p">$9.99</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="chapter">
+      <figure class="ch-img">
+        <img src="assets/meatloaf.jpg" alt="Comfort food dinner with gravy" width="1024" height="1024" loading="lazy">
+        <figcaption>The plates people photograph before they eat.</figcaption>
+      </figure>
+      <div>
+        <p class="ch-kicker">Chapter two &middot; Lunch &amp; dinner</p>
+        <h3>The Home-Cooked Mains</h3>
+        <p class="body">The highly praised burger, corned beef on rye, fresh Greek salads, and daily home-style plates in portions that do not leave you hungry.</p>
+        <ul class="dish-list">
+          <li><span class="n">Cookhouse Burger<small>Hand-packed patty, all the fixings, fries</small></span><span class="p">$13.99</span></li>
+          <li><span class="n">Corned Beef on Rye<small>A house standout, piled high</small></span><span class="p">$12.99</span></li>
+          <li><span class="n">Greek Salad<small>Fresh, generous, with grilled chicken</small></span><span class="p">$13.99</span></li>
+          <li><span class="n">Roast Dinner Plate<small>Slow roast, mashed, veg, gravy</small></span><span class="p">$16.99</span></li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="facts" aria-label="Good to know">
+  <div class="wrap">
+    <div class="fact"><p class="num">4.9</p><p>Star rating from Essex diners</p></div>
+    <div class="fact"><p class="num">3</p><p>Meals a day: breakfast, lunch, dinner</p></div>
+    <div class="fact"><p class="num">7</p><p>Days of home cooking, closed Mondays</p></div>
+    <div class="fact"><p class="num">1</p><p>Owner who treats you like family</p></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div class="visit-col">
+        <p class="eyebrow" style="margin-bottom:12px">Hours</p>
+        <h3>When we're cooking</h3>
+        <table class="hours">
+          <tr class="closed"><td>Monday</td><td>Closed</td></tr>
+          <tr><td>Tuesday</td><td>9am, 2pm</td></tr>
+          <tr><td>Wednesday, Thursday</td><td>9am, 7:30pm</td></tr>
+          <tr><td>Friday, Saturday</td><td>9am, 8pm</td></tr>
+          <tr><td>Sunday</td><td>8:30am, 1pm</td></tr>
+        </table>
+      </div>
+      <div class="visit-col">
+        <p class="eyebrow" style="margin-bottom:12px">Find us</p>
+        <h3>51 Talbot St N, Essex</h3>
+        <p>Kid-friendly, wheelchair accessible, parking nearby. Come as you are.</p>
+        <a class="bigcall" href="tel:+15199619685">(519) 961-9685<small>Tap to call</small></a>
+        <p style="margin-top:14px">Prefer email? <a class="email-link" href="mailto:htcookhouse@outlook.com">htcookhouse@outlook.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Hometown Cookhouse</strong> &middot; 51 Talbot St N, Essex ON &middot; <a href="tel:+15199619685">(519) 961-9685</a></div>
+    <div>Closed Mondays</div>
+  </div>
+  <div class="wrap"><p class="demo-note">Concept demo built by Harbour &amp; Main. Menu items and prices shown are representative.</p></div>
+</footer>
+</body>
+</html>

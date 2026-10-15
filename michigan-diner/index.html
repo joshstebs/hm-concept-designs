@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michigan Diner | Essex, Ontario</title>
+<meta name="description" content="Retro 50s diner in Essex. Blue plate specials, broasted chicken, homemade meatloaf, creamy milkshakes, rock and roll.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Pacifico&family=Hanken+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fdf3df; --cream-deep:#f5e6c8; --red:#c8102e; --red-dark:#9c0b22;
+    --teal:#1f7a8c; --teal-dark:#155a67; --ink:#26211c; --chrome:#c9c9c9;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Hanken Grotesk",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px}
+  h1,h2,.heavy{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.02;text-transform:uppercase}
+  .script{font-family:"Pacifico",cursive;font-weight:400}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+  /* chrome bar */
+  .chrome{background:repeating-linear-gradient(135deg,#d7d7d7 0 14px,#bdbdbd 14px 28px);height:10px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+  .topbar{background:var(--ink);color:var(--cream);font-size:13.5px;text-align:center;padding:8px 14px;letter-spacing:.06em}
+  .topbar a{color:#ffd166;font-weight:700}
+  header.site{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:3px solid var(--ink)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+  .brand{font-family:"Archivo Black",sans-serif;font-size:22px;text-transform:uppercase}
+  .brand span{color:var(--red)}
+  .navlinks{display:flex;gap:20px;align-items:center}
+  .navlinks a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+  .callbtn{display:inline-block;background:var(--red);color:#fff !important;padding:10px 22px;border-radius:999px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);transition:transform .15s}
+  .callbtn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+  @media(max-width:640px){.navlinks a:not(.callbtn){display:none}}
+  /* hero */
+  .hero{padding:0 0 10px;position:relative}
+  .hero-inner{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+  @media(max-width:860px){.hero-inner{grid-template-columns:1fr}}
+  .hero-copy{background:var(--red);color:#fff;padding:64px 40px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+  .hero-copy::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 26px,rgba(0,0,0,.06) 26px 52px);pointer-events:none}
+  .hero-copy .script{font-size:clamp(22px,3vw,30px);color:#ffd166;margin-bottom:10px;transform:rotate(-2deg)}
+  .hero-copy h1{font-size:clamp(46px,6.5vw,78px);color:#fff;margin-bottom:16px}
+  .hero-copy h1 .outline{color:transparent;-webkit-text-stroke:2px #fff}
+  .hero-copy p{font-size:18px;max-width:30em;margin-bottom:26px;color:#ffe9d6}
+  .hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;font-weight:800;text-decoration:none;padding:14px 30px;border-radius:999px;border:3px solid var(--ink);font-size:17px;transition:transform .15s}
+  .btn-cream{background:var(--cream);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+  .btn-teal{background:var(--teal);color:#fff;box-shadow:4px 4px 0 var(--ink)}
+  .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+  .hero-img{position:relative;min-height:380px}
+  .hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .badge-star{position:absolute;top:26px;right:26px;width:130px;height:130px;background:var(--teal);border:3px solid var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;font-weight:800;font-size:14px;line-height:1.35;padding:12px;transform:rotate(8deg);clip-path:polygon(50% 0%,61% 12%,76% 6%,80% 21%,96% 21%,94% 37%,108% 45%,100% 58%,108% 71%,93% 74%,90% 90%,75% 87%,67% 100%,56% 89%,42% 95%,38% 80%,22% 80%,24% 64%,9% 58%,18% 46%,12% 32%,27% 30%,30% 14%,45% 19%,50% 4%);animation:spin 14s linear infinite}
+  @keyframes spin{to{transform:rotate(368deg)}}
+  /* marquee */
+  .marquee{background:var(--ink);color:var(--cream);overflow:hidden;white-space:nowrap;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:12px 0}
+  .marquee-track{display:inline-block;animation:scroll 26s linear infinite;font-family:"Archivo Black",sans-serif;font-size:20px;text-transform:uppercase;letter-spacing:.06em}
+  .marquee-track .dot{color:var(--red);padding:0 18px}
+  .marquee-track .teal{color:#7fd1de}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  /* sections */
+  section{padding:70px 0}
+  .sec-head{text-align:center;max-width:660px;margin:0 auto 40px}
+  .sec-head .script{font-size:26px;color:var(--red);transform:rotate(-2deg);display:inline-block;margin-bottom:8px}
+  .sec-head h2{font-size:clamp(32px,4.6vw,50px)}
+  .rule{width:120px;height:6px;background:repeating-linear-gradient(90deg,var(--red) 0 18px,var(--cream) 18px 26px,var(--teal) 26px 44px,var(--cream) 44px 52px);margin:18px auto 0;border:2px solid var(--ink);border-radius:99px}
+  /* specials */
+  .specials{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:820px){.specials{grid-template-columns:1fr}}
+  .ticket{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:26px 22px;position:relative;box-shadow:5px 5px 0 var(--cream-deep)}
+  .ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:26px;height:26px;background:var(--cream);border:2px solid var(--ink);border-radius:50%;transform:translateY(-50%)}
+  .ticket::before{left:-15px}.ticket::after{right:-15px}
+  .ticket .day{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-dark)}
+  .ticket h3{font-family:"Archivo Black",sans-serif;font-size:21px;text-transform:uppercase;margin:8px 0 6px}
+  .ticket p{font-size:15.5px}
+  .ticket .price{font-family:"Archivo Black",sans-serif;font-size:26px;color:var(--red);margin-top:10px}
+  /* menu table */
+  .menu-board{background:#fff;border:3px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:8px 8px 0 var(--red)}
+  .menu-cat{padding:30px 30px 10px}
+  .menu-cat h3{font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:24px;margin-bottom:4px}
+  .menu-cat h3 .script{font-family:"Pacifico",cursive;text-transform:none;font-size:20px;color:var(--teal-dark);margin-left:10px}
+  .mi{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:2px dotted #d9c9a8;align-items:baseline}
+  .mi:last-child{border-bottom:none}
+  .mi .n{font-weight:700;font-size:17px}
+  .mi .d{display:block;font-weight:400;font-size:14.5px;color:#6b5f4c}
+  .mi .p{font-family:"Archivo Black",sans-serif;font-size:19px;color:var(--red-dark);white-space:nowrap}
+  .menu-note{padding:6px 30px 30px;font-size:14.5px;color:#6b5f4c;font-style:italic}
+  /* visit */
+  .visit{background:var(--ink);color:var(--cream)}
+  .visit .sec-head h2{color:#fff}
+  .visit .sec-head .script{color:#ffd166}
+  .vgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media(max-width:700px){.vgrid{grid-template-columns:1fr}}
+  .vcard{background:#2e2a24;border:2px solid #4a443a;border-radius:14px;padding:30px}
+  .vcard h3{font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:22px;color:#ffd166;margin-bottom:14px}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:8px 0;border-bottom:1px dashed #4a443a;font-size:16px}
+  .hours td:last-child{text-align:right;font-weight:700;color:#fff}
+  .bigcall{display:block;text-align:center;background:var(--red);color:#fff;font-weight:800;font-size:23px;text-decoration:none;padding:18px;border-radius:14px;border:3px solid #000;margin-top:20px}
+  .bigcall small{display:block;font-size:14px;font-weight:500}
+  .perks{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .perk{font-size:13.5px;font-weight:700;border:2px solid #4a443a;border-radius:999px;padding:6px 14px;color:#ffd166}
+  footer{background:#1a1712;color:#a99e86;padding:36px 0;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer a{color:#ffd166}
+  .demo-note{margin-top:16px;font-size:12.5px;opacity:.6}
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation:none !important;transition:none !important}
+    html{scroll-behavior:auto}
+    .marquee-track{display:block;white-space:normal;text-align:center}
+    .badge-star{clip-path:none;border-radius:50%}
+  }
+</style>
+</head>
+<body>
+<div class="chrome" aria-hidden="true"></div>
+<div class="topbar">Blue Plate Specials served daily &nbsp;|&nbsp; <a href="tel:+15197767474">Call (519) 776-7474</a> for takeout or the drive-thru</div>
+<header class="site">
+  <div class="wrap nav">
+    <div class="brand">Michigan <span>Diner</span></div>
+    <nav class="navlinks">
+      <a href="#specials">Specials</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <a class="callbtn" href="tel:+15197767474">Call Now</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="script">The good old days are back in Essex</p>
+      <h1>Blue plates.<br><span class="outline">Milkshakes.</span><br>Rock &amp; roll.</h1>
+      <p>A retro neighbourhood diner serving old-fashioned favourites to the music of the 50s and 60s. Homemade food, big portions, prices from yesteryear.</p>
+      <div class="hero-btns">
+        <a class="btn btn-cream" href="tel:+15197767474">Call for Takeout</a>
+        <a class="btn btn-teal" href="#menu">See the Menu</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="assets/hero-shake.jpg" alt="Creamy milkshake with whipped cream and cherries in a retro diner" fetchpriority="high">
+      <div class="badge-star" aria-label="Blue plate specials daily">Blue plate specials daily</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Blue Plate Specials <span class="dot">★</span> <span class="teal">Creamy Milkshakes</span> <span class="dot">★</span> Broasted Chicken <span class="dot">★</span> <span class="teal">Homemade Meatloaf</span> <span class="dot">★</span> Rock &amp; Roll <span class="dot">★</span> Kids Menu $5.99 <span class="dot">★</span>&nbsp;</span><span>Blue Plate Specials <span class="dot">★</span> <span class="teal">Creamy Milkshakes</span> <span class="dot">★</span> Broasted Chicken <span class="dot">★</span> <span class="teal">Homemade Meatloaf</span> <span class="dot">★</span> Rock &amp; Roll <span class="dot">★</span> Kids Menu $5.99 <span class="dot">★</span>&nbsp;</span>
+  </div>
+</div>
+
+<section id="specials">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="script">fresh from the kitchen</span>
+      <h2>House Favourites</h2>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+    <div class="specials">
+      <article class="ticket">
+        <p class="day">Most ordered</p>
+        <h3>Broasted Chicken</h3>
+        <p>Two pieces, mixed, served with potato and coleslaw. Crispy outside, juicy inside.</p>
+        <p class="price">$12.99</p>
+      </article>
+      <article class="ticket">
+        <p class="day">Diner classic</p>
+        <h3>Mom's Meatloaf</h3>
+        <p>Lean ground beef and secret spices, served with gravy and your choice of 2 sides.</p>
+        <p class="price">$15.99</p>
+      </article>
+      <article class="ticket">
+        <p class="day">Worth the drive</p>
+        <h3>Falling-off-the-bone Ribs</h3>
+        <p>BBQ rib dinner basted in our own sauce, served with potato and coleslaw.</p>
+        <p class="price">$17.99</p>
+      </article>
+    </div>
+    <figure style="margin-top:44px;border:3px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:8px 8px 0 var(--teal)">
+      <img src="assets/meatloaf.webp" alt="Homemade meatloaf with brown gravy" width="1200" height="992" loading="lazy" style="width:100%;height:auto;display:block;max-height:420px;object-fit:cover">
+      <figcaption class="script" style="background:#fff;padding:14px 22px;font-size:19px;color:var(--red-dark)">Mom's meatloaf, gravy, two sides, $15.99. Just like the blue plate days.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="menu" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="script">the full lineup</span>
+      <h2>Diner Menu</h2>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+    <div class="menu-board">
+      <div class="menu-cat">
+        <h3>Blue Plate Specials <span class="script">served daily</span></h3>
+        <div class="mi"><div><span class="n">Mom's Meatloaf</span><span class="d">Lean ground beef, secret spices, gravy, 2 sides</span></div><span class="p">$15.99</span></div>
+        <div class="mi"><div><span class="n">Slow Roasted Beef</span><span class="d">Tender beef covered with gravy, 2 sides</span></div><span class="p">$17.99</span></div>
+        <div class="mi"><div><span class="n">Liver N'Onions</span><span class="d">Tender liver with bacon, onions, gravy, 2 sides</span></div><span class="p">$15.99</span></div>
+        <div class="mi"><div><span class="n">Old Fashioned Perogies</span><span class="d">Cheese perogies, sauteed onions, bacon bits, sour cream</span></div><span class="p">$12.99</span></div>
+        <div class="mi"><div><span class="n">Hot Turkey</span><span class="d">Open faced, served with gravy and 1 side</span></div><span class="p">$14.99</span></div>
+      </div>
+      <div class="menu-cat">
+        <h3>From the Fryer &amp; Grill <span class="script">big portions</span></h3>
+        <div class="mi"><div><span class="n">2pc Broasted Chicken</span><span class="d">Mixed, with potato and coleslaw</span></div><span class="p">$12.99</span></div>
+        <div class="mi"><div><span class="n">Fish N'Chips</span><span class="d">Lightly fried halibut, potato and coleslaw</span></div><span class="p">$18.99</span></div>
+        <div class="mi"><div><span class="n">Grilled NY Steak</span><span class="d">8 oz, cooked your way, 2 sides</span></div><span class="p">$19.99</span></div>
+        <div class="mi"><div><span class="n">Chicken Parmesan</span><span class="d">Baked with tomato sauce, pasta alfredo, soup or salad</span></div><span class="p">$17.99</span></div>
+        <div class="mi"><div><span class="n">Smothered Veal Cutlet</span><span class="d">Onion and mushrooms, gravy, 2 sides</span></div><span class="p">$17.99</span></div>
+        <div class="mi"><div><span class="n">Soup and Sandwich</span><span class="d">BLT, PLT or Western with homemade soup</span></div><span class="p">$13.99</span></div>
+      </div>
+      <p class="menu-note">Sides: soup, salad, fries, mashed, diner browns, mac and cheese, green beans, carrots. Kids 12 and under eat from the kids menu at $5.99.</p>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="script">come hungry</span>
+      <h2>Find the Diner</h2>
+    </div>
+    <div class="vgrid">
+      <div class="vcard">
+        <h3>Hours</h3>
+        <table class="hours">
+          <tr><td>Monday, Saturday</td><td>9am, 8pm</td></tr>
+          <tr><td>Tuesday, Friday</td><td>9am, 8pm</td></tr>
+          <tr><td>Wednesday, Thursday</td><td>9am, 8pm</td></tr>
+          <tr><td>Sunday</td><td>9am, 7:30pm</td></tr>
+        </table>
+        <div class="perks"><span class="perk">Drive-thru pickup</span><span class="perk">Banquet hall</span><span class="perk">Seniors specials</span><span class="perk">Kid friendly</span></div>
+      </div>
+      <div class="vcard">
+        <h3>27 Victoria Ave, Essex</h3>
+        <p style="margin-bottom:6px">Right in the heart of Essex. Look for the retro sign, stay for the milkshake.</p>
+        <a class="bigcall" href="tel:+15197767474">(519) 776-7474<small>Tap to call, takeout and drive-thru</small></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><strong class="heavy">Michigan Diner</strong><br>27 Victoria Ave, Essex ON &nbsp;|&nbsp; <a href="tel:+15197767474">(519) 776-7474</a></div>
+    <div>Mon,Sat 9am,8pm &nbsp;|&nbsp; Sun 9am,7:30pm</div>
+  </div>
+  <div class="wrap"><p class="demo-note">Concept demo built by Harbour &amp; Main. Menu items and prices from the diner's published menu.</p></div>
+</footer>
+<div class="chrome" aria-hidden="true"></div>
+</body>
+</html>

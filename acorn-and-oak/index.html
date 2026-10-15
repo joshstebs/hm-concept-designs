@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acorn and Oak Coffee Company | Essex, Ontario</title>
+<meta name="description" content="Micro-roastery and cafe in Essex. Small-batch roasts, seasonal lattes, and baking done fresh daily by Dave and Rachel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --oat:#f4efe5; --oat-deep:#e9e1d1; --espresso:#221a11; --espresso-soft:#4d4234;
+    --olive:#5c6b3e; --olive-dark:#46522e; --line:#ddd3bd;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Hanken Grotesk",system-ui,sans-serif;background:var(--oat);color:var(--espresso);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+  .mono{font-family:"JetBrains Mono",monospace}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 26px}
+  .label{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive-dark);font-weight:600}
+  /* header */
+  header.site{border-bottom:1px solid var(--line);background:var(--oat);position:sticky;top:0;z-index:50}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+  .brand{font-weight:800;font-size:20px;letter-spacing:-0.02em}
+  .brand span{color:var(--olive-dark)}
+  .navlinks{display:flex;gap:26px;align-items:center}
+  .navlinks a{color:var(--espresso);text-decoration:none;font-size:15px;font-weight:500}
+  .callpill{display:inline-block;background:var(--espresso);color:var(--oat) !important;font-weight:600;padding:10px 22px;border-radius:999px;font-size:15px}
+  @media(max-width:640px){.navlinks a:not(.callpill){display:none}}
+  /* hero */
+  .hero{padding:84px 0 70px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+  @media(max-width:880px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+  .hero .label{display:block;margin-bottom:20px}
+  h1{font-size:clamp(44px,6vw,76px);font-weight:800;letter-spacing:-0.035em;line-height:1.04;margin-bottom:20px}
+  h1 .accent{color:var(--olive-dark)}
+  .lede{font-size:19px;color:var(--espresso-soft);max-width:30em;margin-bottom:32px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;font-size:16px;padding:15px 30px;border-radius:999px;transition:background .18s}
+  .btn-dark{background:var(--espresso);color:var(--oat)}
+  .btn-dark:hover{background:var(--olive-dark)}
+  .btn-line{border:1.5px solid var(--espresso);color:var(--espresso)}
+  .btn-line:hover{background:var(--espresso);color:var(--oat)}
+  .hero-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:0 24px 60px -30px rgba(34,26,17,.35)}
+  .hero-card img{width:100%;height:auto;display:block;border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+  .hero-card .cap{display:flex;justify-content:space-between;padding:14px 8px 4px;font-size:14px;color:var(--espresso-soft)}
+  /* drinks: signature interaction */
+  .drinks{padding:30px 0 80px}
+  .sec-head{max-width:640px;margin-bottom:36px}
+  .sec-head .label{display:block;margin-bottom:14px}
+  h2{font-size:clamp(32px,4.4vw,52px);font-weight:800;letter-spacing:-0.03em;line-height:1.06;margin-bottom:12px}
+  .sec-sub{color:var(--espresso-soft);font-size:18px}
+  .drink-list{border-top:1px solid var(--line)}
+  .drink{border-bottom:1px solid var(--line)}
+  .drink-btn{width:100%;background:none;border:none;font:inherit;color:inherit;text-align:left;padding:22px 4px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;cursor:pointer}
+  .drink-btn .n{font-weight:800;font-size:21px;letter-spacing:-0.015em}
+  .drink-btn .n .mono{font-size:12px;color:var(--olive-dark);margin-right:12px}
+  .drink-btn .p{font-weight:600;font-size:18px;color:var(--espresso-soft)}
+  .drink-btn .hint{grid-column:1/-1;font-size:13.5px;color:var(--espresso-soft)}
+  .drink-notes{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .drink.open .drink-notes{max-height:220px}
+  .drink-notes-inner{padding:0 4px 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:640px){.drink-notes-inner{grid-template-columns:1fr}}
+  .note{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+  .note .k{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--olive-dark);margin-bottom:6px}
+  .note p{font-size:15px}
+  .drink-btn .chev{transition:transform .3s;font-size:14px;color:var(--olive-dark)}
+  .drink.open .chev{transform:rotate(180deg)}
+  /* story */
+  .story{background:var(--espresso);color:var(--oat);padding:80px 0}
+  .story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+  @media(max-width:880px){.story-grid{grid-template-columns:1fr;gap:36px}}
+  .story .label{color:#a9b98a}
+  .story h2{color:#fff;margin:14px 0 18px}
+  .story p{color:#cfc4ae;margin-bottom:16px;max-width:34em}
+  .timeline{margin-top:26px;border-top:1px solid #3a3226}
+  .trow{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid #3a3226;font-size:15.5px}
+  .trow .mono{color:#a9b98a;font-size:13px}
+  .story img{width:100%;height:auto;border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+  /* bake */
+  .bake{padding:80px 0}
+  .bake-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  @media(max-width:880px){.bake-grid{grid-template-columns:1fr;gap:36px}}
+  .bake img{width:100%;height:auto;border-radius:16px;aspect-ratio:1/1;object-fit:cover}
+  .bake .label{display:block;margin-bottom:14px}
+  .checklist{list-style:none;margin-top:22px}
+  .checklist li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline}
+  .checklist .dot{width:9px;height:9px;border-radius:50%;background:var(--olive);flex:none;transform:translateY(-1px)}
+  /* visit */
+  .visit{padding:0 0 90px}
+  .visit-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  @media(max-width:760px){.visit-card{grid-template-columns:1fr;padding:32px 26px}}
+  .visit-card h3{font-size:24px;font-weight:800;letter-spacing:-0.02em;margin-bottom:16px}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:9px 0;border-bottom:1px solid var(--oat-deep);font-size:16px}
+  .hours td:last-child{text-align:right;font-weight:600}
+  .hours tr.closed td{color:#a89a7d}
+  .bigcall{display:block;background:var(--olive);color:#fff;text-align:center;font-weight:600;font-size:20px;text-decoration:none;padding:17px;border-radius:14px;margin-top:20px}
+  .bigcall:hover{background:var(--olive-dark)}
+  .bigcall small{display:block;font-size:13.5px;font-weight:400;opacity:.9}
+  footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--espresso-soft)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--olive-dark)}
+  .demo-note{margin-top:12px;font-size:12.5px}
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation:none !important;transition:none !important}
+    html{scroll-behavior:auto}
+    .drink-notes{max-height:none}
+    .drink:not(.open) .drink-notes{display:none}
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <div class="brand">Acorn <span>&amp;</span> Oak</div>
+    <nav class="navlinks">
+      <a href="#drinks">Drinks</a>
+      <a href="#story">Our story</a>
+      <a href="#visit">Visit</a>
+      <a class="callpill" href="mailto:acornandoakcoffee@outlook.com">Say hello</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="label">Micro-roastery &middot; Essex, Ontario</span>
+      <h1>Roasted in Essex, <span class="accent">by Dave and Rachel.</span></h1>
+      <p class="lede">A husband-and-wife micro-roastery and cafe. Small-batch beans, seasonal drinks, and baking done fresh every day, served in the dining room or out on the sunny patio.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#drinks">See what's pouring</a>
+        <a class="btn btn-line" href="#visit">Hours &amp; location</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="assets/hero-latte.jpg" alt="Latte with art on a wooden cafe table" width="400" height="267" fetchpriority="high">
+      <div class="cap"><span>Today's roast, poured to order</span><span class="mono">est. 2022</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="drinks" id="drinks">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="label">The menu</span>
+      <h2>Drinks with a point of view.</h2>
+      <p class="sec-sub">Tap any drink for tasting notes. Everything is made to order, and the seasonal board changes with the weather.</p>
+    </div>
+    <div class="drink-list">
+      <div class="drink">
+        <button class="drink-btn" aria-expanded="false">
+          <span class="n"><span class="mono">01</span>Fall Latte</span><span class="p">$5.75</span>
+          <span class="chev" aria-hidden="true">v</span>
+          <span class="hint">Tap for tasting notes</span>
+        </button>
+        <div class="drink-notes"><div class="drink-notes-inner">
+          <div class="note"><p class="k">Tastes like</p><p>Warm spice, brown sugar, toasted oak</p></div>
+          <div class="note"><p class="k">The beans</p><p>Our house espresso roast, pulled fresh</p></div>
+          <div class="note"><p class="k">Pairs with</p><p>A salted chocolate chip espresso cookie</p></div>
+        </div></div>
+      </div>
+      <div class="drink">
+        <button class="drink-btn" aria-expanded="false">
+          <span class="n"><span class="mono">02</span>Apple Crumble Tea</span><span class="p">$4.95</span>
+          <span class="chev" aria-hidden="true">v</span>
+          <span class="hint">Tap for tasting notes</span>
+        </button>
+        <div class="drink-notes"><div class="drink-notes-inner">
+          <div class="note"><p class="k">Tastes like</p><p>Baked apple, cinnamon, buttery crumble</p></div>
+          <div class="note"><p class="k">Good to know</p><p>Caffeine-free, served hot or iced</p></div>
+          <div class="note"><p class="k">Pairs with</p><p>A ginger cookie, obviously</p></div>
+        </div></div>
+      </div>
+      <div class="drink">
+        <button class="drink-btn" aria-expanded="false">
+          <span class="n"><span class="mono">03</span>Cinnamon Toast Crunch Latte</span><span class="p">$6.25</span>
+          <span class="chev" aria-hidden="true">v</span>
+          <span class="hint">Tap for tasting notes</span>
+        </button>
+        <div class="drink-notes"><div class="drink-notes-inner">
+          <div class="note"><p class="k">Tastes like</p><p>Cereal milk, cinnamon sugar, vanilla</p></div>
+          <div class="note"><p class="k">The beans</p><p>Double shot of the house roast</p></div>
+          <div class="note"><p class="k">Pairs with</p><p>Nothing. It is dessert already</p></div>
+        </div></div>
+      </div>
+      <div class="drink">
+        <button class="drink-btn" aria-expanded="false">
+          <span class="n"><span class="mono">04</span>Pumpkin Smash</span><span class="p">$5.95</span>
+          <span class="chev" aria-hidden="true">v</span>
+          <span class="hint">Tap for tasting notes</span>
+        </button>
+        <div class="drink-notes"><div class="drink-notes-inner">
+          <div class="note"><p class="k">Tastes like</p><p>Roasted pumpkin, clove, dark caramel</p></div>
+          <div class="note"><p class="k">Good to know</p><p>Seasonal, gone when the leaves are</p></div>
+          <div class="note"><p class="k">Pairs with</p><p>The sunny patio, if there is one left</p></div>
+        </div></div>
+      </div>
+      <div class="drink">
+        <button class="drink-btn" aria-expanded="false">
+          <span class="n"><span class="mono">05</span>Cold Brew</span><span class="p">$4.75</span>
+          <span class="chev" aria-hidden="true">v</span>
+          <span class="hint">Tap for tasting notes</span>
+        </button>
+        <div class="drink-notes"><div class="drink-notes-inner">
+          <div class="note"><p class="k">Tastes like</p><p>Cocoa, cherry, clean finish</p></div>
+          <div class="note"><p class="k">The beans</p><p>Single-origin, steeped 18 hours</p></div>
+          <div class="note"><p class="k">Pairs with</p><p>Laptop work and long mornings</p></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div>
+      <img src="assets/beans.jpg" alt="Freshly roasted coffee beans" width="1024" height="690" loading="lazy">
+    </div>
+    <div>
+      <span class="label">Our story</span>
+      <h2>Two people, one roaster, no shortcuts.</h2>
+      <p>Dave and Rachel started with a coffee bar inside a fitness studio in January 2022. In May 2023 they bought a commercial building in Essex and built it into the cafe and roastery it is today.</p>
+      <p>They roast in small batches, bake everything fresh daily, and buy beans from farmers and producers who are paid a fair price. You will find them at the Amherstburg Farmer's Market too.</p>
+      <div class="timeline">
+        <div class="trow"><span class="mono">2022.01</span><span>Coffee bar opens inside REC Health &amp; Fitness, Essex</span></div>
+        <div class="trow"><span class="mono">2023.05</span><span>Dave and Rachel buy the building on Victoria Ave</span></div>
+        <div class="trow"><span class="mono">2023.07</span><span>The full cafe and roastery opens its doors</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bake">
+  <div class="wrap bake-grid">
+    <div>
+      <span class="label">From Rachel's oven</span>
+      <h2>Baked fresh, every single day.</h2>
+      <p class="sec-sub" style="margin-top:14px">Small-batch baking to go with the roast. When the case is empty, that's it until tomorrow.</p>
+      <ul class="checklist">
+        <li><span class="dot"></span><span><strong>Salted chocolate chip espresso cookies.</strong> The one people write reviews about.</span></li>
+        <li><span class="dot"></span><span><strong>Ginger cookies.</strong> Warm, chewy, gone by noon most days.</span></li>
+        <li><span class="dot"></span><span><strong>Seasonal bakes.</strong> They change with the roast board, ask what's in the case.</span></li>
+      </ul>
+    </div>
+    <div>
+      <img src="assets/cookies.webp" alt="Fresh chocolate chip cookies" width="2827" height="2827" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="visit-card">
+      <div>
+        <span class="label" style="display:block;margin-bottom:12px">Hours</span>
+        <h3>Come by for a cup</h3>
+        <table class="hours">
+          <tr class="closed"><td>Monday</td><td>Closed</td></tr>
+          <tr><td>Tuesday, Friday</td><td>7am, 2pm</td></tr>
+          <tr><td>Wednesday, Thursday</td><td>7am, 2pm</td></tr>
+          <tr><td>Saturday, Sunday</td><td>7am, 3pm</td></tr>
+        </table>
+      </div>
+      <div>
+        <span class="label" style="display:block;margin-bottom:12px">Find us</span>
+        <h3>23 Victoria Ave, Essex</h3>
+        <p style="color:var(--espresso-soft)">Dining room, sunny patio, takeout and delivery. Dogs welcome outside. Plenty of free parking.</p>
+        <a class="bigcall" href="mailto:acornandoakcoffee@outlook.com">acornandoakcoffee@outlook.com<small>Tap to say hello</small></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Acorn and Oak Coffee Company</strong> &middot; 23 Victoria Ave, Essex ON</div>
+    <div><a href="mailto:acornandoakcoffee@outlook.com">acornandoakcoffee@outlook.com</a></div>
+  </div>
+  <div class="wrap"><p class="demo-note">Concept demo built by Harbour &amp; Main. Menu items and prices shown are representative.</p></div>
+</footer>
+
+<script>
+(function(){
+  document.querySelectorAll('.drink-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.drink');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
