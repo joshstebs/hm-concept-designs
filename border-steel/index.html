@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Border Steel Limited, Blanchard Grinding &amp; Tool Steel, Windsor ON</title>
+<meta name="description" content="Blanchard grinding, flame cutting, and tool steel plate for the tool and mold industry. Windsor, Ontario. A DMS company.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1a1210;--bg2:#241a14;--amber:#ffb800;--rust:#c96a1e;--txt:#f5ede2;--mut:#b3a48f}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.banner{background:#0f0b08;color:#8a7a63;font-size:.72rem;letter-spacing:.04em;text-align:center;padding:.5rem 1rem;border-bottom:1px solid #3a2c1c}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+header.site{position:sticky;top:0;z-index:50;background:rgba(26,18,16,.94);backdrop-filter:blur(8px);border-bottom:1px solid #3a2c1c}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem}
+.brand{font-family:Anton,sans-serif;letter-spacing:.06em;font-size:1.05rem}
+.brand span{color:var(--amber)}
+.btn{display:inline-block;padding:.65rem 1.25rem;font-weight:700;text-decoration:none;font-size:.9rem}
+.btn-solid{background:var(--amber);color:#1a1210}
+.btn-ghost{border:1px solid var(--amber);color:var(--amber)}
+.hero{position:relative;background:linear-gradient(180deg,rgba(26,18,16,.55),rgba(26,18,16,.96)),url('hero.jpg') center/cover}
+.hero .wrap{padding:5rem 1.25rem 4rem}
+.kicker{color:var(--amber);font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;font-weight:700}
+h1{font-family:Anton,sans-serif;font-size:clamp(2.6rem,7vw,5rem);line-height:1;letter-spacing:.01em;margin:.9rem 0 1rem}
+h1 .a{color:var(--amber)}
+.lede{max-width:36rem;color:#e6d9c4;font-size:1.08rem}
+.dms{display:inline-block;margin-top:1.2rem;border:1px solid var(--amber);color:var(--amber);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:.45rem .9rem}
+section{padding:3.5rem 0}
+h2{font-family:Anton,sans-serif;font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:.02em;margin-bottom:.4rem}
+.sec-sub{color:var(--mut);margin-bottom:1.8rem;max-width:38rem}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.prod{background:var(--bg2);border:1px solid #3a2c1c;border-radius:4px;overflow:hidden;cursor:pointer;transition:transform .2s}
+.prod:hover{transform:translateY(-3px)}
+.prod .top{padding:1.5rem 1.4rem 1.2rem}
+.prod .no{font-family:Anton,sans-serif;color:var(--amber);font-size:.85rem;letter-spacing:.2em}
+.prod h3{font-family:Anton,sans-serif;font-size:1.35rem;letter-spacing:.02em;margin:.4rem 0 .4rem}
+.prod p{color:var(--mut);font-size:.92rem}
+.prod .more{max-height:0;overflow:hidden;transition:max-height .35s ease;color:#d8c9ae;font-size:.9rem}
+.prod.open .more{max-height:220px}
+.prod .more-inner{padding:0 1.4rem 1.4rem;border-top:1px dashed #3a2c1c;margin-top:1rem;padding-top:1rem}
+.prod .hint{color:var(--amber);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-top:.8rem;display:block}
+.band{background:linear-gradient(135deg,#2b1e12,#1a1210);border:1px solid #3a2c1c;border-radius:6px;padding:2.4rem}
+.band h2{color:var(--amber)}
+.band .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;margin-top:1.2rem}
+.band .fact b{display:block;font-family:Anton,sans-serif;letter-spacing:.03em;font-size:1.05rem;color:#fff}
+.band .fact span{font-size:.9rem;color:var(--mut)}
+.faq details{background:var(--bg2);border:1px solid #3a2c1c;border-radius:4px;margin-bottom:.6rem}
+.faq summary{padding:1rem 1.2rem;cursor:pointer;font-weight:700;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--amber)}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 1.2rem 1.2rem;color:var(--mut);font-size:.93rem}
+.quote{background:var(--bg2);border:1px solid #3a2c1c;border-radius:6px;padding:2.2rem}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:720px){.quote-grid{grid-template-columns:1fr}}
+label{display:block;font-size:.78rem;letter-spacing:.12em;color:var(--mut);margin:.9rem 0 .3rem;text-transform:uppercase}
+input,select,textarea{width:100%;padding:.75rem;border:1px solid #4a3826;background:#140e0a;color:#fff;font:inherit;border-radius:3px}
+textarea{min-height:110px}
+footer{border-top:1px solid #3a2c1c;padding:2rem 0;color:#8a7a63;font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="banner">Concept demo by Harbour &amp; Main. Photos are placeholders, not the business's own images.</div>
+<header class="site"><div class="wrap">
+<div class="brand">BORDER <span>STEEL</span></div>
+<div><a class="btn btn-ghost" href="tel:+15199660760" style="margin-right:.6rem">(519) 966-0760</a><a class="btn btn-solid" href="#quote">Request a quote</a></div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<p class="kicker">Windsor, Ontario · Since 1962</p>
+<h1>BIG STEEL.<br><span class="a">FLAT &amp; TRUE.</span></h1>
+<p class="lede">Blanchard grinding and flame cutting plus tool steel plate supply, serving the tool and mold industry across North America.</p>
+<span class="dms">A DMS company</span>
+</div></div>
+
+<section><div class="wrap">
+<h2 class="reveal">What the shop does</h2>
+<p class="sec-sub reveal">Tap any service for detail.</p>
+<div class="prods">
+<div class="prod reveal" tabindex="0"><div class="top"><div class="no">01</div><h3>Blanchard Grinding</h3><p>Large-format rotary surface grinding for plates and mold components.</p><span class="hint">Tap for detail +</span></div><div class="more"><div class="more-inner">Corner-to-corner grinding up to 153 inches, with capacity to 60 inches high, reported to be Canada's largest Blanchard grinder. Built for the big plates mold shops actually need.</div></div></div>
+<div class="prod reveal" tabindex="0"><div class="top"><div class="no">02</div><h3>Flame Cutting</h3><p>Heavy plate cut to shape, ready for grinding or machining.</p><span class="hint">Tap for detail +</span></div><div class="more"><div class="more-inner">Flame-cut blanks in the sizes tool and mold work demands, paired with in-house grinding so plate arrives flat and ready.</div></div></div>
+<div class="prod reveal" tabindex="0"><div class="top"><div class="no">03</div><h3>Tool Steel Plate</h3><p>Plate supply for the tool and mold trade.</p><span class="hint">Tap for detail +</span></div><div class="more"><div class="more-inner">Tool steel plate stocked and supplied to mold shops and steel producers across the North American customer base.</div></div></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="band reveal">
+<h2>Shop facts</h2>
+<div class="facts">
+<div class="fact"><b>Since 1962</b><span>Serving the tool and mold industry for over 60 years.</span></div>
+<div class="fact"><b>153" capacity</b><span>Corner-to-corner Blanchard grinding, among the largest in Canada.</span></div>
+<div class="fact"><b>A DMS company</b><span>Acquired by Diemould Service Co. (Canada) Ltd. in 2024; operates as its own entity.</span></div>
+<div class="fact"><b>North America</b><span>Customer base across the continent's tool and mold trade.</span></div>
+</div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap faq">
+<h2 class="reveal">Questions</h2><div style="height:1.2rem"></div>
+<details class="reveal"><summary>How large a plate can you grind?</summary><div class="a">Corner-to-corner grinding up to 153 inches, with work up to 60 inches high.</div></details>
+<details class="reveal"><summary>Is Border Steel still operating under its own name?</summary><div class="a">Yes. Border Steel was acquired by Diemould Service Co. (Canada) Ltd. in 2024 and continues to operate as a separate entity.</div></details>
+<details class="reveal"><summary>Do you sell plate as well as grind it?</summary><div class="a">Yes. Tool steel plate supply is part of the business alongside grinding and flame cutting.</div></details>
+</div></section>
+
+<section id="quote"><div class="wrap"><div class="quote reveal">
+<h2>Get a quote</h2>
+<p class="sec-sub">Send your plate size and tolerance. Or call <a href="tel:+15199660760" style="color:var(--amber)">(519) 966-0760</a>.</p>
+<div class="quote-grid">
+<form onsubmit="event.preventDefault();this.innerHTML='<p style=color:#ffb800>Thanks. This demo form does not send anything.</p>'">
+<label for="qn">Name</label><input id="qn" required>
+<label for="qc">Company</label><input id="qc">
+<label for="qp">Phone</label><input id="qp" type="tel">
+<label for="qt">Service needed</label><select id="qt"><option>Blanchard grinding</option><option>Flame cutting</option><option>Tool steel plate</option><option>Other</option></select>
+<label for="qm">Details</label><textarea id="qm" placeholder="Plate dimensions, material, tolerance..."></textarea>
+<div style="margin-top:1rem"><button class="btn btn-solid" type="submit">Send request</button></div>
+</form>
+<div>
+<h3 style="font-family:Anton,sans-serif;letter-spacing:.03em;margin-bottom:.6rem">Direct contact</h3>
+<p style="color:var(--mut)">Windsor, ON<br><br><a href="tel:+15199660760" style="color:var(--amber)">(519) 966-0760</a></p>
+</div>
+</div>
+</div></div></section>
+
+<footer><div class="wrap">
+<span>© 2026 Border Steel Limited concept demo</span>
+<span>Built as a starting point by Harbour &amp; Main · harbourandmain.com · (548) 561-0651</span>
+</div></footer>
+<script>
+document.querySelectorAll('.prod').forEach(function(p){
+  function t(){p.classList.toggle('open')}
+  p.addEventListener('click',t);
+  p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}});
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

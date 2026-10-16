@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unique Tool &amp; Gauge Inc., Precision Mouldmaking, Windsor ON</title>
+<meta name="description" content="Full-service mouldmaker since 1982. Injection mould design and build, aluminum production tooling, program management. Windsor, Ontario.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1628;--navy2:#0e1f38;--cyan:#7fd4ff;--paper:#f4f7fb;--ink:#101c30;--line:rgba(127,212,255,.22)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:#e8f1fb;font-family:Archivo,system-ui,sans-serif;line-height:1.6}
+.mono{font-family:"IBM Plex Mono",monospace}
+.banner{background:#06101f;color:#9fc3e8;font-size:.72rem;letter-spacing:.04em;text-align:center;padding:.5rem 1rem;border-bottom:1px solid var(--line)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+header.site{position:sticky;top:0;z-index:50;background:rgba(10,22,40,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:.8rem 1.25rem}
+.brand{font-weight:900;letter-spacing:.06em;font-size:.95rem;color:#fff}
+.brand span{color:var(--cyan)}
+nav.cta-row{display:flex;gap:.6rem;align-items:center}
+.btn{display:inline-block;padding:.65rem 1.2rem;border-radius:3px;font-weight:700;text-decoration:none;font-size:.9rem;letter-spacing:.02em}
+.btn-solid{background:var(--cyan);color:#062033}
+.btn-ghost{border:1px solid var(--cyan);color:var(--cyan)}
+.hero{position:relative;overflow:hidden;background:
+ linear-gradient(rgba(10,22,40,.82),rgba(10,22,40,.94)),
+ repeating-linear-gradient(0deg,transparent,transparent 39px,var(--line) 40px),
+ repeating-linear-gradient(90deg,transparent,transparent 39px,var(--line) 40px)}
+.hero .wrap{padding:4.5rem 1.25rem 3.5rem;position:relative}
+.kicker{color:var(--cyan);font-size:.78rem;letter-spacing:.28em;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:900;line-height:1.05;margin:.8rem 0 1rem;color:#fff}
+h1 .dim{color:var(--cyan)}
+.lede{max-width:34rem;color:#c3d6ec;font-size:1.05rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:1.6rem;font-size:.85rem;color:#9fc3e8}
+.hero-img{margin-top:2rem;border:1px solid var(--line);border-radius:4px;overflow:hidden;max-width:640px}
+.hero-img img{display:block;width:100%;height:auto}
+.cap{font-size:.72rem;color:#7e97b5;padding:.5rem .2rem}
+.dim-svg{position:absolute;right:-10px;top:24px;width:280px;opacity:.5;pointer-events:none}
+section{padding:3.5rem 0}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;color:#fff;margin-bottom:.4rem}
+.sec-sub{color:#9fc3e8;margin-bottom:1.8rem;max-width:38rem}
+.spec{border:1px solid var(--line);border-radius:4px;overflow:hidden;margin-bottom:2rem;background:var(--navy2)}
+.spec-head{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1rem;padding:.8rem 1.2rem;background:#13294d;color:var(--cyan);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase}
+.spec-row{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1rem;padding:1rem 1.2rem;border-top:1px solid var(--line);cursor:pointer;transition:background .2s}
+.spec-row:hover,.spec-row.active{background:#16305a}
+.spec-row .t{font-weight:700;color:#fff}
+.spec-row .d{color:#b9cfe8;font-size:.9rem}
+.spec-detail{display:none;padding:0 1.2rem 1.2rem;color:#9fc3e8;font-size:.92rem;border-top:1px dashed var(--line)}
+.spec-row.active + .spec-detail{display:block;padding-top:1rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.card{border:1px solid var(--line);border-radius:4px;padding:1.4rem;background:var(--navy2)}
+.card h3{color:var(--cyan);font-size:1.02rem;margin-bottom:.5rem}
+.card p{color:#b9cfe8;font-size:.92rem}
+.band{background:var(--paper);color:var(--ink);border-radius:6px;padding:2.2rem;margin:0}
+.band h2{color:var(--ink)}
+.band .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;margin-top:1.2rem}
+.band .fact b{display:block;font-size:1.05rem}
+.band .fact span{font-size:.88rem;color:#41546e}
+.steps{counter-reset:st;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.step{border:1px solid var(--line);border-radius:4px;padding:1.4rem;background:var(--navy2);position:relative}
+.step::before{counter-increment:st;content:"0" counter(st);font-family:"IBM Plex Mono",monospace;color:var(--cyan);font-size:.8rem;letter-spacing:.2em}
+.step h3{margin:.5rem 0;color:#fff}
+.step p{color:#b9cfe8;font-size:.92rem}
+.faq details{border:1px solid var(--line);border-radius:4px;margin-bottom:.6rem;background:var(--navy2)}
+.faq summary{padding:1rem 1.2rem;cursor:pointer;font-weight:700;color:#fff;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--cyan)}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 1.2rem 1.2rem;color:#b9cfe8;font-size:.93rem}
+.quote{background:var(--navy2);border:1px solid var(--line);border-radius:6px;padding:2.2rem}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:720px){.quote-grid{grid-template-columns:1fr}.spec-head,.spec-row{grid-template-columns:1fr;gap:.2rem}.dim-svg{display:none}}
+label{display:block;font-size:.8rem;letter-spacing:.08em;color:#9fc3e8;margin:.9rem 0 .3rem;text-transform:uppercase}
+input,select,textarea{width:100%;padding:.75rem;border:1px solid var(--line);border-radius:3px;background:#0a1628;color:#fff;font:inherit}
+textarea{min-height:110px}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:#7e97b5;font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="banner">Concept demo by Harbour &amp; Main. Photos are placeholders, not the business's own images.</div>
+<header class="site"><div class="wrap">
+<div class="brand">UNIQUE <span>TOOL &amp; GAUGE</span></div>
+<nav class="cta-row"><a class="btn btn-ghost" href="tel:+15197371159">(519) 737-1159</a><a class="btn btn-solid" href="#quote">Request a quote</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<svg class="dim-svg" viewBox="0 0 280 200" fill="none" stroke="#7fd4ff" stroke-width="1">
+<rect x="20" y="40" width="240" height="120"/><line x1="20" y1="20" x2="20" y2="180"/><line x1="260" y1="20" x2="260" y2="180"/>
+<line x1="20" y1="28" x2="260" y2="28"/><polygon points="20,28 32,24 32,32"/><polygon points="260,28 248,24 248,32"/>
+<text x="140" y="20" fill="#7fd4ff" stroke="none" font-size="11" text-anchor="middle" font-family="monospace">153.00</text>
+<circle cx="140" cy="100" r="34"/><circle cx="140" cy="100" r="4" fill="#7fd4ff"/>
+</svg>
+<p class="kicker mono">Windsor, Ontario · Est. 1982</p>
+<h1>Measured to the <span class="dim">micron.</span><br>Built for production.</h1>
+<p class="lede">Full-service mouldmaking: injection mould design and build, aluminum production tooling, and program management from concept through the life of the tool.</p>
+<div class="hero-meta mono"><span>1505 Moro Dr, Windsor ON</span><span>Automotive tooling</span><span>Honda Co-Management shop</span></div>
+<div class="hero-img"><img src="hero.jpg" alt="Caliper measuring a machined metal part" loading="eager"><div class="cap mono">Placeholder photo</div></div>
+</div></div>
+
+<section><div class="wrap">
+<h2 class="reveal">Capability spec sheet</h2>
+<p class="sec-sub reveal">Tap any line for detail. Every capability below reflects work the shop actually performs.</p>
+<div class="spec reveal">
+<div class="spec-head mono"><span>Capability</span><span>Scope</span><span>Notes</span></div>
+<div class="spec-row" tabindex="0"><span class="t">Injection mould design &amp; build</span><span class="d">Full service</span><span class="d">Concept to production</span></div>
+<div class="spec-detail">Moulds engineered and built in-house, with program management that follows the tool from first concept through its production life cycle.</div>
+<div class="spec-row" tabindex="0"><span class="t">Aluminum production tooling</span><span class="d">Specialist</span><span class="d">Automotive programs</span></div>
+<div class="spec-detail">An early pioneer of aluminum production tooling in the automotive industry, developed in direct collaboration with Honda. Chosen as one of two Honda Co-Management shops from more than 100 tool shops.</div>
+<div class="spec-row" tabindex="0"><span class="t">Program management</span><span class="d">End to end</span><span class="d">Single point of contact</span></div>
+<div class="spec-detail">One team owns the program from quote to production support, so timing, cost, and quality stay under one roof.</div>
+<div class="spec-row" tabindex="0"><span class="t">Gauge manufacturing</span><span class="d">Precision</span><span class="d">To print</span></div>
+<div class="spec-detail">Checking and measurement gauges built to print for production verification.</div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="band reveal">
+<h2>Why shops call Unique</h2>
+<div class="facts">
+<div class="fact"><b>Since 1982</b><span>Four decades of mouldmaking in Windsor-Essex.</span></div>
+<div class="fact"><b>Honda Co-Management</b><span>One of two shops selected from 100+ to build tools directly for Honda.</span></div>
+<div class="fact"><b>Aluminum pioneer</b><span>Helped develop aluminum production tooling for automotive with Honda.</span></div>
+<div class="fact"><b>Export reach</b><span>Mouldings ship to US and international customers.</span></div>
+</div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2 class="reveal">How a program runs</h2>
+<p class="sec-sub reveal">Three stages, one accountable team.</p>
+<div class="steps">
+<div class="step reveal"><h3>Quote &amp; design</h3><p>Send a print or a concept. Engineering reviews feasibility and returns a firm quote with timing.</p></div>
+<div class="step reveal"><h3>Build &amp; tryout</h3><p>The mould is machined, assembled, and tried out in-house before it ever ships.</p></div>
+<div class="step reveal"><h3>Production support</h3><p>Program management continues through the tool's production life, not just delivery day.</p></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap faq">
+<h2 class="reveal">Common questions</h2>
+<div style="height:1.2rem"></div>
+<details class="reveal"><summary>Do you work with aluminum tooling?</summary><div class="a">Yes. Aluminum production tooling is a specialty, developed in direct collaboration with Honda for automotive programs.</div></details>
+<details class="reveal"><summary>Can you manage a full program, not just build the mould?</summary><div class="a">Yes. Program management from concept through the production life of the tool is part of the standard offering.</div></details>
+<details class="reveal"><summary>Where are you located?</summary><div class="a">1505 Moro Dr, Windsor, Ontario, serving automotive customers in Canada, the US, and internationally.</div></details>
+</div></section>
+
+<section id="quote"><div class="wrap"><div class="quote reveal">
+<h2>Request a quote</h2>
+<p class="sec-sub">Send your print or project details. Prefer to talk? <a href="tel:+15197371159" style="color:var(--cyan)">Call (519) 737-1159</a>.</p>
+<div class="quote-grid">
+<form onsubmit="event.preventDefault();this.innerHTML='<p style=color:#7fd4ff>Thanks. This demo form does not send anything.</p>'">
+<label for="qn">Name</label><input id="qn" required>
+<label for="qc">Company</label><input id="qc">
+<label for="qp">Phone</label><input id="qp" type="tel">
+<label for="qt">Project type</label><select id="qt"><option>Injection mould build</option><option>Aluminum production tooling</option><option>Gauge build</option><option>Program management</option><option>Other</option></select>
+<label for="qm">Project details</label><textarea id="qm" placeholder="Part description, volumes, timing..."></textarea>
+<div style="margin-top:1rem"><button class="btn btn-solid" type="submit">Send request</button></div>
+</form>
+<div>
+<h3 style="color:#fff;margin-bottom:.6rem">Direct contact</h3>
+<p class="mono" style="color:#9fc3e8;font-size:.9rem">1505 Moro Dr RR 1<br>Windsor, ON N9A 6J3<br><br><a href="tel:+15197371159" style="color:var(--cyan)">(519) 737-1159</a><br><a href="http://www.unique-tool.com/" style="color:var(--cyan)">unique-tool.com</a></p>
+</div>
+</div>
+</div></div></section>
+
+<footer><div class="wrap">
+<span>© 2026 Unique Tool &amp; Gauge Inc. concept demo</span>
+<span class="mono">Built as a starting point by Harbour &amp; Main · harbourandmain.com · (548) 561-0651</span>
+</div></footer>
+
+<script>
+document.querySelectorAll('.spec-row').forEach(function(r){
+  function t(){var was=r.classList.contains('active');document.querySelectorAll('.spec-row').forEach(function(x){x.classList.remove('active')});if(!was)r.classList.add('active')}
+  r.addEventListener('click',t);
+  r.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}});
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

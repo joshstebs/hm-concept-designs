@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ennova Facades Inc., Architectural Facade Systems, Windsor ON</title>
+<meta name="description" content="Unitized curtain walls, passive house windows, louvers and solar shading, engineered for glazing contractors. Windsor, Ontario.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f8;--ink:#10222a;--teal:#0e7c86;--teal-d:#0a5c64;--mut:#5c6f78;--card:#ffffff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+.banner{background:var(--ink);color:#a9bdc4;font-size:.72rem;letter-spacing:.04em;text-align:center;padding:.5rem 1rem}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+header.site{position:sticky;top:0;z-index:50;background:rgba(244,246,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid #dde5e9}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem}
+.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.14em;font-size:.95rem}
+.brand span{color:var(--teal)}
+.btn{display:inline-block;padding:.65rem 1.25rem;font-weight:600;text-decoration:none;font-size:.9rem;border-radius:2px}
+.btn-solid{background:var(--teal);color:#fff}
+.btn-ghost{border:1px solid var(--teal);color:var(--teal-d)}
+.hero .wrap{padding:4.5rem 1.25rem 3rem}
+.kicker{color:var(--teal);font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600}
+h1{font-family:Manrope,sans-serif;font-weight:200;font-size:clamp(2.6rem,6.5vw,4.8rem);line-height:1.05;margin:.9rem 0 1.1rem;letter-spacing:-.01em}
+h1 strong{font-weight:800}
+.lede{max-width:36rem;color:var(--mut);font-size:1.08rem}
+.hero-img{margin-top:2.2rem;max-width:720px;border-radius:3px;overflow:hidden;box-shadow:0 18px 50px rgba(16,34,42,.14)}
+.hero-img img{display:block;width:100%;height:auto}
+.cap{font-size:.72rem;color:#8a9aa2;padding:.5rem .2rem}
+section{padding:3.5rem 0}
+h2{font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(1.6rem,3.2vw,2.2rem);letter-spacing:-.01em;margin-bottom:.4rem}
+.sec-sub{color:var(--mut);margin-bottom:1.8rem;max-width:38rem}
+.explorer{display:grid;grid-template-columns:280px 1fr;gap:1rem}
+@media(max-width:760px){.explorer{grid-template-columns:1fr}}
+.sys-list{display:flex;flex-direction:column;gap:.5rem}
+.sys-btn{text-align:left;background:var(--card);border:1px solid #dde5e9;border-radius:3px;padding:1rem 1.1rem;cursor:pointer;font:inherit;transition:border-color .2s,box-shadow .2s}
+.sys-btn b{display:block;font-family:Manrope,sans-serif;font-weight:800;font-size:.95rem}
+.sys-btn span{font-size:.82rem;color:var(--mut)}
+.sys-btn.active{border-color:var(--teal);box-shadow:0 0 0 2px rgba(14,124,134,.18)}
+.sys-btn.active b{color:var(--teal-d)}
+.sys-panel{background:var(--card);border:1px solid #dde5e9;border-radius:3px;padding:1.8rem;min-height:280px}
+.sys-panel h3{font-family:Manrope,sans-serif;font-weight:800;font-size:1.3rem;margin-bottom:.6rem}
+.sys-panel p{color:var(--mut);font-size:.95rem;max-width:34rem}
+.sys-panel ul{margin:1rem 0 0 1.1rem;color:var(--mut);font-size:.92rem}
+.sys-panel li{margin-bottom:.4rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2.5rem}
+.svc{background:var(--card);border:1px solid #dde5e9;border-radius:3px;padding:1.5rem}
+.svc h3{font-family:Manrope,sans-serif;font-weight:800;font-size:1rem;margin-bottom:.5rem}
+.svc p{color:var(--mut);font-size:.9rem}
+.band{background:var(--ink);color:#eef3f5;border-radius:4px;padding:2.4rem}
+.band h2{color:#fff}
+.band .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;margin-top:1.2rem}
+.band .fact b{display:block;font-family:Manrope,sans-serif;font-weight:800;color:#fff}
+.band .fact span{font-size:.88rem;color:#a9bdc4}
+.faq details{background:var(--card);border:1px solid #dde5e9;border-radius:3px;margin-bottom:.6rem}
+.faq summary{padding:1rem 1.2rem;cursor:pointer;font-weight:600;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--teal)}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 1.2rem 1.2rem;color:var(--mut);font-size:.93rem}
+.quote{background:var(--card);border:1px solid #dde5e9;border-radius:4px;padding:2.2rem;box-shadow:0 14px 40px rgba(16,34,42,.08)}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:720px){.quote-grid{grid-template-columns:1fr}}
+label{display:block;font-size:.78rem;letter-spacing:.1em;color:var(--mut);margin:.9rem 0 .3rem;text-transform:uppercase;font-weight:600}
+input,select,textarea{width:100%;padding:.75rem;border:1px solid #c9d4da;border-radius:3px;background:#fff;color:var(--ink);font:inherit}
+textarea{min-height:110px}
+footer{border-top:1px solid #dde5e9;padding:2rem 0;color:#8a9aa2;font-size:.85rem;margin-top:1rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="banner">Concept demo by Harbour &amp; Main. Photos are placeholders, not the business's own images.</div>
+<header class="site"><div class="wrap">
+<div class="brand">ENNOVA <span>FACADES</span></div>
+<div><a class="btn btn-ghost" href="tel:+15199691740" style="margin-right:.6rem">(519) 969-1740</a><a class="btn btn-solid" href="#quote">Design assistance</a></div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<p class="kicker">Windsor, Ontario · Facade engineering</p>
+<h1>The building <strong>envelope,</strong><br>engineered as a system.</h1>
+<p class="lede">Facade products designed and manufactured for the glazing contractor market: curtain walls, window systems, louvers, and shading, with engineering support from concept to install.</p>
+<div class="hero-img"><img src="hero.jpg" alt="Modern glass building facade" loading="eager"><div class="cap">Placeholder photo</div></div>
+</div></div>
+
+<section><div class="wrap">
+<h2 class="reveal">Facade systems</h2>
+<p class="sec-sub reveal">Select a system to see what it covers. Every system is designed and manufactured in Windsor.</p>
+<div class="explorer reveal">
+<div class="sys-list" role="tablist">
+<button class="sys-btn active" data-sys="curtain"><b>Unitized curtain walls</b><span>Pre-assembled facade units</span></button>
+<button class="sys-btn" data-sys="passive"><b>Passive house windows</b><span>High-performance fenestration</span></button>
+<button class="sys-btn" data-sys="louvers"><b>Architectural louvers</b><span>Ventilation with intent</span></button>
+<button class="sys-btn" data-sys="shading"><b>Solar shading</b><span>Light, controlled</span></button>
+<button class="sys-btn" data-sys="infill"><b>Infill panels</b><span>Insulated spandrel solutions</span></button>
+</div>
+<div class="sys-panel" id="sysPanel">
+<h3>Unitized curtain walls</h3>
+<p>Fully pre-assembled facade units, engineered and manufactured for fast, repeatable installation on site. Designed to integrate with the project's structural and glazing strategy.</p>
+<ul><li>Engineered per project, not catalog-only</li><li>Manufactured for glazing contractors</li><li>Design assistance from early concept</li></ul>
+</div>
+</div>
+<div class="grid3">
+<div class="svc reveal"><h3>Design assistance</h3><p>Architectural design assistance and engineering services alongside product supply.</p></div>
+<div class="svc reveal"><h3>Manufacturing</h3><p>Facade products built in Windsor for North American projects.</p></div>
+<div class="svc reveal"><h3>Glazing market focus</h3><p>Products made for glazing contractors, not general distribution.</p></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="band reveal">
+<h2>Company facts</h2>
+<div class="facts">
+<div class="fact"><b>Founded 2016</b><span>Spun out of established design and manufacturing divisions.</span></div>
+<div class="fact"><b>$4.5M FedDev funding</b><span>2026 expansion supporting new products and capacity.</span></div>
+<div class="fact"><b>Windsor made</b><span>620 Sprucewood Ave, designed and manufactured locally.</span></div>
+<div class="fact"><b>North America</b><span>Serving the glazing contractor market continent-wide.</span></div>
+</div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap faq">
+<h2 class="reveal">Questions</h2><div style="height:1.2rem"></div>
+<details class="reveal"><summary>Do you work directly with architects?</summary><div class="a">Yes. Architectural design assistance and engineering services are part of the offering, alongside manufactured systems.</div></details>
+<details class="reveal"><summary>What products do you manufacture?</summary><div class="a">Unitized curtain walls, passive house window systems, insulated infill panels, architectural louvers, and solar shading systems.</div></details>
+<details class="reveal"><summary>Where are you located?</summary><div class="a">620 Sprucewood Ave, Windsor, Ontario.</div></details>
+</div></section>
+
+<section id="quote"><div class="wrap"><div class="quote reveal">
+<h2>Talk to engineering</h2>
+<p class="sec-sub">Bring a project or a concept. Or call <a href="tel:+15199691740" style="color:var(--teal-d)">(519) 969-1740</a>.</p>
+<div class="quote-grid">
+<form onsubmit="event.preventDefault();this.innerHTML='<p style=color:#0e7c86>Thanks. This demo form does not send anything.</p>'">
+<label for="qn">Name</label><input id="qn" required>
+<label for="qc">Company</label><input id="qc">
+<label for="qp">Phone</label><input id="qp" type="tel">
+<label for="qt">System of interest</label><select id="qt"><option>Unitized curtain wall</option><option>Passive house windows</option><option>Architectural louvers</option><option>Solar shading</option><option>Infill panels</option><option>Design assistance</option></select>
+<label for="qm">Project details</label><textarea id="qm" placeholder="Project location, scale, timeline..."></textarea>
+<div style="margin-top:1rem"><button class="btn btn-solid" type="submit">Send request</button></div>
+</form>
+<div>
+<h3 style="font-family:Manrope,sans-serif;font-weight:800;margin-bottom:.6rem">Direct contact</h3>
+<p style="color:var(--mut)">620 Sprucewood Ave<br>Windsor, ON N9C 0B2<br><br><a href="tel:+15199691740" style="color:var(--teal-d)">(519) 969-1740</a><br><a href="http://www.ennovafacades.com/" style="color:var(--teal-d)">ennovafacades.com</a></p>
+</div>
+</div>
+</div></div></section>
+
+<footer><div class="wrap">
+<span>© 2026 Ennova Facades Inc. concept demo</span>
+<span>Built as a starting point by Harbour &amp; Main · harbourandmain.com · (548) 561-0651</span>
+</div></footer>
+<script>
+var DATA={
+curtain:{t:"Unitized curtain walls",d:"Fully pre-assembled facade units, engineered and manufactured for fast, repeatable installation on site. Designed to integrate with the project's structural and glazing strategy.",l:["Engineered per project, not catalog-only","Manufactured for glazing contractors","Design assistance from early concept"]},
+passive:{t:"Passive house window systems",d:"High-performance window systems engineered for airtight, energy-efficient envelopes, including passive house targets.",l:["Thermal performance engineered in","Suited to low-energy building standards","Pairs with curtain wall and infill systems"]},
+louvers:{t:"Architectural louvers",d:"Ventilation louvers designed as architectural elements, balancing airflow, weather protection, and appearance.",l:["Profiles to suit the facade design","Weather-rated performance","Coordinated with shading systems"]},
+shading:{t:"Solar shading systems",d:"Architectural shading that controls solar gain and glare while keeping the facade's design intent intact.",l:["Fixed and project-specific configurations","Daylight and glare control","Engineered with the envelope team"]},
+infill:{t:"Insulated infill panels",d:"Insulated spandrel and infill panels that close out the facade between vision areas with consistent thermal performance.",l:["Insulated cores for thermal continuity","Finishes matched to adjacent systems","Made for unitized and stick assemblies"]}};
+var panel=document.getElementById('sysPanel');
+document.querySelectorAll('.sys-btn').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.sys-btn').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    var s=DATA[b.getAttribute('data-sys')];
+    panel.innerHTML='<h3>'+s.t+'</h3><p>'+s.d+'</p><ul>'+s.l.map(function(i){return '<li>'+i+'</li>'}).join('')+'</ul>';
+  });
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

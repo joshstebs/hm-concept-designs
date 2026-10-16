@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>South Essex Fabricating Inc., Greenhouses &amp; Industrial Construction, Kingsville ON</title>
+<meta name="description" content="Turnkey greenhouse design and construction plus industrial steel buildings via Enqor. Custom steel fabrication. Kingsville, Ontario.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0e10;--bg2:#161619;--yel:#ffd400;--blu:#2e9bff;--txt:#f4f2ec;--mut:#a09a8c;--line:#26262b}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.banner{background:#08080a;color:#6e6a5e;font-size:.72rem;letter-spacing:.04em;text-align:center;padding:.5rem 1rem;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+header.site{position:sticky;top:0;z-index:50;background:rgba(14,14,16,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.25rem}
+.brand{font-family:Anton,sans-serif;letter-spacing:.06em;font-size:1.05rem}
+.brand span{color:var(--yel)}
+.btn{display:inline-block;padding:.65rem 1.25rem;font-weight:700;text-decoration:none;font-size:.9rem}
+.btn-solid{background:var(--yel);color:#0e0e10}
+.btn-ghost{border:1px solid var(--yel);color:var(--yel)}
+.hero{position:relative;overflow:hidden;min-height:78vh;display:flex;align-items:center}
+#sparks{position:absolute;inset:0;width:100%;height:100%}
+.hero-inner{position:relative;z-index:2;width:100%}
+.hero .wrap{padding:4rem 1.25rem}
+.kicker{color:var(--yel);font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;font-weight:700}
+h1{font-family:Anton,sans-serif;font-size:clamp(2.6rem,7vw,5rem);line-height:1;letter-spacing:.01em;margin:.9rem 0 1rem}
+h1 .y{color:var(--yel)}
+.lede{max-width:36rem;color:#d8d2c2;font-size:1.08rem}
+.pausebtn{position:absolute;right:1.25rem;bottom:1rem;z-index:3;background:rgba(14,14,16,.7);border:1px solid var(--line);color:var(--mut);font-size:.75rem;padding:.4rem .8rem;border-radius:2px;cursor:pointer;letter-spacing:.08em}
+section{padding:3.5rem 0}
+h2{font-family:Anton,sans-serif;font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:.02em;margin-bottom:.4rem}
+.sec-sub{color:var(--mut);margin-bottom:1.8rem;max-width:38rem}
+.divtabs{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.divtab{background:var(--bg2);border:1px solid var(--line);color:var(--txt);font:inherit;font-weight:700;padding:.8rem 1.4rem;cursor:pointer;border-radius:3px}
+.divtab.active{border-color:var(--yel);color:var(--yel)}
+.divpanel{display:none;background:var(--bg2);border:1px solid var(--line);border-radius:4px;padding:2rem}
+.divpanel.active{display:block}
+.divpanel h3{font-family:Anton,sans-serif;font-size:1.4rem;letter-spacing:.02em;margin-bottom:.8rem}
+.divpanel h3 .y{color:var(--yel)}
+.divpanel h3 .b{color:var(--blu)}
+.divpanel p{color:var(--mut);max-width:40rem;margin-bottom:1rem}
+.divpanel ul{margin:0 0 0 1.1rem;color:var(--mut)}
+.divpanel li{margin-bottom:.45rem}
+.hero-img{margin-top:2.5rem;max-width:680px;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.hero-img img{display:block;width:100%;height:auto}
+.cap{font-size:.72rem;color:#6e6a5e;padding:.5rem .2rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2.2rem}
+.svc{background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--yel);border-radius:3px;padding:1.4rem}
+.svc h3{font-size:1rem;margin-bottom:.5rem;color:#fff}
+.svc p{color:var(--mut);font-size:.9rem}
+.band{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:2.4rem}
+.band h2{color:#fff}
+.band .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;margin-top:1.2rem}
+.band .fact b{display:block;font-family:Anton,sans-serif;letter-spacing:.03em;color:var(--yel)}
+.band .fact span{font-size:.88rem;color:var(--mut)}
+.faq details{background:var(--bg2);border:1px solid var(--line);border-radius:4px;margin-bottom:.6rem}
+.faq summary{padding:1rem 1.2rem;cursor:pointer;font-weight:700;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--yel)}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 1.2rem 1.2rem;color:var(--mut);font-size:.93rem}
+.quote{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:2.2rem}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:720px){.quote-grid{grid-template-columns:1fr}}
+label{display:block;font-size:.78rem;letter-spacing:.12em;color:var(--mut);margin:.9rem 0 .3rem;text-transform:uppercase}
+input,select,textarea{width:100%;padding:.75rem;border:1px solid #38383f;background:#0e0e10;color:#fff;font:inherit;border-radius:3px}
+textarea{min-height:110px}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:#6e6a5e;font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="banner">Concept demo by Harbour &amp; Main. Photos are placeholders, not the business's own images.</div>
+<header class="site"><div class="wrap">
+<div class="brand">SEF <span>·</span> SOUTH ESSEX FABRICATING</div>
+<div><a class="btn btn-ghost" href="tel:+15193225995" style="margin-right:.6rem">(519) 322-5995</a><a class="btn btn-solid" href="#quote">Get a quote</a></div>
+</div></header>
+
+<div class="hero">
+<canvas id="sparks" aria-hidden="true"></canvas>
+<div class="hero-inner"><div class="wrap">
+<p class="kicker">Kingsville, Ontario · Design-build</p>
+<h1>WE BUILD<br><span class="y">WHAT GROWS</span><br>AND WHAT MAKES.</h1>
+<p class="lede">Turnkey greenhouse design and construction across North America, plus industrial and commercial steel buildings through the Enqor division, all backed by in-house custom steel fabrication.</p>
+</div></div>
+<button class="pausebtn" id="pauseBtn" aria-pressed="false">Pause motion</button>
+</div>
+
+<section><div class="wrap">
+<h2 class="reveal">Two divisions, one builder</h2>
+<p class="sec-sub reveal">Select a division. Both are designed, engineered, and built by the same vertically integrated team.</p>
+<div class="divtabs reveal" role="tablist">
+<button class="divtab active" data-div="sef" role="tab">SEF Greenhouses</button>
+<button class="divtab" data-div="enqor" role="tab">Enqor Industrial</button>
+</div>
+<div class="divpanel active reveal" id="panel-sef">
+<h3><span class="y">SEF</span> · Greenhouse construction</h3>
+<p>Complete greenhouse projects: design, engineering, construction, screening systems, expansions, and retrofits for growers across North America.</p>
+<ul><li>Turnkey greenhouse design and build, e.g. a 12-acre tomato greenhouse in Kingsville</li><li>Screening system installation and retrofits</li><li>Expansions for growing operations</li></ul>
+</div>
+<div class="divpanel reveal" id="panel-enqor">
+<h3><span class="b">Enqor</span> · Industrial &amp; commercial</h3>
+<p>Design-build industrial and commercial construction, backed by custom steel fabrication.</p>
+<ul><li>Industrial facilities, e.g. a 77,000 sq ft manufacturing building completed 2026</li><li>Commercial steel building construction</li><li>Custom structural steel fabrication</li></ul>
+</div>
+<div class="hero-img reveal"><img src="hero.jpg" alt="Welder with sparks flying in a fabrication shop" loading="lazy"><div class="cap">Placeholder photo</div></div>
+<div class="grid3">
+<div class="svc reveal"><h3>Turnkey greenhouses</h3><p>Full design-build greenhouse projects for growers.</p></div>
+<div class="svc reveal"><h3>Retrofits &amp; expansions</h3><p>Screening, expansions, and upgrades to existing ranges.</p></div>
+<div class="svc reveal"><h3>Industrial buildings</h3><p>Design-build manufacturing and commercial facilities via Enqor.</p></div>
+<div class="svc reveal"><h3>Steel fabrication</h3><p>Custom structural steel fabrication supporting every project.</p></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="band reveal">
+<h2>Company facts</h2>
+<div class="facts">
+<div class="fact"><b>TURNKEY</b><span>Single contract from design through construction.</span></div>
+<div class="fact"><b>12-ACRE BUILDS</b><span>Greenhouse projects at commercial growing scale.</span></div>
+<div class="fact"><b>ENQOR DIVISION</b><span>Industrial and commercial construction arm.</span></div>
+<div class="fact"><b>2025 SPINKS DR</b><span>Kingsville, Ontario N9Y 2E5.</span></div>
+</div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap faq">
+<h2 class="reveal">Questions</h2><div style="height:1.2rem"></div>
+<details class="reveal"><summary>Do you only build greenhouses?</summary><div class="a">No. Greenhouses are the core, and the Enqor division builds industrial and commercial facilities as well.</div></details>
+<details class="reveal"><summary>Do you handle retrofits?</summary><div class="a">Yes. Screening system installation, retrofits, and expansions for existing greenhouse operations.</div></details>
+<details class="reveal"><summary>Where are you located?</summary><div class="a">2025 Spinks Dr, Kingsville, Ontario, serving growers and industrial clients across North America.</div></details>
+</div></section>
+
+<section id="quote"><div class="wrap"><div class="quote reveal">
+<h2>Get a quote</h2>
+<p class="sec-sub">Describe your project. Or call <a href="tel:+15193225995" style="color:var(--yel)">(519) 322-5995</a>.</p>
+<div class="quote-grid">
+<form onsubmit="event.preventDefault();this.innerHTML='<p style=color:#ffd400>Thanks. This demo form does not send anything.</p>'">
+<label for="qn">Name</label><input id="qn" required>
+<label for="qc">Company</label><input id="qc">
+<label for="qp">Phone</label><input id="qp" type="tel">
+<label for="qt">Project type</label><select id="qt"><option>New greenhouse</option><option>Greenhouse retrofit / expansion</option><option>Industrial building (Enqor)</option><option>Steel fabrication</option><option>Other</option></select>
+<label for="qm">Project details</label><textarea id="qm" placeholder="Acreage or square footage, location, timeline..."></textarea>
+<div style="margin-top:1rem"><button class="btn btn-solid" type="submit">Send request</button></div>
+</form>
+<div>
+<h3 style="font-family:Anton,sans-serif;letter-spacing:.03em;margin-bottom:.6rem">Direct contact</h3>
+<p style="color:var(--mut)">2025 Spinks Dr<br>Kingsville, ON N9Y 2E5<br><br><a href="tel:+15193225995" style="color:var(--yel)">(519) 322-5995</a><br><a href="mailto:sales@sef.ca" style="color:var(--yel)">sales@sef.ca</a><br><a href="https://sef.ca" style="color:var(--yel)">sef.ca</a></p>
+</div>
+</div>
+</div></div></section>
+
+<footer><div class="wrap">
+<span>© 2026 South Essex Fabricating Inc. concept demo</span>
+<span>Built as a starting point by Harbour &amp; Main · harbourandmain.com · (548) 561-0651</span>
+</div></footer>
+<script>
+(function(){
+  var cv=document.getElementById('sparks'),ctx=cv.getContext('2d'),W,H,parts=[],running=true;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight}
+  size();window.addEventListener('resize',size);
+  function spawn(){return{x:Math.random()*W,y:H*0.55+Math.random()*H*0.45,vx:(Math.random()-.5)*1.6,vy:-Math.random()*2.4-0.6,life:1,sz:Math.random()*2.2+0.6,c:Math.random()<.75?'255,212,0':'46,155,255'}}
+  for(var i=0;i<90;i++){var p=spawn();p.life=Math.random();parts.push(p)}
+  function frame(){
+    if(!running){requestAnimationFrame(frame);return}
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<parts.length;i++){var p=parts[i];
+      p.x+=p.vx;p.y+=p.vy;p.vy+=0.02;p.life-=0.008;
+      if(p.life<=0||p.y>H){parts[i]=spawn();continue}
+      ctx.fillStyle='rgba('+p.c+','+(p.life*0.9)+')';
+      ctx.fillRect(p.x,p.y,p.sz,p.sz);
+    }
+    requestAnimationFrame(frame);
+  }
+  if(!reduced){frame()}
+  var btn=document.getElementById('pauseBtn');
+  btn.addEventListener('click',function(){
+    running=!running;btn.setAttribute('aria-pressed',String(!running));
+    btn.textContent=running?'Pause motion':'Play motion';
+  });
+  if(reduced){btn.textContent='Play motion';btn.setAttribute('aria-pressed','true')}
+})();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelectorAll('.divtab').forEach(function(t){
+  t.addEventListener('click',function(){
+    document.querySelectorAll('.divtab').forEach(function(x){x.classList.remove('active')});
+    document.querySelectorAll('.divpanel').forEach(function(x){x.classList.remove('active')});
+    t.classList.add('active');
+    document.getElementById('panel-'+t.getAttribute('data-div')).classList.add('active');
+  });
+});
+</script>
+</body>
+</html>

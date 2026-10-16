@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laval Tool &amp; Mould Ltd., Compression Moulds for Composites, Oldcastle ON</title>
+<meta name="description" content="Compression moulds for composites since 1975. Robot-driven production, tool repair, CGP compliant. Oldcastle, Ontario.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101418;--bg2:#161c22;--cy:#38bdf8;--cy-d:#0e7490;--txt:#e8eef3;--mut:#93a3b1;--line:#232e38}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Sora,system-ui,sans-serif;line-height:1.6}
+.mono{font-family:"IBM Plex Mono",monospace}
+.banner{background:#0a0d10;color:#5f7285;font-size:.72rem;letter-spacing:.04em;text-align:center;padding:.5rem 1rem;border-bottom:1px solid var(--line)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+header.site{position:sticky;top:0;z-index:50;background:rgba(16,20,24,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding:.8rem 1.25rem}
+.brand{font-weight:800;letter-spacing:.08em}
+.brand span{color:var(--cy)}
+.btn{display:inline-block;padding:.65rem 1.25rem;font-weight:700;text-decoration:none;font-size:.9rem;border-radius:2px}
+.btn-solid{background:var(--cy);color:#08131a}
+.btn-ghost{border:1px solid var(--cy);color:var(--cy)}
+.hero .wrap{padding:4rem 1.25rem 3rem}
+.kicker{color:var(--cy);font-size:.78rem;letter-spacing:.3em;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:800;line-height:1.06;margin:.8rem 0 1rem;letter-spacing:-.01em}
+h1 .c{color:var(--cy)}
+.lede{max-width:36rem;color:var(--mut);font-size:1.05rem}
+.hero-img{margin-top:2rem;max-width:640px;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.hero-img img{display:block;width:100%;height:auto;filter:saturate(.8)}
+.cap{font-size:.72rem;color:#5f7285;padding:.5rem .2rem}
+section{padding:3.5rem 0}
+h2{font-size:clamp(1.6rem,3.2vw,2.2rem);margin-bottom:.4rem;letter-spacing:-.01em}
+.sec-sub{color:var(--mut);margin-bottom:1.8rem;max-width:38rem}
+.xsec{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:1.8rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+@media(max-width:760px){.xsec{grid-template-columns:1fr}}
+.xsec svg{width:100%;height:auto}
+.part{cursor:pointer;transition:opacity .2s}
+.part rect,.part path,.part circle{transition:fill .25s,stroke .25s}
+.part.active rect,.part.active path{fill:rgba(56,189,248,.28)!important;stroke:var(--cy)!important;stroke-width:2.5}
+.part-label{font-family:"IBM Plex Mono",monospace;font-size:11px;fill:#93a3b1}
+.part.active .part-label{fill:var(--cy);font-weight:600}
+#partInfo h3{color:var(--cy);margin-bottom:.5rem;font-size:1.1rem}
+#partInfo p{color:var(--mut);font-size:.93rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:2.5rem}
+.svc{background:var(--bg2);border:1px solid var(--line);border-radius:4px;padding:1.4rem}
+.svc h3{font-size:1rem;margin-bottom:.5rem;color:#fff}
+.svc p{color:var(--mut);font-size:.9rem}
+.band{background:linear-gradient(135deg,#0e2a3a,#101418);border:1px solid var(--line);border-radius:6px;padding:2.4rem}
+.band h2{color:#fff}
+.band .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;margin-top:1.2rem}
+.band .fact b{display:block;color:var(--cy);font-family:"IBM Plex Mono",monospace;font-size:.95rem}
+.band .fact span{font-size:.88rem;color:var(--mut)}
+.faq details{background:var(--bg2);border:1px solid var(--line);border-radius:4px;margin-bottom:.6rem}
+.faq summary{padding:1rem 1.2rem;cursor:pointer;font-weight:600;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--cy)}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 1.2rem 1.2rem;color:var(--mut);font-size:.93rem}
+.quote{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:2.2rem}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:720px){.quote-grid{grid-template-columns:1fr}}
+label{display:block;font-size:.75rem;letter-spacing:.14em;color:var(--mut);margin:.9rem 0 .3rem;text-transform:uppercase;font-family:"IBM Plex Mono",monospace}
+input,select,textarea{width:100%;padding:.75rem;border:1px solid #2c3a46;background:#0d1114;color:#fff;font:inherit;border-radius:3px}
+textarea{min-height:110px}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:#5f7285;font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="banner">Concept demo by Harbour &amp; Main. Photos are placeholders, not the business's own images.</div>
+<header class="site"><div class="wrap">
+<div class="brand">LAVAL <span>TOOL &amp; MOULD</span></div>
+<div><a class="btn btn-ghost" href="tel:+15197371323" style="margin-right:.6rem">(519) 737-1323</a><a class="btn btn-solid" href="#quote">Request a quote</a></div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<p class="kicker mono">Oldcastle, Ontario · Since 1975</p>
+<h1>Compression moulds for <span class="c">composites,</span> built to last.</h1>
+<p class="lede">A family-founded mould maker specializing in compression tooling for composites, with robot-driven production and in-house tool service.</p>
+<div class="hero-img"><img src="hero.jpg" alt="Metalworking in a mould shop" loading="eager"><div class="cap">Placeholder photo</div></div>
+</div></div>
+
+<section><div class="wrap">
+<h2 class="reveal">Inside a compression mould</h2>
+<p class="sec-sub reveal">Tap any part of the cross-section. This is how the tooling is actually built.</p>
+<div class="xsec reveal">
+<svg viewBox="0 0 400 300" role="img" aria-label="Mould cross-section diagram">
+<rect x="30" y="20" width="340" height="40" fill="#2a3540" stroke="#3d4c5a"/>
+<rect x="30" y="240" width="340" height="40" fill="#2a3540" stroke="#3d4c5a"/>
+<g class="part" data-part="cavity" tabindex="0"><rect x="60" y="70" width="280" height="70" fill="#1d242c" stroke="#3d4c5a"/><text class="part-label" x="200" y="108" text-anchor="middle">CAVITY</text></g>
+<g class="part" data-part="core" tabindex="0"><rect x="60" y="150" width="280" height="70" fill="#232d36" stroke="#3d4c5a"/><text class="part-label" x="200" y="188" text-anchor="middle">CORE</text></g>
+<g class="part" data-part="cooling" tabindex="0"><path d="M70 255 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#3d4c5a" stroke-width="5"/><text class="part-label" x="200" y="292" text-anchor="middle">COOLING</text></g>
+<g class="part" data-part="ejector" tabindex="0"><rect x="330" y="150" width="14" height="90" fill="#2a3540" stroke="#3d4c5a"/><text class="part-label" x="337" y="140" text-anchor="middle">EJECT</text></g>
+<text class="part-label" x="200" y="14" text-anchor="middle">COMPRESSION MOULD · CROSS-SECTION (SIMPLIFIED)</text>
+</svg>
+<div id="partInfo"><h3>Cavity</h3><p>Select a part of the diagram to see what it does in a compression mould.</p></div>
+</div>
+<div class="grid3">
+<div class="svc reveal"><h3>Compression moulds</h3><p>Core specialty: tooling for composite materials, from small plaques to 200,000-lb one-piece tools.</p></div>
+<div class="svc reveal"><h3>Injection &amp; RIM tooling</h3><p>Production tooling beyond compression, serviced in-house.</p></div>
+<div class="svc reveal"><h3>Robot-driven production</h3><p>Robots running production around the clock, with hot-air oven and portable measurement arm.</p></div>
+<div class="svc reveal"><h3>Tool service</h3><p>Repair, modification, and servicing of existing tooling.</p></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="band reveal">
+<h2>Shop facts</h2>
+<div class="facts">
+<div class="fact"><b>SINCE 1975</b><span>Family-founded mould maker in Oldcastle/Maidstone.</span></div>
+<div class="fact"><b>COMPOSITES FIRST</b><span>Compression moulds for composites are the specialty.</span></div>
+<div class="fact"><b>CGP COMPLIANT</b><span>Controlled Goods Program compliant for defence and government work.</span></div>
+<div class="fact"><b>EV &amp; TRUCK</b><span>Programs include EV, heavy truck, military, and recreational.</span></div>
+</div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap faq">
+<h2 class="reveal">Questions</h2><div style="height:1.2rem"></div>
+<details class="reveal"><summary>What is your specialty?</summary><div class="a">Compression moulds for composites, from small parts to very large one-piece tools.</div></details>
+<details class="reveal"><summary>Do you service existing tools?</summary><div class="a">Yes. Tool repair, modification, and servicing are part of the offering.</div></details>
+<details class="reveal"><summary>Can you handle defence work?</summary><div class="a">The shop is a Controlled Goods Program compliant manufacturer, serving government and military programs.</div></details>
+</div></section>
+
+<section id="quote"><div class="wrap"><div class="quote reveal">
+<h2>Request a quote</h2>
+<p class="sec-sub">Send your part details. Or call <a href="tel:+15197371323" style="color:var(--cy)">(519) 737-1323</a>.</p>
+<div class="quote-grid">
+<form onsubmit="event.preventDefault();this.innerHTML='<p style=color:#38bdf8>Thanks. This demo form does not send anything.</p>'">
+<label for="qn">Name</label><input id="qn" required>
+<label for="qc">Company</label><input id="qc">
+<label for="qp">Phone</label><input id="qp" type="tel">
+<label for="qt">Need</label><select id="qt"><option>Compression mould</option><option>Injection / RIM tooling</option><option>Tool repair / service</option><option>Production run</option><option>Other</option></select>
+<label for="qm">Project details</label><textarea id="qm" placeholder="Part, material, volumes..."></textarea>
+<div style="margin-top:1rem"><button class="btn btn-solid" type="submit">Send request</button></div>
+</form>
+<div>
+<h3 style="margin-bottom:.6rem">Direct contact</h3>
+<p class="mono" style="color:var(--mut);font-size:.9rem">4965 Concession Road 8<br>Oldcastle, ON N0R 1K0<br><br><a href="tel:+15197371323" style="color:var(--cy)">(519) 737-1323</a></p>
+</div>
+</div>
+</div></div></section>
+
+<footer><div class="wrap">
+<span>© 2026 Laval Tool &amp; Mould Ltd. concept demo</span>
+<span class="mono">Built as a starting point by Harbour &amp; Main · harbourandmain.com · (548) 561-0651</span>
+</div></footer>
+<script>
+var INFO={
+cavity:{t:"Cavity",d:"The female half of the mould. It forms the outer surface of the composite part and carries the finish the customer sees."},
+core:{t:"Core",d:"The male half. Together with the cavity it defines wall thickness and internal geometry under press tonnage."},
+cooling:{t:"Cooling channels",d:"Circuits that move heat out of the tool so cycle times stay short and parts cure evenly."},
+ejector:{t:"Ejection",d:"Ejector system that releases the cured part from the tool without damage, ready for the next cycle."}};
+document.querySelectorAll('.part').forEach(function(p){
+  function act(){
+    document.querySelectorAll('.part').forEach(function(x){x.classList.remove('active')});
+    p.classList.add('active');
+    var s=INFO[p.getAttribute('data-part')];
+    document.getElementById('partInfo').innerHTML='<h3>'+s.t+'</h3><p>'+s.d+'</p>';
+  }
+  p.addEventListener('click',act);
+  p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act()}});
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
