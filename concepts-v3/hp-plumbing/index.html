@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HP Plumbing Ltd. | Plumbers in Leamington, Ontario</title>
+<meta name="description" content="HP Plumbing in Leamington. New construction, greenhouse and agricultural plumbing, renovations, drains, and sewer locating. Founded by Mike Hamilton and Dan Paget. Call 519-564-7356.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#0284C7; --sky-deep:#075985; --amber:#FFB800; --ink:#1D2A30; --ink-soft:#54666E;
+  --paper:#FDFCFA; --line:#E5E0D5; --white:#FFFFFF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:16px}
+img{display:block;max-width:100%}
+a{color:var(--sky-deep)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.masthead{border-bottom:3px solid var(--amber);background:var(--white)}
+.masthead .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:18px;padding-bottom:18px}
+.brand{font-family:'Poppins',sans-serif;font-weight:700;font-size:24px;color:var(--ink);text-decoration:none}
+.brand em{font-style:normal;color:var(--sky)}
+.masthead .addr{font-size:13px;color:var(--ink-soft)}
+.masthead .phone{font-weight:600;font-size:18px;color:var(--ink);text-decoration:none}
+.masthead .phone:hover{color:var(--sky-deep);text-decoration:underline}
+.hero{padding:56px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.hero figure img{width:100%;height:100%;max-height:520px;object-fit:cover;border-radius:10px}
+.hero figcaption{font-size:13px;color:var(--ink-soft);margin-top:10px}
+h1{font-family:'Poppins',sans-serif;font-weight:700;font-size:44px;line-height:1.12;letter-spacing:-0.015em}
+.lede{margin-top:20px;font-size:18px;color:var(--ink-soft);max-width:50ch}
+.cta-row{display:flex;align-items:center;gap:20px;margin-top:28px;flex-wrap:wrap}
+.btn-call{display:inline-flex;align-items:center;background:var(--sky);color:#fff;font-weight:600;font-size:18px;padding:15px 26px;border-radius:8px;text-decoration:none;min-height:54px}
+.btn-call:hover{background:var(--sky-deep)}
+.cta-note{font-size:14px;color:var(--ink-soft);max-width:24ch}
+.guarantee{background:var(--sky-deep);color:#EAF6FC;padding:48px 0}
+.guarantee .wrap{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.guarantee .mark{font-family:'Poppins',sans-serif;font-weight:700;font-size:64px;color:var(--amber);line-height:1}
+.guarantee h2{font-family:'Poppins',sans-serif;font-size:28px;font-weight:600;color:#fff}
+.guarantee p{margin-top:8px;max-width:68ch}
+section{padding:64px 0}
+.kicker{font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--sky-deep)}
+h2.sec{font-family:'Poppins',sans-serif;font-weight:600;font-size:32px;line-height:1.2;margin-top:8px}
+.founders{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:32px}
+.founder{padding:24px 0;border-top:2px solid var(--ink)}
+.founder b{font-family:'Poppins',sans-serif;font-size:21px;font-weight:600;display:block}
+.founder span{color:var(--ink-soft)}
+.services{margin-top:16px}
+.services li{list-style:none;display:grid;grid-template-columns:1fr 1.2fr;gap:8px 40px;padding:18px 0;border-bottom:1px solid var(--line)}
+.services b{font-weight:600;font-size:17px}
+.services span{color:var(--ink-soft)}
+.details{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.details-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.details h3{font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:10px}
+.details p{font-size:17px}
+.quote-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.quote-copy p{margin-top:16px;color:var(--ink-soft);max-width:52ch}
+form{display:grid;gap:16px;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:32px}
+label{font-size:14px;font-weight:600;display:block;margin-bottom:6px}
+input,textarea,select{width:100%;font:inherit;padding:12px 14px;border:1px solid #C9CFC9;border-radius:8px;background:#fff;min-height:48px}
+textarea{min-height:104px;resize:vertical}
+.btn-send{background:var(--ink);color:#fff;border:0;font-weight:600;font-size:17px;padding:14px 24px;border-radius:8px;cursor:pointer;min-height:52px}
+.btn-send:hover{background:var(--sky-deep)}
+.form-note{font-size:13px;color:var(--ink-soft)}
+footer{background:#14232B;color:#C7D5DB;padding:40px 0 96px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:var(--amber);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.callbar{display:none}
+@media (max-width:860px){
+  .hero-grid,.founders,.details-grid,.quote-grid{grid-template-columns:1fr}
+  .guarantee .wrap{grid-template-columns:1fr;gap:16px}
+  .services li{grid-template-columns:1fr}
+  h1{font-size:34px}
+  .masthead .addr{display:none}
+  section{padding:48px 0}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--sky);z-index:20}
+  .callbar a{flex:1;text-align:center;color:#fff;font-weight:600;font-size:18px;padding:16px;text-decoration:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#">HP <em>Plumbing</em> Ltd.</a>
+      <p class="addr">384 Talbot St E, Leamington, Ontario</p>
+    </div>
+    <a class="phone num" href="tel:+15195647356">519-564-7356</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <figure>
+      <img src="photo.jpg" alt="Plumbing work on a job site in Leamington" width="1920" height="1280" fetchpriority="high">
+      <figcaption>On site in Leamington, where HP does much of its greenhouse and new-build work.</figcaption>
+    </figure>
+    <div>
+      <h1>The greenhouse is mid-crop. The drain does not care.</h1>
+      <p class="lede">HP Plumbing runs pipe for new builds, greenhouses, and renovations across Leamington, Windsor-Essex, and Chatham-Kent. When something stops moving water the way it should, this is the crew builders and growers already call.</p>
+      <div class="cta-row">
+        <a class="btn-call num" href="tel:+15195647356">Call 519-564-7356</a>
+        <p class="cta-note">Open Monday to Friday, 7 in the morning to 5 in the evening.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="guarantee">
+  <div class="wrap">
+    <div class="mark" aria-hidden="true">HP</div>
+    <div>
+      <h2>Neat and tidy, guaranteed.</h2>
+      <p>That promise is printed on HP's own site, and it is the standard on every job: pipe runs that pass inspection, and a work area left clean enough that you would not know a crew was there. It is a small thing until you have paid someone who did the opposite.</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">The founders</p>
+    <h2 class="sec">Two plumbers who put their names on it</h2>
+    <div class="founders">
+      <div class="founder">
+        <b>Mike Hamilton</b>
+        <span>Founder. The H in HP.</span>
+      </div>
+      <div class="founder">
+        <b>Dan Paget</b>
+        <span>Founder. The P in HP.</span>
+      </div>
+    </div>
+    <p style="margin-top:24px;color:var(--ink-soft);max-width:65ch">Between them, Mike and Dan carry more than <b style="color:var(--ink)">35 years of plumbing experience</b>. When you call HP, you call the founders' own shop at 384 Talbot St E, in a town where everybody knows everybody and work has to hold up.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Services</p>
+    <h2 class="sec">What HP gets called for</h2>
+    <ul class="services">
+      <li><b>New construction</b><span>Full plumbing for new homes and buildings, roughed in to finished.</span></li>
+      <li><b>Greenhouse and agricultural</b><span>Water lines and drainage built for growers across the county.</span></li>
+      <li><b>Renovations and upfits</b><span>Bathrooms, kitchens, and commercial spaces, replumbed properly.</span></li>
+      <li><b>Drain cleaning</b><span>Blockages cleared and the cause found, not just pushed further down.</span></li>
+      <li><b>Sewer locating and inspections</b><span>Radio tracking finds the line before anyone digs.</span></li>
+      <li><b>Fixture upgrades and sump pumps</b><span>Swaps, installs, and the pumps that keep basements dry.</span></li>
+      <li><b>Maintenance</b><span>Scheduled care for properties that cannot afford surprises.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="details">
+  <div class="wrap details-grid">
+    <div>
+      <h3>Visit</h3>
+      <p>384 Talbot St E<br>Leamington, Ontario</p>
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <p>Monday to Friday<br><span class="num">7:00 AM to 5:00 PM</span></p>
+    </div>
+    <div>
+      <h3>Service area</h3>
+      <p>Leamington, Windsor-Essex, and Chatham-Kent</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap quote-grid">
+    <div class="quote-copy">
+      <p class="kicker">Get a quote</p>
+      <h2 class="sec">Describe the job once</h2>
+      <p>A new build on a deadline, a greenhouse line that needs moving, or a drain at home that keeps coming back. Send the details and HP replies with next steps and a time to look at it. Straight answers, in writing, before any work starts.</p>
+      <p>Rather talk? Call <a class="num" href="tel:+15195647356">519-564-7356</a> during shop hours.</p>
+    </div>
+    <form id="quoteForm">
+      <div>
+        <label for="qname">Your name</label>
+        <input id="qname" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="qphone">Phone number</label>
+        <input id="qphone" name="phone" type="tel" autocomplete="tel" required>
+      </div>
+      <div>
+        <label for="qtype">Kind of job</label>
+        <select id="qtype" name="type">
+          <option>New construction</option>
+          <option>Greenhouse or agricultural</option>
+          <option>Renovation</option>
+          <option>Drain or sewer problem</option>
+          <option>Fixture or sump pump</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div>
+        <label for="qmsg">Tell us about the job</label>
+        <textarea id="qmsg" name="message" required></textarea>
+      </div>
+      <button class="btn-send" type="submit">Send my quote request to HP Plumbing</button>
+      <p class="form-note">This opens your email app with the request addressed to HP Plumbing. Nothing is sent until you press send there.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>HP Plumbing Ltd., 384 Talbot St E, Leamington. <a class="num" href="tel:+15195647356">519-564-7356</a> · <a href="mailto:hp.plumbing.1@gmail.com">hp.plumbing.1@gmail.com</a></p>
+    <p>Website concept prepared for HP Plumbing by Harbour and Main · <a href="mailto:josh@harbourandmain.com">josh@harbourandmain.com</a> · <a class="num" href="tel:+15485610651">(548) 561-0651</a></p>
+  </div>
+</footer>
+
+<div class="callbar"><a class="num" href="tel:+15195647356">Call HP Plumbing: 519-564-7356</a></div>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var n = document.getElementById('qname').value.trim();
+  var p = document.getElementById('qphone').value.trim();
+  var t = document.getElementById('qtype').value;
+  var m = document.getElementById('qmsg').value.trim();
+  var body = encodeURIComponent('Name: ' + n + '\nPhone: ' + p + '\nJob type: ' + t + '\n\n' + m);
+  window.location.href = 'mailto:hp.plumbing.1@gmail.com?subject=' + encodeURIComponent('Quote request from the HP Plumbing website') + '&body=' + body;
+});
+</script>
+</body>
+</html>
