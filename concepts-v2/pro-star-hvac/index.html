@@ -3,133 +3,55 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Pro Star HVAC: A Quick Idea | Harbour &amp; Main Concept</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<title>Pro Star HVAC | Website Concept by Harbour &amp; Main</title>
 <style>
-  :root{
-    --blue:#00426B; --blue2:#005A92; --orange:#FF5A00; --ink:#0E2233;
-    --paper:#F6F1E7; --hm-ink:#0F2A44; --muted:#5C6F84;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,66,107,.12)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{font-family:'Archivo',sans-serif;font-weight:800;letter-spacing:.02em;color:var(--blue);font-size:19px}
-  .brand .star{color:var(--orange)}
-  .brand small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-  .callbtn{background:var(--orange);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px}
-  .hero{padding:52px 0 0}
-  .badge{display:inline-flex;align-items:center;gap:8px;background:#FFF3E8;border:1px solid #FFD9BE;color:var(--blue);font-size:12px;font-weight:600;padding:6px 14px;border-radius:999px}
-  .badge i{width:7px;height:7px;border-radius:50%;background:var(--orange);display:inline-block}
-  h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(30px,4.6vw,46px);line-height:1.08;letter-spacing:-.02em;color:var(--blue);margin:20px 0 16px;max-width:20ch}
-  h1 .pain{text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:6px}
-  .intro{font-size:16.5px;color:#33506a;max-width:58ch}
-  .heroimg{margin:34px 0 0;border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,66,107,.22)}
-  .heroimg img{width:100%;display:block}
-  .heroimg figcaption{background:var(--blue);color:#dceefb;font-size:13px;padding:10px 18px}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:40px 0}
-  .card{border:1px solid rgba(0,66,107,.14);border-radius:18px;padding:22px;background:#fff}
-  .card h3{font-family:'Archivo',sans-serif;font-size:16.5px;color:var(--blue);margin-bottom:8px}
-  .card p{font-size:14.5px;color:#33506a}
-  .card .k{font-size:26px;font-weight:800;color:var(--orange);font-family:'Archivo',sans-serif}
-  .preview{background:var(--blue);border-radius:22px;color:#fff;padding:34px;margin:8px 0 44px}
-  .preview .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9fd0f2;font-weight:600}
-  .preview h2{font-family:'Archivo',sans-serif;font-size:clamp(24px,3.4vw,34px);line-height:1.12;margin:10px 0 8px;max-width:22ch}
-  .preview p{color:#cfe6f7;max-width:56ch;font-size:15px}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
-  .chips span{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 13px;font-size:13px}
-  .stars{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:rgba(255,255,255,.08);border-radius:14px;padding:14px 18px;font-size:14px}
-  .stars b{color:#FFB37E}
-  .areas{font-size:13.5px;color:#9fd0f2;margin-top:16px}
-  .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:0 0 48px}
-  .contact .box{border:1px solid rgba(0,66,107,.14);border-radius:18px;padding:22px}
-  .contact h3{font-family:'Archivo',sans-serif;color:var(--blue);font-size:16px;margin-bottom:6px}
-  .contact a{color:var(--blue2);font-weight:600;text-decoration:none}
-  .contact p{font-size:14.5px;color:#33506a}
-  footer{background:var(--paper);border-top:1px solid rgba(15,42,68,.1);padding:30px 0 40px}
-  footer .fbrand{font-family:'Playfair Display',Georgia,serif;font-weight:700;color:var(--hm-ink);font-size:20px}
-  footer p{font-size:13.5px;color:var(--muted);margin-top:6px;max-width:64ch}
-  footer a{color:var(--hm-ink);font-weight:600;text-decoration:none}
-  .note{font-size:12px;color:var(--muted);margin-top:14px}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f1e7;color:#1a1a1a;margin:0;padding:0}
+.fraunces{font-family:Georgia,serif;font-weight:700}
+.mono{font-family:ui-monospace,monospace;font-size:11px;text-transform:uppercase;letter-spacing:0.12em}
+.card{border-radius:20px;overflow:hidden;border:1px solid rgba(0,0,0,0.1);margin-bottom:32px;box-shadow:0 12px 40px rgba(0,0,0,0.08)}
+.bar{height:6px;width:100%}
+.inner{padding:24px}
+@media(min-width:768px){.inner{padding:40px}}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:white;border:1px solid rgba(0,0,0,0.1);font-size:11px}
+.grid2{display:grid;grid-template-columns:1fr;gap:24px}
+@media(min-width:1024px){.grid2{grid-template-columns:1.2fr 0.8fr}}
+.service{padding:10px;border-radius:10px;background:white;border:1px solid rgba(0,0,0,0.05);font-size:14px;display:flex;gap:8px}
+.dot{width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:11px;flex-shrink:0}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:500;text-decoration:none}
+.btn-black{background:black;color:white}
+.btn-white{background:white;border:1px solid rgba(0,0,0,0.2)}
+
+body{margin:0;background:#e8e2d4;font-family:Inter,system-ui,sans-serif}
+.card{max-width:1180px;margin:0 auto;box-shadow:0 18px 50px rgba(15,42,68,.18)}
+img.hero-photo{width:100%;height:100%;min-height:210px;max-height:320px;object-fit:cover;border-radius:12px;display:block}
+.hm-foot{max-width:1180px;margin:0 auto;padding:14px 22px;background:#0F2A44;color:#F6F1E7;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.hm-foot a{color:#FFB37E;text-decoration:none;font-weight:600}
 </style>
 </head>
 <body>
-<nav>
-  <div class="wrap">
-    <div class="brand"><span class="star">★</span> PRO STAR HVAC<small>Windsor, Ontario</small></div>
-    <a class="callbtn" href="tel:+15199818280">Call 519-981-8280</a>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <span class="badge"><i></i>Personalized for Pro Star HVAC</span>
-    <h1>For Pro Star HVAC: a quick idea to fix <span class="pain">a homepage that hides your best proof</span></h1>
-    <p class="intro">Hey Steve, Josh here from Harbour &amp; Main in Windsor. Your vans and your reviews do the selling everywhere in town except on your own homepage, where the stat counters read zero and the contact email shown is a temporary hosting address instead of your own domain. This page shows the fix, built around your real trucks, your real services, and your 108 Google reviews.</p>
-    <figure class="heroimg">
-      <img src="van.jpg" alt="Pro Star HVAC service van in a Windsor neighbourhood">
-      <figcaption>Your van already carries your name, your services, and your number. The new homepage should work just as hard.</figcaption>
-    </figure>
-  </div>
-</header>
-
-<main class="wrap">
-  <section class="cards">
-    <div class="card">
-      <div class="k">108</div>
-      <h3>Reviews up front</h3>
-      <p>Your Google rating leads the page, where the zeroed counters sit today. Proof first, pitch second.</p>
-    </div>
-    <div class="card">
-      <div class="k">@</div>
-      <h3>An email on your own domain</h3>
-      <p>The temporary hosting address comes off the site and is replaced with a Pro Star address customers can trust and remember.</p>
-    </div>
-    <div class="card">
-      <div class="k">24/7</div>
-      <h3>One tap to call, stated once</h3>
-      <p>Same day and emergency service said clearly a single time, with a call button that stays on screen on phones.</p>
-    </div>
-  </section>
-
-  <section class="preview">
-    <div class="tag">The new homepage, in your colours</div>
-    <h2>Windsor HVAC that shows up: furnaces, AC, gas lines, and smart thermostats done right</h2>
-    <p>For homeowners from Belle River to Amherstburg who want the heat back the same day and their Nest or Ecobee set up properly, by a licensed local crew.</p>
-    <div class="chips">
-      <span>Furnace Repair and Install</span><span>AC Repair and Install</span><span>Full HVAC Replacements</span>
-      <span>Tune-Ups</span><span>Duct Cleaning and Indoor Air Quality</span><span>Smart Thermostats</span>
-      <span>Tank and Tankless Water Heaters</span><span>Fireplace Repair and Install</span><span>Gas Lines</span>
-    </div>
-    <div class="stars">
-      <span><b>★★★★★</b> Excellent</span>
-      <span>Based on 108 Google reviews</span>
-      <span>Brands: Lennox, Carrier, Trane, Goodman</span>
-      <span>Licensed and insured</span>
-    </div>
-    <p class="areas">Serving Windsor, Amherstburg, Tecumseh, LaSalle, Kingsville, and Belle River.</p>
-  </section>
-
-  <section class="contact">
-    <div class="box">
-      <h3>Reach Pro Star</h3>
-      <p>Call <a href="tel:+15199818280">519-981-8280</a> for same day and 24/7 emergency service, or visit the current site at <a href="https://prostarhvacwindsor.ca/" target="_blank" rel="noopener">prostarhvacwindsor.ca</a>.</p>
-    </div>
-    <div class="box">
-      <h3>About this page</h3>
-      <p>No pitch. This is a 90 second overview tailored to Pro Star HVAC. If it looks useful, reply to my email with a good time and I will walk you through it in 15 minutes.</p>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="fbrand">Harbour &amp; Main</div>
-    <p>Concept built for Pro Star HVAC by Josh at Harbour &amp; Main, Windsor. Questions or changes: <a href="mailto:josh@harbourandmain.com">josh@harbourandmain.com</a> or <a href="tel:+15485610651">(548) 561-0651</a>.</p>
-    <p class="note">Photo: Pro Star HVAC's own service van, from prostarhvacwindsor.ca. Review count as shown on the business's website.</p>
-  </div>
-</footer>
+<div class="card" style="background:#fbf8f1;color:#1a1f1d" id="pro-star-hvac">
+<div class="bar" style="background:#d96a0a"></div>
+<div class="inner">
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span class="badge">hvac - Windsor</span><span class="mono" style="opacity:0.5">pro-star-hvac</span></div>
+<h2 class="fraunces" style="font-size:32px;line-height:0.95;max-width:700px">Windsor HVAC that shows up, furnaces, AC, gas lines, and smart stats</h2>
+<p style="margin-top:12px;max-width:640px;opacity:0.75">For homeowners from Belle River to Amherstburg who want same day heat back and Nest Ecobee done right</p>
+<div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><a href="tel:5199818280" class="btn btn-black">Call 519-981-8280</a><span class="btn btn-white">Get a quote</span></div>
+<div class="grid2" style="margin-top:32px">
+<div>
+<div class="mono" style="opacity:0.6;margin-bottom:8px">Services</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="service"><span class="dot" style="background:#d96a0a">+</span><span>Furnace Repair Install</span></div><div class="service"><span class="dot" style="background:#d96a0a">+</span><span>AC Repair Install</span></div><div class="service"><span class="dot" style="background:#d96a0a">+</span><span>Full HVAC Replacements</span></div><div class="service"><span class="dot" style="background:#d96a0a">+</span><span>Tune-Up</span></div><div class="service"><span class="dot" style="background:#d96a0a">+</span><span>Duct Cleaning Indoor Air Quality</span></div><div class="service"><span class="dot" style="background:#d96a0a">+</span><span>Smart Thermostat Nest Ecobee Honeywell</span></div><div class="service"><span class="dot" style="background:#d96a0a">+</span><span>Tank Tankless</span></div><div class="service"><span class="dot" style="background:#d96a0a">+</span><span>Fireplace Repair Install</span></div><div class="service"><span class="dot" style="background:#d96a0a">+</span><span>Gas Line</span></div></div>
+<div class="mono" style="opacity:0.6;margin:16px 0 8px">Why choose us</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div style="padding:12px;border-radius:12px;background:white;border:1px solid rgba(0,0,0,0.1);font-size:13px;display:flex;gap:8px"><span style="width:6px;height:6px;border-radius:50%;margin-top:8px;background:#d96a0a;display:inline-block"></span><span>Top Rated Heating Cooling Fast Local Reliable</span></div><div style="padding:12px;border-radius:12px;background:white;border:1px solid rgba(0,0,0,0.1);font-size:13px;display:flex;gap:8px"><span style="width:6px;height:6px;border-radius:50%;margin-top:8px;background:#d96a0a;display:inline-block"></span><span>Locally owned</span></div><div style="padding:12px;border-radius:12px;background:white;border:1px solid rgba(0,0,0,0.1);font-size:13px;display:flex;gap:8px"><span style="width:6px;height:6px;border-radius:50%;margin-top:8px;background:#d96a0a;display:inline-block"></span><span>Windsor Amherstburg Tecumseh LaSalle Kingsville Belle River</span></div><div style="padding:12px;border-radius:12px;background:white;border:1px solid rgba(0,0,0,0.1);font-size:13px;display:flex;gap:8px"><span style="width:6px;height:6px;border-radius:50%;margin-top:8px;background:#d96a0a;display:inline-block"></span><span>Licensed insured</span></div><div style="padding:12px;border-radius:12px;background:white;border:1px solid rgba(0,0,0,0.1);font-size:13px;display:flex;gap:8px"><span style="width:6px;height:6px;border-radius:50%;margin-top:8px;background:#d96a0a;display:inline-block"></span><span>Same-day emergency 24/7 free estimates</span></div><div style="padding:12px;border-radius:12px;background:white;border:1px solid rgba(0,0,0,0.1);font-size:13px;display:flex;gap:8px"><span style="width:6px;height:6px;border-radius:50%;margin-top:8px;background:#d96a0a;display:inline-block"></span><span>Brands Lennox Carrier Trane Goodman</span></div><div style="padding:12px;border-radius:12px;background:white;border:1px solid rgba(0,0,0,0.1);font-size:13px;display:flex;gap:8px"><span style="width:6px;height:6px;border-radius:50%;margin-top:8px;background:#d96a0a;display:inline-block"></span><span>Owner Steve 108 Google reviews Excellent</span></div></div>
+</div>
+<div>
+<div style="padding:12px;border-radius:16px;background:white;border:1px solid rgba(0,0,0,0.1)"><img class="hero-photo" src="photo.jpg" alt="technician checking furnace with manifold gauge, garage interior"><div style="margin-top:8px;font-size:10px;opacity:0.5;text-transform:uppercase;letter-spacing:0.1em">Real job site, not stock</div></div>
+<div style="margin-top:16px"><div class="mono" style="opacity:0.6;margin-bottom:8px">Service area</div><div style="display:flex;flex-wrap:wrap"><span class="badge" style="margin:2px">Windsor</span><span class="badge" style="margin:2px">Amherstburg</span><span class="badge" style="margin:2px">Tecumseh</span><span class="badge" style="margin:2px">LaSalle</span><span class="badge" style="margin:2px">Kingsville</span><span class="badge" style="margin:2px">Belle River</span></div><div style="margin-top:12px;padding:12px;border-radius:12px;background:white;border:1px solid rgba(0,0,0,0.1);font-size:11px"><div style="opacity:0.6">Service map - no API key needed</div>Windsor to Belle River - same day dispatch. This concept avoids Google Maps JavaScript to prevent the Oops Something went wrong error.<br><a href="https://maps.google.com/?q=Windsor+ON" target="_blank" style="text-decoration:underline">Open in Maps</a></div></div>
+<div style="margin-top:16px;padding:20px;border-radius:16px;background:white;border:1px solid rgba(0,0,0,0.1)"><div class="fraunces" style="font-size:20px">Get a quote from Pro Star HVAC</div><div style="margin-top:12px;font-size:11px;opacity:0.6">Email info@blanchedalmond-duck-207990.hostingersite.com - Windsor - Website https://prostarhvacwindsor.ca/</div></div>
+</div>
+</div>
+</div>
+</div>
+<div class="hm-foot"><span>Website concept prepared for Pro Star HVAC by Harbour &amp; Main</span><span><a href="mailto:josh@harbourandmain.com">josh@harbourandmain.com</a> · <a href="tel:+15485610651">(548) 561-0651</a></span></div>
 </body>
 </html>
