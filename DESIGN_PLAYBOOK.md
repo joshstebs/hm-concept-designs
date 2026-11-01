@@ -189,7 +189,9 @@ the service instead of reading a service list; keep to the 6 to 10 systems they 
 keep tap-to-call sticky above the scroll · **full-spec page under the fancy viewer (PixelVault):**
 any visual feature (3D viewer, AR placement, configurator) sits on top of a complete text page
 carrying price, availability, materials, care, and measurements, so the page still converts when
-the viewer fails.
+the viewer fails · **magnify-style service index (Interaction Library):** a short vertical service
+list where the active row enlarges and shows a photo beside it; build with CSS transforms, and give
+touch visitors a tap-to-enlarge equivalent, since hover alone fails on phones.
 
 **Art direction systems:** heritage "engraved" system — paper grain, engraved serif,
 cadastral-map motifs (Chartogne-Taillet) · hollow-outline mega typography (OXMAN) ·
@@ -208,5 +210,6 @@ Chartogne-Taillet, Firewatch, Bruno Simon, Superlist, Marcel, Reddit most-loved)
 scan added audience-routed nav, sticky pill mini-nav, and aspiration+price pill pairing
 (UMT, Butter, Realevate teardowns); Nov 2026
 scan added symptom-to-service cards and full-spec-under-viewer
-(Body Layout, PixelVault, Interaction Library teardowns).
+(Body Layout, PixelVault, Interaction Library teardowns); the live-review revision added the
+magnify-style service index from the Interaction Library samples.
 Update it when new patterns prove out; keep the anti-patterns list current.*
