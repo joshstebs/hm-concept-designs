@@ -182,7 +182,14 @@ mini-nav on scroll (Butter):** after the hero, the nav collapses into two floati
 away without eating screen space (scroll listener toggling a class + position:fixed) ·
 **aspiration + price pill pairing (Realevate):** every hero pairs the emotional photo/headline
 with a bordered pill stating the entry point ("DRAIN CLEARING FROM $89", "SAME-DAY SERVICE") —
-answers "can I afford this / how fast?" in the first viewport (a styled span; almost zero effort).
+answers "can I afford this / how fast?" in the first viewport (a styled span; almost zero effort) ·
+**symptom-to-service cards (Body Layout):** each service card pairs a plain-language explanation
+with one "when to call" signal and three memorable facts, so homeowners match their symptom to
+the service instead of reading a service list; keep to the 6 to 10 systems they actually own and
+keep tap-to-call sticky above the scroll · **full-spec page under the fancy viewer (PixelVault):**
+any visual feature (3D viewer, AR placement, configurator) sits on top of a complete text page
+carrying price, availability, materials, care, and measurements, so the page still converts when
+the viewer fails.
 
 **Art direction systems:** heritage "engraved" system — paper grain, engraved serif,
 cadastral-map motifs (Chartogne-Taillet) · hollow-outline mega typography (OXMAN) ·
@@ -199,5 +206,7 @@ real phone.
 *Playbook v2 — updated 2026-09-27 with interactive teardowns (OXMAN, Ollivere,
 Chartogne-Taillet, Firewatch, Bruno Simon, Superlist, Marcel, Reddit most-loved); Oct 2026
 scan added audience-routed nav, sticky pill mini-nav, and aspiration+price pill pairing
-(UMT, Butter, Realevate teardowns).
+(UMT, Butter, Realevate teardowns); Nov 2026
+scan added symptom-to-service cards and full-spec-under-viewer
+(Body Layout, PixelVault, Interaction Library teardowns).
 Update it when new patterns prove out; keep the anti-patterns list current.*
