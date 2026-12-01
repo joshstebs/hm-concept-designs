@@ -191,7 +191,16 @@ any visual feature (3D viewer, AR placement, configurator) sits on top of a comp
 carrying price, availability, materials, care, and measurements, so the page still converts when
 the viewer fails · **magnify-style service index (Interaction Library):** a short vertical service
 list where the active row enlarges and shows a photo beside it; build with CSS transforms, and give
-touch visitors a tap-to-enlarge equivalent, since hover alone fails on phones.
+touch visitors a tap-to-enlarge equivalent, since hover alone fails on phones. ·
+**chat-bubble FAQ (Two26):** one-open-at-a-time accordion styled as a text conversation, visitor
+question left, business answer right with a logo avatar; pure HTML/CSS/JS, and it instantly makes a
+plumber, HVAC, or electrician FAQ feel human, so use real questions ("How much does a call-out cost?",
+"Can you come today?") · **mixed-type hero headline (Extrafazant):** one condensed uppercase line
+plus one serif-italic accent word in the brand color ("WE FIX IT, *fast.*"); pure CSS with two
+webfonts, zero JS, and most of the site's identity in a single line · **honest live countdown
+(Grail):** one job plus a giant ticking timer tied to a real cutoff ("One job today. 48 hours to book
+it"), plain JavaScript, the highest urgency per line of code on the page; a fake deadline is a dark
+pattern, so the cutoff must be real and the terms stated next to it.
 
 **Art direction systems:** heritage "engraved" system — paper grain, engraved serif,
 cadastral-map motifs (Chartogne-Taillet) · hollow-outline mega typography (OXMAN) ·
@@ -211,5 +220,8 @@ scan added audience-routed nav, sticky pill mini-nav, and aspiration+price pill 
 (UMT, Butter, Realevate teardowns); Nov 2026
 scan added symptom-to-service cards and full-spec-under-viewer
 (Body Layout, PixelVault, Interaction Library teardowns); the live-review revision added the
-magnify-style service index from the Interaction Library samples.
+magnify-style service index from the Interaction Library samples; Dec 2026 scan added chat-bubble
+FAQ, mixed-type hero headline, and honest live countdown (Grail, Agrumea Farm, Two26 Studio,
+Extrafazant teardowns).
 Update it when new patterns prove out; keep the anti-patterns list current.*
+
